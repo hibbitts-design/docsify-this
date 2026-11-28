@@ -492,6 +492,13 @@
             }
           }
 
+          const loadCSSBox = document.querySelector('#loadcustomcss');
+          if (loadCSSBox.checked) {
+            if (!url.includes('loadCSS=')) {
+              var URLparms = URLparms + `&loadCSS=custom.css`;
+            }
+          }
+
           var getSiteName = document.getElementById("siteName");
           var siteName = getSiteName.value;
           if (!(siteName == "")) {
@@ -944,6 +951,7 @@
       document.getElementById("loadcustomsidebar").checked = false;
       document.getElementById("loadcustomnavbar").checked = false;
       document.getElementById("loadcustomfooter").checked = false;
+      document.getElementById("loadcustomcss").checked = false;
       document.getElementById("siteLogo").value = '';
       document.getElementById("siteName").value = '';
       document.getElementById("enableSidebarsearch").checked = false;
@@ -2715,6 +2723,10 @@
               document.getElementById("loadcustomfooter").checked = true;
             }
 
+            if (getURLParameterByName('loadCSS')) {
+              document.getElementById("loadcustomcss").checked = true;
+            }
+
             siteName = getURLParameterByName('name', null, null, window.location.href, true);
             if (siteName) {
               siteName = siteName.replaceAll('_', ' ');
@@ -3048,6 +3060,28 @@
   <script>
     if (window.$docsify['basePath']) {
       document.write('<link rel="stylesheet" type="text/css" href="assets/css/custom.css" />');
+    }
+  </script>
+
+  <!-- Load the site's own CSS file (loadCSS=custom.css), from the same place as its Markdown files -->
+  <script>
+    const siteCSSFile = getURLParameterByName('loadCSS', null, null, window.location.href, true);
+    // a file in the site only, not an address on another site
+    if (siteCSSFile && window.$docsify['basePath'] && !/^[a-z]+:|^\/\//i.test(siteCSSFile)) {
+      // fetched and added as <style>: GitHub sends files as plain text, which browsers won't use in a <link>
+      const siteCSSAddress = window.$docsify['basePath'] + '/' + siteCSSFile;
+      fetch(siteCSSAddress)
+        .then(response => response.ok ? response.text() : Promise.reject(response.status))
+        .then(css => {
+          // url(fonts/x.woff2) and other relative addresses point next to the CSS file, not to this page
+          css = css.replace(/url\(\s*(['"]?)(?![a-z]+:|\/\/|#)([^'")]+)\1\s*\)/gi, (whole, quote, path) =>
+            'url(' + quote + new URL(path, new URL(siteCSSAddress, window.location.href)).href + quote + ')');
+          const style = document.createElement('style');
+          style.id = 'site-css';
+          style.textContent = css;
+          document.body.appendChild(style);
+        })
+        .catch(() => console.warn('loadCSS: ' + siteCSSFile + ' could not be loaded'));
     }
   </script>
 

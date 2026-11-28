@@ -390,6 +390,7 @@ Page layout:
 <div class="docsifythisurlbuilderoptionsindentedline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="loadcoverpage"><label for="loadcoverpage">Coverpage (<code>_coverpage.md</code>)</label></div>
 <div class="docsifythisurlbuilderoptionsindentedline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="loadfavicon"><label for="loadfavicon">Favicon (<code>favicon.png</code>)</label></div>
 <div class="docsifythisurlbuilderoptionsindentedline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="loadcustomfooter"><label for="loadcustomfooter">Footer (<code>_footer.md</code>)</label></div>
+<div class="docsifythisurlbuilderoptionsindentedline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="loadcustomcss"><label for="loadcustomcss">Custom CSS (<code>custom.css</code>)</label></div>
 
 </section>
 
@@ -919,6 +920,7 @@ The following additional URL parameters are available for use in Docsify-This UR
 - [link-color-hover-dark-mode](/?id=link-color-hover-dark-modeconst-bthisconst-origbtextcontentbtextcontentcopiedsettimeoutbtextcontentorig1500copy)
 - [link-text-decoration](/?id=link-text-decorationconst-bthisconst-origbtextcontentbtextcontentcopiedsettimeoutbtextcontentorig1500copy)
 - [link-text-decoration-hover](/?id=link-text-decoration-hoverconst-bthisconst-origbtextcontentbtextcontentcopiedsettimeoutbtextcontentorig1500copy)
+- [loadCSS](/?id=loadCSSconst-bthisconst-origbtextcontentbtextcontentcopiedsettimeoutbtextcontentorig1500copy)
 - [loadFavicon](/?id=loadFaviconconst-bthisconst-origbtextcontentbtextcontentcopiedsettimeoutbtextcontentorig1500copy)
 - [loadFooter](/?id=loadFooterconst-bthisconst-origbtextcontentbtextcontentcopiedsettimeoutbtextcontentorig1500copy)
 - [loadNavbar](/?id=loadNavbarconst-bthisconst-origbtextcontentbtextcontentcopiedsettimeoutbtextcontentorig1500copy)
@@ -1039,6 +1041,17 @@ https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-des
 
 Set a custom hover text decoration for all links, with the optional **link-text-decoration-hover** parameter, for example:  
 https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-open-course-starter-kit/main/docs&homepage=resources.md&link-text-decoration-hover=underline
+
+##### loadCSS<button type="button" class="copy-link" aria-label="Copy loadCSS parameter" onclick="event.stopPropagation(); event.preventDefault(); navigator.clipboard.writeText('&loadCSS=').then(()=>{const b=this;const orig=b.textContent;b.textContent='copied!';setTimeout(()=>b.textContent=orig,1500)})">copy</button>
+
+Style a whole site with your own CSS file, in the same place as its Markdown files, passed with the optional **loadCSS** parameter, for example `&loadCSS=custom.css`. It works with every page option, including `standalone` and `embedded`. A short `custom.css` could be:
+
+```css
+:root { --link-color: #cc0633; }
+.markdown-section h1 { font-family: Georgia, serif; }
+```
+
+Relative addresses in the CSS, such as `url(fonts/my-font.woff2)`, are found next to the CSS file.
 
 ##### loadFavicon<button type="button" class="copy-link" aria-label="Copy loadFavicon parameter" onclick="event.stopPropagation(); event.preventDefault(); navigator.clipboard.writeText('&loadFavicon=').then(()=>{const b=this;const orig=b.textContent;b.textContent='copied!';setTimeout(()=>b.textContent=orig,1500)})">copy</button>
 
