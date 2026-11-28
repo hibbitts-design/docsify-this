@@ -10,6 +10,7 @@
 * Keep My Place (`keep-my-place=true`): a Continue reading link on the home page, with an optional `keepMyPlace.label`
 * Sticky Previous/Next on phones, on by default with `pagination=true` (`sticky-pagination=false` turns it off), also in the Web Page Builder
 * Name link (`name-link=`) to share one guide of several on its own
+* Custom CSS for a whole site (`loadCSS=custom.css`), from the same repo as its pages, also in the Web Page Builder
 * Glossary terms styled as in Grav, including links to an entry (`?id=`)
 * Guide name at the top of a sidebar can link to its home, in place of back links on each page
 
