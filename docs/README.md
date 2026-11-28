@@ -1045,7 +1045,7 @@ https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-des
 ##### loadCSS<button type="button" class="copy-link" aria-label="Copy loadCSS parameter" onclick="event.stopPropagation(); event.preventDefault(); navigator.clipboard.writeText('&loadCSS=').then(()=>{const b=this;const orig=b.textContent;b.textContent='copied!';setTimeout(()=>b.textContent=orig,1500)})">copy</button>
 
 Style a whole site with your own CSS file, in the same place as its Markdown files, passed with the optional **loadCSS** parameter, for example:  
-https://docsify-this.net?basePath=https://raw.githubusercontent.com/paulhibbitts/docsify-this-one-page-article/main&homepage=home.md&loadCSS=custom.css&link-color=8a3b12&theme-color=8a3b12
+https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-one-page-article/main&homepage=home.md&loadCSS=custom.css&link-color=8a3b12&theme-color=8a3b12
 
 It works with every page option, including `standalone` and `embedded`. A short `custom.css` could be:
 
