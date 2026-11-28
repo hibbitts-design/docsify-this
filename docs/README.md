@@ -1047,11 +1047,11 @@ https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-des
 Style a whole site with your own CSS file, in the same place as its Markdown files, passed with the optional **loadCSS** parameter, for example `&loadCSS=custom.css`. It works with every page option, including `standalone` and `embedded`. A short `custom.css` could be:
 
 ```css
-:root { --link-color: #cc0633; }
-.markdown-section h1 { font-family: Georgia, serif; }
+.markdown-section h1, .markdown-section h2 { font-family: Georgia, serif; }
+.markdown-section img { border-radius: 8px; }
 ```
 
-Relative addresses in the CSS, such as `url(fonts/my-font.woff2)`, are found next to the CSS file.
+Relative addresses in the CSS, such as `url(fonts/my-font.woff2)`, are found next to the CSS file. For link and theme colours, use the **link-color** and **theme-color** parameters, which also cover dark mode.
 
 ##### loadFavicon<button type="button" class="copy-link" aria-label="Copy loadFavicon parameter" onclick="event.stopPropagation(); event.preventDefault(); navigator.clipboard.writeText('&loadFavicon=').then(()=>{const b=this;const orig=b.textContent;b.textContent='copied!';setTimeout(()=>b.textContent=orig,1500)})">copy</button>
 
