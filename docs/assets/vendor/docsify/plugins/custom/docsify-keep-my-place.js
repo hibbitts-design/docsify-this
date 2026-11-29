@@ -109,6 +109,10 @@
     if (!content) {
       return;
     }
+    // only one bar, even when a page is drawn twice as it first loads (such as while its navbar loads)
+    content.querySelectorAll('.keep-my-place').forEach(function (oldBar) {
+      oldBar.remove();
+    });
 
     var bar = document.createElement('div');
     bar.className = 'keep-my-place';
