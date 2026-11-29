@@ -509,7 +509,7 @@ https://github.com/hibbitts-design/markdown/blob/main/ReadMe.md
 >
 > **Sharing or reading course notes on GitHub or Codeberg?** See [Creating GitHub Course Notes for Docsify-This](https://hibbittsdesign.org/creating-github-course-notes.html) if you're an instructor, or [Viewing an Instructor's GitHub Course Notes with Docsify-This](https://hibbittsdesign.org/viewing-github-course-notes.html) if you're a student.
 >
-> **Starting a whole guide or course rather than one page?** The [Docsify Guide and Course Jumpstart](https://docsify-jumpstart.hibbittsdesign.org/) lays out a new guide, textbook or course as Markdown files, ready for a repo and Docsify-This.
+> **Starting a whole guide or course rather than one page?** The [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) lays out a new guide, textbook or course as Markdown files, ready for a repo and Docsify-This.
 
 
 <div id="docs-zone">
