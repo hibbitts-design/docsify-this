@@ -284,6 +284,7 @@
 .markdown-section blockquote.announcement.announcement-card h5,
 .markdown-section blockquote.announcement.announcement-card h6 {
   font-weight: 600;
+  margin-top: 1rem;
 }
 .markdown-section blockquote.announcement.announcement-card h1 ~ h2 {
   font-size: 1.15rem;
@@ -296,7 +297,20 @@
   font-size: inherit;
   font-weight: 700;
   line-height: inherit;
-  margin-top: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* spacing: the same room inside the top and bottom edges, the week or module line just under the title, and the
+   same room before each label and the button */
+.markdown-section blockquote.announcement.announcement-card > :first-child {
+  margin-top: 0;
+}
+.markdown-section blockquote.announcement.announcement-card > :first-child + h2,
+.markdown-section blockquote.announcement.announcement-card > :first-child + p {
+  margin-top: 0.4rem;
+}
+.markdown-section blockquote.announcement.announcement-card > ul {
+  margin-bottom: 1rem;
 }
 
 @media only screen and (max-width: 480px) {
