@@ -611,10 +611,11 @@ input[type="color"]:focus {
   width: 260px;
   padding: 14px 22px;
   line-height: 1.3rem;
-  /* a shade darker than the accent green, so the white text meets WCAG AA contrast (4.5:1) */
-  background-color: #15803d;
+  background-color: var(--dt-accent-color);
   text-decoration: none;
-  font-weight: 600;
+  /* 19px bold counts as large text, which needs WCAG AA contrast of 3:1: white on the accent green is 3.3:1 */
+  font-size: 19px;
+  font-weight: 700;
   letter-spacing: -0.01em;
   border: none;
   box-shadow: 0 1px 2px 0 rgba(22, 163, 74, 0.1),
