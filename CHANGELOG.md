@@ -25,6 +25,7 @@
 * Previous/Next no longer shows the new page partway down first
 * Web Page Builder: reading options in their own section
 * Badges have WCAG AA contrast
+* Publish as a Web Page button and NEW badges have WCAG AA contrast
 * `edit-link` follows the page being shown on GitHub and Codeberg sites
 * Updated ReadMe
 
