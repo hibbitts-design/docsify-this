@@ -13,6 +13,7 @@
 * Custom CSS for a whole site (`loadCSS=custom.css`), from the same repo as its pages, also in the Web Page Builder
 * Glossary terms styled as in Grav, including links to an entry (`?id=`)
 * Guide name at the top of a sidebar can link to its home, in place of back links on each page
+* Web Page Builder: copy a link to a page setup, which opens the builder with the same file and options filled in
 * Announcement card (`class="announcement announcement-card"`): a calm, evenly spaced card with light-label headings and rounded date pills; plain announcements look as before
 
 **Improved:**
@@ -26,6 +27,7 @@
 * Web Page Builder: reading options in their own section
 * Badges have WCAG AA contrast
 * Publish as a Web Page button and NEW badges have WCAG AA contrast
+* Headings that are links no longer have an empty link in front of them
 * `edit-link` follows the page being shown on GitHub and Codeberg sites
 * Updated ReadMe
 
