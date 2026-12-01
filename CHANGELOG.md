@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.3.0] - XX/XX/2026
+## [2.3.0] - 12/01/2026
 
 **New:**
 * Guide cover (`guide-cover`) with Start Reading beside it, plus `guide-cover-portrait` for book covers
@@ -29,6 +29,7 @@
 * Publish as a Web Page button and NEW badges have WCAG AA contrast
 * Headings that are links no longer have an empty link in front of them
 * `edit-link` follows the page being shown on GitHub and Codeberg sites
+* Links to the new Docsify Site Creator, for starting a guide or course site from a few answers
 * Updated ReadMe
 
 **Bugfix:**
