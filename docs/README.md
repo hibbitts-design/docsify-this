@@ -61,7 +61,7 @@ body {
 
 <h1 style="margin-top:6px;"><span class="subhead">Instantly Turn Markdown Files into Styled Web&nbsp;Pages</span></h1>
 
-This open-source web app, built on [Docsify](https://docsify.js.org), makes [Markdown](https://en.wikipedia.org/wiki/Markdown) publishing as simple as providing a file link. Publish and style pages or entire sites, including existing README files on GitHub or Codeberg, for reading, embedding, or presenting, with no web server setup and no changes to your source files.  
+This open-source web app, built on [Docsify](https://docsify.js.org), makes [Markdown](https://en.wikipedia.org/wiki/Markdown) publishing as simple as providing a file link. Publish and style pages or entire sites, including existing README files on GitHub or Codeberg, for reading, embedding, or presenting, with no web server setup and no changes to your source files. Starting a new guide or course site? Try the [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/).  
 
 <div id="docsifythisurlbuilder">
 
@@ -503,13 +503,11 @@ https://github.com/hibbitts-design/markdown/blob/main/ReadMe.md
 
 > [!TIP]
 >
-> **New to Docsify-This?** Try our interactive [Leap into Open Publishing with Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/paulhibbitts/published-markdown-files/main&homepage=leap-into-open-publishing-standalone-guide.md&edit-link=https://github.com/paulhibbitts/published-markdown-files/blob/main/leap-into-open-publishing-standalone-guide.md&edit-link-text=View%20Source%20Markdown%20File&edit-link-emoji=:page_facing_up:&browser-tab-title=Leap%20into%20Open%20Publishing&sidebar=true&searchbox=true&maxLevel=2&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto#/) guide with brief hands-on activities that can get you publishing styled web page in minutes!
+> **Learning Docsify-This?** Start with the hands-on [Leap into Open Publishing with Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/paulhibbitts/published-markdown-files/main&homepage=leap-into-open-publishing-standalone-guide.md&edit-link=https://github.com/paulhibbitts/published-markdown-files/blob/main/leap-into-open-publishing-standalone-guide.md&edit-link-text=View%20Source%20Markdown%20File&edit-link-emoji=:page_facing_up:&browser-tab-title=Leap%20into%20Open%20Publishing&sidebar=true&searchbox=true&maxLevel=2&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto#/) guide, then [Markdown Publishing with Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/publishing-with-docsify-this/main&sidebar=true&searchbox=true&edit-link=https://github.com/hibbitts-design/publishing-with-docsify-this/blob/main/README.md&maxLevel=3&browser-tab-title=Markdown%20Publishing%20with%20Docsify-This&header-weight=600&dark-mode=auto&code-copy=true#/) for step-by-step workflows – or browse the full documentation below.
 >
-> **Wanting more complete coverage?** Browse the full documentation below, or check out the [Markdown Publishing with Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/publishing-with-docsify-this/main&sidebar=true&searchbox=true&edit-link=https://github.com/hibbitts-design/publishing-with-docsify-this/blob/main/README.md&maxLevel=3&browser-tab-title=Markdown%20Publishing%20with%20Docsify-This&header-weight=600&dark-mode=auto&code-copy=true#/) guide for step-by-step instructions and more advanced workflows.
+> **Starting a new guide or course site?** The [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) sets one up from a few answers, with a live preview, for GitHub or Codeberg.
 >
-> **Sharing or reading course notes on GitHub or Codeberg?** See [Creating GitHub Course Notes for Docsify-This](https://hibbittsdesign.org/creating-github-course-notes.html) if you're an instructor, or [Viewing an Instructor's GitHub Course Notes with Docsify-This](https://hibbittsdesign.org/viewing-github-course-notes.html) if you're a student.
->
-> **Starting a whole guide or course rather than one page?** The [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) lays out a new guide, textbook or course as Markdown files, ready for a repo and Docsify-This.
+> **Already sharing or reading course notes on GitHub or Codeberg?** See the guides for [instructors](https://hibbittsdesign.org/creating-github-course-notes.html) and [students](https://hibbittsdesign.org/viewing-github-course-notes.html).
 
 
 <div id="docs-zone">
@@ -1336,6 +1334,8 @@ https://docsify-this.net?basePath=https://raw.githubusercontent.com/paulhibbitts
 
 While all you need to get going with Docsify-This is a basic Markdown file, below are some templates you can use that show what is possible with Markdown, images, URL parameters, and even a few HTML snippets!
 
+> **Rather have a guide or course site set up for you?** Instead of using a ready-made template below, the [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) sets one up from a few answers, with a live preview, for GitHub or Codeberg.
+
 To use these templates you would generally do the following (template specific instructions are included with each template):
 
 1.  Sign in to [GitHub](https://github.com), or create an account if you don’t already have one.
@@ -1351,8 +1351,6 @@ To use these templates you would generally do the following (template specific i
 6.  Select the page options you want (e.g. Docsify Sidebar) and tap the **Publish as a Web Page** button to view your Markdown file as a web page for sharing or embedding
 
 To edit a file in GitHub, tap the **Pencil** icon (Edit file) in the upper-right when viewing the file, make your changes, and then tap the **Commit changes...** button to save those changes.
-
-> **Rather have your guide or course laid out for you?** The [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) asks a few questions and makes a guide or course site like these as Markdown files, ready for a GitHub or Codeberg repo.
 
 ##### Available Docsify-This Markdown Templates
 
