@@ -98,7 +98,7 @@ https://github.com/hibbitts-design/markdown/blob/main/ReadMe.md
 >
 > **Sharing or reading course notes on GitHub or Codeberg?** See [Creating GitHub Course Notes for Docsify-This](https://hibbittsdesign.org/creating-github-course-notes.html) if you're an instructor, or [Viewing an Instructor's GitHub Course Notes with Docsify-This](https://hibbittsdesign.org/viewing-github-course-notes.html) if you're a student.
 >
-> **Starting a new guide or course site?** The [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) sets one up from a few answers, with a live preview, for GitHub or Codeberg.
+> **Starting a new guide or course site?** Answer a few questions in the [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/), see a live preview, and get all your site's Markdown files – ready to build on, for GitHub or Codeberg.
 >
 > **Questions along the way?** Feel free to [get in touch](https://docsify-this.net/#/contact.md).
 
