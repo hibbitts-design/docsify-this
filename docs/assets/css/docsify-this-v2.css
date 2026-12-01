@@ -60,8 +60,8 @@
     --dt-danger-color: #f87171;
   }
 
-  #docsifythis p a,
-  #docsifythis li a,
+  #docsifythis p a:not(.button, .button-rounded),   /* buttons keep their own colours */
+  #docsifythis li a:not(.button, .button-rounded),
   #docsifythis h3:not(#quickstart-⚡) a,
   #docsifythis h4 a,
   #docsifythis summary,
@@ -611,7 +611,8 @@ input[type="color"]:focus {
   width: 260px;
   padding: 14px 22px;
   line-height: 1.3rem;
-  background-color: var(--dt-accent-color);
+  /* a shade darker than the accent green, so the white text meets WCAG AA contrast (4.5:1) */
+  background-color: #15803d;
   text-decoration: none;
   font-weight: 600;
   letter-spacing: -0.01em;

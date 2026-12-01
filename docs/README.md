@@ -1356,14 +1356,14 @@ To edit a file in GitHub, tap the **Pencil** icon (Edit file) in the upper-right
 
 - [One Page Article Template](#docsify-this-one-page-article-template)
 - [One Page Course Template](#docsify-this-one-page-course-template)
-- [Guide Site Template](#docsify-this-guide-site-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
-- [Guide Site with Image Cards Template](#docsify-this-guide-site-image-cards-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
+- [Guide Site Template](#docsify-this-guide-site-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
+- [Guide Site with Image Cards Template](#docsify-this-guide-site-image-cards-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
 - [Multiple Page Basic Site Template](#docsify-this-multiple-page-basic-site-template)
 - [Multiple Page Blog Style Site Template](#docsify-this-multiple-page-blog-style-site-template)
 - [Multiple Page Open Publishing Site Template](#docsify-this-multiple-page-open-publishing-site-template)
-- [Multiple Guides Site Template](#docsify-this-multiple-guides-site-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
+- [Multiple Guides Site Template](#docsify-this-multiple-guides-site-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
 - [Multiple Page Course Site Template](#docsify-this-multiple-page-course-site-template)
-- [Courses Site Template](#docsify-this-courses-site-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
+- [Courses Site Template](#docsify-this-courses-site-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
 - [LMS Content Pages Template](#docsify-this-lms-content-pages-template)
 
 <div class="row" id="docsify-this-one-page-article-template">
