@@ -841,7 +841,11 @@
         return;
       }
       navigator.clipboard.writeText(link).then(function () {
-        status.textContent = 'Link copied – opening it fills in this page setup.';
+        // cleared first, so a screen reader announces it again on every copy
+        status.textContent = '';
+        setTimeout(function () {
+          status.textContent = 'Link copied – opening it fills in this page setup.';
+        }, 100);
       }, function () {
         window.prompt('Copy this link to your page setup:', link);
       });
