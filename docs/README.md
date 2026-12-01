@@ -1352,6 +1352,8 @@ To use these templates you would generally do the following (template specific i
 
 To edit a file in GitHub, tap the **Pencil** icon (Edit file) in the upper-right when viewing the file, make your changes, and then tap the **Commit changes...** button to save those changes.
 
+> **Rather have your guide or course laid out for you?** The [Docsify Site Creator](https://docsify-site-creator.hibbittsdesign.org/) asks a few questions and makes a guide or course site like these as Markdown files, ready for a GitHub or Codeberg repo.
+
 ##### Available Docsify-This Markdown Templates
 
 - [One Page Article Template](#docsify-this-one-page-article-template)
