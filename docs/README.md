@@ -478,6 +478,8 @@ Page layout:
 
 <div id="docsifythisurlbuilderrestoredefaultsbutton"><input style="border-color: #8e8f9d; white-space: normal; overflow-wrap: break-word; word-break: break-word;" type="button" id="btn_4" value="Reset to Defaults" onclick="restoreAllDefaults()"/></div>
 
+<p id="builderLinkLine">Want to share this with someone? <button type="button" id="builderLinkButton" onclick="copyBuilderLink()">Copy a link to this page setup</button><span id="builderLinkStatus" role="status"></span></p>
+
 </div>
 
 </div>

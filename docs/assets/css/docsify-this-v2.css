@@ -886,6 +886,34 @@ input.toggle:where([type=checkbox], [type=radio]):before {
   background-color: #20587d;
 }
 
+/* "Copy a link to this page setup": a quiet line under the builder, its button shown as a link in the builder's colour */
+#docsifythisurlbuilder #builderLinkLine {
+  font-family: var(--dt-font-system);
+  font-size: 0.95em;
+  color: var(--dt-text-muted);
+  margin-top: 1.25rem;
+  margin-bottom: 0;
+}
+
+#docsifythisurlbuilder #builderLinkButton {
+  display: inline;   /* sits on the text's baseline, not as Docsify's buttons do */
+  vertical-align: baseline;
+  margin: 0;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--dt-link-color);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+#docsifythisurlbuilder #builderLinkStatus {
+  display: block;
+  margin-top: 0.25rem;
+}
+
 #docsifythisurlbuilderrestoredefaultsbutton {
   font-family: inherit;
   font-size: inherit;

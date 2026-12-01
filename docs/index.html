@@ -162,7 +162,11 @@
     }
 
     // DOCSIFY THIS SCRIPTS
-    function openURLs(url) {
+    // Opens the published page for a Markdown file URL and the builder's options. With linkOnly, it returns a link to
+    // the Web Page Builder instead, with the same file and options filled in (see copyBuilderLink below).
+    function openURLs(url, linkOnly) {
+
+      var fileURL = url;   // as typed, for a link back to the builder
 
       if (url) {
 
@@ -794,6 +798,17 @@
             var baseURL = docsifyURL + `?basePath=${url}&homepage=${lastSegment}` + URLparms + queryString;
           }
 
+          // a link to the builder itself: it fills in its own form from these same parameters, and opens its
+          // options when any are set, so whoever opens the link can see them
+          if (linkOnly) {
+            // (any parameters on the pasted file URL travel inside url-field, so they're not added again)
+            var builderLink = docsifyURL + '?url-field=' + encodeURIComponent(fileURL) + URLparms;
+            if (URLparms) {
+              builderLink += '&show-page-options=true';
+            }
+            return builderLink;
+          }
+
           var docsifyPreviewWin = window.open(baseURL, "Docsify-This Preview");
           docsifyPreviewWin.focus();
 
@@ -811,6 +826,25 @@
 
       }
 
+    }
+
+    // "Copy a link to this page setup": a link to the Web Page Builder with this file and these options filled in,
+    // to share a starting point, such as in a workshop or with a colleague
+    function copyBuilderLink() {
+      var link = openURLs(document.getElementById('docsifythisurlfield').value, true);
+      if (!link) {
+        return;   // the file URL needs fixing first (openURLs has already said why)
+      }
+      var status = document.getElementById('builderLinkStatus');
+      if (!navigator.clipboard) {
+        window.prompt('Copy this link to your page setup:', link);   // a browser that doesn't allow copying
+        return;
+      }
+      navigator.clipboard.writeText(link).then(function () {
+        status.textContent = 'Link copied – opening it fills in this page setup.';
+      }, function () {
+        window.prompt('Copy this link to your page setup:', link);
+      });
     }
 
     function updateMaxWidthStep() {
