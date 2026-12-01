@@ -982,6 +982,12 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   z-index: 2;
 }
 
+/* Docsify puts an empty anchor link in front of a heading that is itself a link (such as a card title): it is hidden,
+   so keyboard and screen reader users meet only the heading's own link (the heading keeps its id for ?id= links) */
+.markdown-section :is(h1, h2, h3, h4, h5, h6) > a.anchor:has(> span:empty:only-child) {
+  display: none;
+}
+
 /* Guide and course card lists – used on their own, as in <div class="card-list-guides">, like any card-list
    card-list-guides: a Guides page's list of guides; card-list-courses: a Courses page's list of courses (the same
    layout for now, with its own name so guides and courses can be styled apart later); card-list-sections: a guide
