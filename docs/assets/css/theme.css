@@ -211,6 +211,12 @@ html body:has(.app-nav:empty) .markdown-section {
   overflow-wrap: anywhere;
 }
 
+/* Links inside callouts (note, tip and the others): their tinted background is close to the link color, so the link
+   takes on a little of the text color – darker in light mode, lighter in dark mode – to stay readable (WCAG AA) */
+.markdown-section .callout a {
+  color: color-mix(in srgb, var(--link-color) 80%, var(--color-text));
+}
+
 /* Included to support earlier Markdown Schedule templates */
 .markdown-section h2 .fa-fw {
   text-align: left;
