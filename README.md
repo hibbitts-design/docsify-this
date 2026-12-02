@@ -80,7 +80,7 @@ Content stays in the Markdown files you already have, wherever they are hosted. 
 1. **Visit** https://docsify-this.net and **paste that URL** into the above Markdown File URL field (e.g., `https://github.com/username/repo/blob/main/filename.md`)
 1. Choose a **Page layout** (try **Docsify Sidebar** for enhanced navigation)
 1. Tap on the link  **Show More Page Appearance Options »** and select from available choices
-1. Tap on the button **Publish as Web Page**
+1. Tap on the button **Publish as a Web Page**
 
 No online Markdown file handy? **Copy and paste this example URL** – an overview of the Markdown syntax:
 
@@ -749,7 +749,7 @@ https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-des
 
 #### Loading Web Page Builder Configurations
 
-To pre-load the Docsify-This Web Page Builder with specific options, use the `url-field` parameter along with your desired configuration parameters. This allows you to share a pre-configured builder that others can use by simply clicking "Publish as Web Page".
+To pre-load the Docsify-This Web Page Builder with specific options, use the `url-field` parameter along with your desired configuration parameters. This allows you to share a pre-configured builder that others can use by simply clicking "Publish as a Web Page".
 
 Basic format:
 ```html
@@ -806,7 +806,7 @@ To clear the default Markdown file URL field, use the value of `empty`.
 https://docsify-this.net?url-field=empty
 ```
 
-**Note:** The `url-field` parameter is used only for pre-populating the Web Page Builder form. Once you click "Publish as Web Page", the resulting URL will use `basePath` and `homepage` parameters for the rendered page.
+**Note:** The `url-field` parameter is used only for pre-populating the Web Page Builder form. Once you click "Publish as a Web Page", the resulting URL will use `basePath` and `homepage` parameters for the rendered page.
 
 ?> You can even just type **docsify-this.net?** in front of an online Markdown file URL that you are viewing (such as files hosted on GitHub, Codeberg, or raw source files) to instantly set up the Docsify-This Web Page Builder with that file. Once the Web Page Builder loads, press the Return key — no need to leave the keyboard — to see Docsify-This display the Markdown file as a web page! For example, `https://docsify-this.net?https://github.com/hibbitts-design/docsify-this-one-page-course/blob/main/home.md`.
 
