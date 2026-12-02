@@ -2171,7 +2171,14 @@
                   embedlyScript.type = 'text/javascript';
                   embedlyScript.src = 'https://cdn.embedly.com/widgets/platform.js';
                   embedlyScript.onload = function () {
-                    if (window.embedly) window.embedly.look();
+                    if (window.embedly) {
+                      // each preview card is a frame without a title, so screen readers would announce just "frame":
+                      // it gets one once it's drawn (set up once, when Embedly's script first loads)
+                      window.embedly('on', 'card.rendered', function (iframe) {
+                        if (!iframe.title) iframe.title = 'Link preview';
+                      });
+                      window.embedly.look();
+                    }
                   };
                   docHead.appendChild(embedlyScript);
                 } else if (window.embedly) {

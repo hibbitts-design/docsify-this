@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.3.1] - XX/XX/2026
+
+**Improved:**
+* Preview cards (`embedly-card`) have a title for screen readers
+
 ## [2.3.0] - 12/01/2026
 
 **New:**
