@@ -4,6 +4,7 @@
 
 **Improved:**
 * Preview cards (`embedly-card`) have a title for screen readers
+* Links inside callouts are a little darker in light mode, so they meet WCAG AA contrast
 
 ## [2.3.0] - 12/01/2026
 
