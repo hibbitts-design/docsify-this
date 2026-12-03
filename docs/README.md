@@ -18,6 +18,47 @@ body {
   border-top: 2px solid #e2e8f0;
 }
 
+/* the HibbittsDesign.org mark, top right – the same as on the Docsify and Grav Site Tools pages */
+.hd-mark-row {
+  text-align: right;
+  margin-bottom: 6px;
+}
+
+.markdown-section a.hd-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 16px;
+  color: #5c5e5a !important;
+  text-decoration: none !important;
+}
+
+.markdown-section a.hd-mark img {
+  height: 18px;
+  width: auto;
+  margin: 0;
+}
+
+.markdown-section a.hd-mark span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+}
+
+.markdown-section a.hd-mark:hover,
+.markdown-section a.hd-mark:focus-visible {
+  color: #3d6f9e !important;
+}
+
+.markdown-section a.hd-mark:hover span,
+.markdown-section a.hd-mark:focus-visible span {
+  text-decoration-color: currentColor;
+}
+
 @media (prefers-color-scheme: dark) {
   html {
     background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
@@ -27,13 +68,20 @@ body {
     background: #0f172a;
     border-top-color: #334155;
   }
+  .markdown-section a.hd-mark {
+    color: #c4c2bd !important;
+  }
+  .markdown-section a.hd-mark:hover,
+  .markdown-section a.hd-mark:focus-visible {
+    color: #7fabd6 !important;
+  }
 }
 </style>
 
 <div id="docsifythis">
 
 <div class="docsifythisheader">
-<div style="margin-bottom:6px; margin-right:-6px; text-align:right;"><a class="navpill" href="https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this/main&homepage=README.md&sidebar=true&font-family=system-ui,sans-serif&searchbox=true&browser-tab-title=Docsify-This%20ReadMe&edit-link-text=Suggest%20an%20Edit%20on%20GitHub&maxLevel=4&zoom-images=true&dark-mode=auto&code-copy=true&page-copy-button=true" target="_blank"><i class="fas fa-book-open fa-fw" style="margin-right:2px;"></i>Docsify-This ReadMe Docs</a><a class="navpill" href="https://discord.gg/docsify" target="_blank"><i class="fab fa-discord fa-fw" style="margin-right:2px;"></i>Docsify Discord</a><a class="navpill" href="https://github.com/hibbitts-design/docsify-this" target="_blank"><i class="fab fa-github fa-fw" style="margin-right:2px;"></i>GitHub</a></div>
+<div class="hd-mark-row"><a class="hd-mark" href="https://hibbittsdesign.org/">by <img src="images/hd-logo.png" width="83" height="178" alt="" data-no-zoom><span>HibbittsDesign.org</span></a></div>
   <div class="logoandtext">
     <img src='https://raw.githubusercontent.com/paulhibbitts/test-docsify-this/main/docs/images/icon.svg' alt='Docsify Logo' />
     <div class="title-with-version"><h1><span class="highlight">Docsify&#8288;&#8211;&#8288;This</span></h1><span class="version-tag">v2.3</span></div>
@@ -519,6 +567,8 @@ Drafting with help from a generative AI tool? Markdown is the plain text these t
 <div id='docsifythisdocsindex'>
 
 ## Everything You Need to Know about Docsify-This
+
+**Prefer a sidebar and search?** Read this as the [Docsify-This ReadMe Docs](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this/main&homepage=README.md&sidebar=true&font-family=system-ui,sans-serif&searchbox=true&browser-tab-title=Docsify-This%20ReadMe&edit-link-text=Suggest%20an%20Edit%20on%20GitHub&maxLevel=4&zoom-images=true&dark-mode=auto&code-copy=true&page-copy-button=true). The source is on [GitHub](https://github.com/hibbitts-design/docsify-this), and questions about Docsify itself are welcome on the [Docsify Discord](https://discord.gg/docsify).
 
 ### [1. Introduction and Overview](/?id=_1-introduction-and-overview)
 
@@ -3079,13 +3129,15 @@ By leveraging his extensive UX design expertise and systems-oriented approach, P
 
 ---
 
-This [open source project](https://github.com/hibbitts-design/docsify-this) is by Paul Hibbitts of [HibbittsDesign.org](https://hibbittsdesign.org/).
+This open-source project is by Paul Hibbitts of [HibbittsDesign.org](https://hibbittsdesign.org/).
 
 **🙇🏻‍♂️Special Thanks**  
 [Beau Shaw](https://github.com/DaddyWarbucks) for his [Remote Docsify](https://github.com/DaddyWarbucks/remote-docsify) example.  
 [Alan Levine](https://github.com/cogdog) for the inspiration of a consolidated ReadMe collection.
 
 [![Repo Updated Badge](https://badges.strrl.dev/updated/paulhibbitts/test-docsify-this)](https://badges.strrl.dev)
+
+[:fab fa-github fa-fw: View Docsify-This on GitHub](https://github.com/hibbitts-design/docsify-this ":class=navpill")
 
 </div>
 
