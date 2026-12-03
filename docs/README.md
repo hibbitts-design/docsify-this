@@ -29,7 +29,7 @@ body {
   align-items: center;
   gap: 7px;
   font-size: 16px;
-  color: #5c5e5a !important;
+  color: #6b6d68 !important;
   text-decoration: none !important;
 }
 
@@ -75,7 +75,7 @@ body {
     border-top-color: #334155;
   }
   .markdown-section a.hd-mark {
-    color: #c4c2bd !important;
+    color: #a8a6a1 !important;
   }
   .markdown-section a.hd-mark:hover,
   .markdown-section a.hd-mark:focus-visible {
