@@ -594,10 +594,10 @@ Docsify-This provides a quick way to transform and style [Markdown content](http
 
 With Docsify-This you can:
 
-- Transform online Markdown files into visually styled web pages or complete websites — no technical setup or web server required
+- Transform online Markdown files into visually styled web pages or complete websites – no technical setup or web server required
 - Present your materials, courses, documentation, and projects in a clean, professional style great for workshops, presentations, and online sharing
 - Maintain full control over your content by keeping files in their original locations, such as GitHub or Codeberg repositories
-- Style and customize web pages with a point-and-click Web Page Builder — no coding or technical expertise required
+- Style and customize web pages with a point-and-click Web Page Builder – no coding or technical expertise required
 - Enable easy collaboration with automatic "Edit this Page" links, making it simple for teams and communities to contribute content
 - Share your content seamlessly across multiple platforms (LMS, websites, social media, etc.) with flexible embedding options
 - Eliminate content duplication by publishing materials, courses, documentation, and projects from a single source across all your platforms
@@ -639,11 +639,14 @@ With Docsify-This you can:
 - Are building large, complex websites with hundreds of pages and advanced functionality
 - Prefer visual page builders and online WYSIWYG editing over Markdown
 
-**Still unsure?** Docsify-This is designed for easy entry _and_ exit — try it with your content risk-free. Your Markdown files can be used by other tools if your needs change. For more powerful Markdown file-based publishing with hosting capabilities, explore the open-source [Grav CMS](https://getgrav.org/) project.
+**Still unsure?** Docsify-This is designed for easy entry _and_ exit – try it with your content risk-free. Your Markdown files can be used by other tools if your needs change. For more powerful Markdown file-based publishing with hosting capabilities, explore the open-source [Grav CMS](https://getgrav.org/) project.
 
 > [!TIP]
 >
-> **Have guides or a course in Grav, or want to bring your Docsify site into Grav?** The [Grav Docsify Bridge](https://grav-docsify-bridge.hibbittsdesign.org/) moves open guides and courses between Docsify-This or a Docsify Starter Kit and [Grav Open Publishing Space](https://github.com/hibbitts-design/grav-skeleton-open-publishing-space) or [Open Course Space](https://github.com/hibbitts-design/grav-skeleton-open-course-space), in either direction, with the same Markdown. It can also bring a Pressbooks book or LMS course into Docsify: convert it with the [Pressbooks Converter](https://grav-pressbooks-converter.hibbittsdesign.org/) or [Common Cartridge Converter](https://grav-common-cartridge-converter.hibbittsdesign.org/) first, then upload the download to the bridge.
+> **Moving a guide or course in or out of Docsify?** The free [Docsify and Grav Site Tools](https://tools.hibbittsdesign.org/) can help:
+>
+> - [Grav Docsify Bridge](https://grav-docsify-bridge.hibbittsdesign.org/) – moves guides and courses between Docsify and Grav, in either direction
+> - [Pressbooks Converter](https://grav-pressbooks-converter.hibbittsdesign.org/) and [Common Cartridge Converter](https://grav-common-cartridge-converter.hibbittsdesign.org/) – bring in a Pressbooks book or LMS course, then the bridge moves it into Docsify
 
 ---
 
@@ -709,7 +712,7 @@ x2 BONUS: [SFU CMPT-363 Canvas Course](https://sfu.instructure.com/courses/2602)
 
 ---
 
-Docsify-This has been recognized as a finalist in the Open Infrastructure category for the [2024 Open Education Awards for Excellence](https://awards.oeglobal.org/2024-finalists/) — thank you to all Docsify.js.org maintainers and contributors, and to fellow open publishers, educators, and creators who share their open content with the rest of the world through Docsify-This.
+Docsify-This has been recognized as a finalist in the Open Infrastructure category for the [2024 Open Education Awards for Excellence](https://awards.oeglobal.org/2024-finalists/) – thank you to all Docsify.js.org maintainers and contributors, and to fellow open publishers, educators, and creators who share their open content with the rest of the world through Docsify-This.
 
 ---
 
@@ -731,9 +734,9 @@ Docsify-This has been recognized as a finalist in the Open Infrastructure catego
 
 The visual appearance of an online Markdown file displayed as a web page by Docsify-This can be altered in the following ways:
 
-- **Using the above Web Page Builder** — This point-and-click tool automatically generates the required Docsify-This URL with the necessary parameters
-- **Adding parameters directly to the Markdown File URL field** — You can append URL parameters (like `&link-color=cc0000&font-size=16px`) in the Web Page Builder's URL field for quick customization
-- **Manually adjusting URL parameters** — You can also manually modify the appearance by changing or adding specific parameters to the published Docsify-This URL
+- **Using the above Web Page Builder** – This point-and-click tool automatically generates the required Docsify-This URL with the necessary parameters
+- **Adding parameters directly to the Markdown File URL field** – You can append URL parameters (like `&link-color=cc0000&font-size=16px`) in the Web Page Builder's URL field for quick customization
+- **Manually adjusting URL parameters** – You can also manually modify the appearance by changing or adding specific parameters to the published Docsify-This URL
 
 For example, to display the Markdown file located at https://raw.githubusercontent.com/hibbitts-design/docsify-this-one-page-article/main/home.md with a Docsify sidebar including headings up to 3 levels, the published Docsify-This URL would be:
 
@@ -1117,7 +1120,7 @@ https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-des
 
 ##### search.resultSource<button type="button" class="copy-link" aria-label="Copy search.resultSource parameter" onclick="event.stopPropagation(); event.preventDefault(); navigator.clipboard.writeText('&search.resultSource=page').then(()=>{const b=this;const orig=b.textContent;b.textContent='copied!';setTimeout(()=>b.textContent=orig,1500)})">copy</button>
 
-Show page context (page title or full breadcrumb path) below each search result — helpful on multi-page sites with similarly named sections — with the optional **search.resultSource** parameter, for example:  
+Show page context (page title or full breadcrumb path) below each search result – helpful on multi-page sites with similarly named sections – with the optional **search.resultSource** parameter, for example:  
 https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-multiple-page-course-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&searchbox=true&search.resultSource=page. Defaults to `breadcrumb` when a custom Sidebar (`loadSidebar`) is loaded, otherwise `none`; override with `page` or `none`.
 
 ##### spotlight-headings<button type="button" class="copy-link" aria-label="Copy spotlight-headings parameter" onclick="event.stopPropagation(); event.preventDefault(); navigator.clipboard.writeText('&spotlight-headings=h2,h3').then(()=>{const b=this;const orig=b.textContent;b.textContent='copied!';setTimeout(()=>b.textContent=orig,1500)})">copy</button>
@@ -1228,7 +1231,7 @@ https://docsify-this.net?url-field=empty
 
 **Note:** The `url-field` parameter is used only for pre-populating the Web Page Builder form. Once you click "Publish as a Web Page", the resulting URL will use `basePath` and `homepage` parameters for the rendered page.
 
-?> You can even just type **docsify-this.net?** in front of an online Markdown file URL that you are viewing (such as files hosted on GitHub, Codeberg, or raw source files) to instantly set up the Docsify-This Web Page Builder with that file. Once the Web Page Builder loads, press the Return key — no need to leave the keyboard — to see Docsify-This display the Markdown file as a web page! For example, `https://docsify-this.net?https://github.com/hibbitts-design/docsify-this-one-page-course/blob/main/home.md`.
+?> You can even just type **docsify-this.net?** in front of an online Markdown file URL that you are viewing (such as files hosted on GitHub, Codeberg, or raw source files) to instantly set up the Docsify-This Web Page Builder with that file. Once the Web Page Builder loads, press the Return key – no need to leave the keyboard – to see Docsify-This display the Markdown file as a web page! For example, `https://docsify-this.net?https://github.com/hibbitts-design/docsify-this-one-page-course/blob/main/home.md`.
 
 ##### edit-link-checkbox
 ```html
@@ -2565,7 +2568,7 @@ Looking for some help with getting a Docsify custom-This instance up and running
 - [Font Awesome Icons](/?id=font-awesome-icons)
 - [Additional Docsify-This Examples and Templates](/?id=additional-docsify-this-examples-and-templates)
 - [Additional Docsify-This Learning Materials](/?id=additional-docsify-this-learning-materials)
-- [llms.txt](https://docsify-this.net/llms.txt) — machine-readable summary of Docsify-This
+- [llms.txt](https://docsify-this.net/llms.txt) – machine-readable summary of Docsify-This
 
 ---
 
@@ -2746,7 +2749,7 @@ If nesting content files is required, add the URL parameter ?relative-paths=true
 
 <!-- PATCH END -->
 
-Similarly, if your homepage file is nested more deeply than its `_sidebar.md`/`_navbar.md` files, add explicit `basePath` and `homepage` parameters to the Markdown File URL field, restating `homepage` relative to that `basePath` — for example: `.../docs/section/page.md?basePath=.../docs&homepage=section/page.md&sidebar=true&loadSidebar=_sidebar.md`.
+Similarly, if your homepage file is nested more deeply than its `_sidebar.md`/`_navbar.md` files, add explicit `basePath` and `homepage` parameters to the Markdown File URL field, restating `homepage` relative to that `basePath` – for example: `.../docs/section/page.md?basePath=.../docs&homepage=section/page.md&sidebar=true&loadSidebar=_sidebar.md`.
 
 ##### Matching Fonts with Your Destination Platform Content
 
