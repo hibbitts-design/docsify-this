@@ -49,6 +49,12 @@ body {
   text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
 }
 
+/* ".org" in regular weight, as in the HibbittsDesign.org graphic (the outer span's underline still runs under it) */
+.markdown-section a.hd-mark .hd-org {
+  font-weight: 400;
+  text-decoration: none;
+}
+
 .markdown-section a.hd-mark:hover,
 .markdown-section a.hd-mark:focus-visible {
   color: #3d6f9e !important;
@@ -81,7 +87,7 @@ body {
 <div id="docsifythis">
 
 <div class="docsifythisheader">
-<div class="hd-mark-row"><a class="hd-mark" href="https://hibbittsdesign.org/">by <img src="images/hd-logo.png" width="83" height="178" alt="" data-no-zoom><span>HibbittsDesign.org</span></a></div>
+<div class="hd-mark-row"><a class="hd-mark" href="https://hibbittsdesign.org/">by <img src="images/hd-logo.png" width="83" height="178" alt="" data-no-zoom><span>HibbittsDesign<span class="hd-org">.org</span></span></a></div>
   <div class="logoandtext">
     <img src='https://raw.githubusercontent.com/paulhibbitts/test-docsify-this/main/docs/images/icon.svg' alt='Docsify Logo' />
     <div class="title-with-version"><h1><span class="highlight">Docsify&#8288;&#8211;&#8288;This</span></h1><span class="version-tag">v2.3</span></div>
