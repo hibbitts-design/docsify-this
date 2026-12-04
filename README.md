@@ -1220,7 +1220,7 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
   </ul>
 
   <p>
-    <a href="https://canvas.sfu.ca/courses/44038/quizzes/166553" class="button primary">
+    <a href="https://canvas.sfu.ca/courses/3703/quizzes/10787" class="button primary">
       Required Reading Quiz due Jun 4th
     </a>
   </p>
@@ -1270,7 +1270,7 @@ Cropped to height of 350px on large screens, 175px on small screens.
 ##### button
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ":class=button")
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ":class=button")
 ```
 
 ```markdown
@@ -1289,7 +1289,7 @@ Cropped to height of 350px on large screens, 175px on small screens.
 ##### button-rounded
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ":class=button-rounded")
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ":class=button-rounded")
 ```
 
 ```markdown
@@ -1308,7 +1308,7 @@ Cropped to height of 350px on large screens, 175px on small screens.
 ##### button-secondary
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ":class=button-secondary")
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ":class=button-secondary")
 ```
 
 ```markdown
@@ -1327,7 +1327,7 @@ Cropped to height of 350px on large screens, 175px on small screens.
 ##### button-secondary-rounded
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ":class=button-secondary-rounded")
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ":class=button-secondary-rounded")
 ```
 
 ```markdown
@@ -1741,7 +1741,7 @@ CSS in Markdown file:
 Markdown:
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ":class=mybutton")
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ":class=mybutton")
 ```
 
 ---

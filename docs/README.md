@@ -1844,7 +1844,7 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
   </ul>
 
   <p>
-    <a href="https://canvas.sfu.ca/courses/44038/quizzes/166553" class="button primary">
+    <a href="https://canvas.sfu.ca/courses/3703/quizzes/10787" class="button primary">
       Required Reading Quiz due Jun 4th
     </a>
   </p>
@@ -1870,7 +1870,7 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
   </ul>
 
   <p>
-    <a href="https://canvas.sfu.ca/courses/44038/quizzes/166553" class="button primary">
+    <a href="https://canvas.sfu.ca/courses/3703/quizzes/10787" class="button primary">
       Required Reading Quiz due Jun 4th
     </a>
   </p>
@@ -1930,7 +1930,7 @@ Cropped to height of 350px on large screens, 175px on small screens.
 [Example Button](# ":class=button")
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ":class=button")
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ":class=button")
 ```
 
 <a class="button" href="#" target="_blank"><i class="fa fa-download fa-fw"></i>Example Button with Font Awesome Icon</a>
@@ -1953,7 +1953,7 @@ Cropped to height of 350px on large screens, 175px on small screens.
 [Example Rounded Button](# ":class=button-rounded")
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ":class=button-rounded")
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ":class=button-rounded")
 ```
 
 <a class="button-rounded" href="#" target="_blank"><i class="fa fa-download fa-fw"></i>Example Rounded Button with Font Awesome Icon</a>
@@ -1976,7 +1976,7 @@ Cropped to height of 350px on large screens, 175px on small screens.
 [Example Secondary Button](# ":class=button-secondary")
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ":class=button-secondary")
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ":class=button-secondary")
 ```
 
 <a class="button-secondary" href="#" target="_blank"><i class="fa fa-download fa-fw"></i>Example Secondary Button with Font Awesome Icon</a>
@@ -1999,7 +1999,7 @@ Cropped to height of 350px on large screens, 175px on small screens.
 [Example Secondary Rounded Button](# ":class=button-secondary-rounded")
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ":class=button-secondary-rounded")
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ":class=button-secondary-rounded")
 ```
 
 <a class="button-secondary-rounded" href="#" target="_blank"><i class="fa fa-download fa-fw"></i>Example Secondary Rounded Button with Font Awesome Icon</a>
@@ -2581,7 +2581,7 @@ CSS in Markdown file:
 Markdown:
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ":class=mybutton")
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ":class=mybutton")
 ```
 
 ---
