@@ -2624,7 +2624,6 @@ Looking for some help with getting a Docsify custom-This instance up and running
 - [Font Awesome Icons](/?id=font-awesome-icons)
 - [Additional Docsify-This Examples and Templates](/?id=additional-docsify-this-examples-and-templates)
 - [Additional Docsify-This Learning Materials](/?id=additional-docsify-this-learning-materials)
-- [llms.txt](https://docsify-this.net/llms.txt) – machine-readable summary of Docsify-This
 
 ---
 
@@ -2945,11 +2944,13 @@ You can support the display of AsciiDoc files in the Web Page Builder of your ow
 
 ##### Display of HedgeDocs Files
 
-The display of [HedgeDoc](https://hedgedoc.org/) files containing basic Markdown (as well as Mermaid and MathJax elements) is possible by manually using 'download' for the `homepage` URL parameter within a Docsify-This URL (not available in the Docsify-This.net Web Page Builder), for example: https://docsify-this.net?basePath=https://demo.hedgedoc.org/crN3ispNQdejWkUXXIXYQA&homepage=download
+The display of [HedgeDoc](https://hedgedoc.org/) files containing basic Markdown (as well as Mermaid and MathJax elements) is possible by manually using 'download' for the `homepage` URL parameter within a Docsify-This URL (not available in the Docsify-This.net Web Page Builder), for example: `https://docsify-this.net?basePath=https://your-hedgedoc-instance.org/NOTE-ID&homepage=download`
 
-Here is an additional example, using the HedgeDoc file https://demo.hedgedoc.org/oisWMy9ZS36PE6TvYhJC4A?both (seen in split-screen view) and rendered as a web page by Docsify-This https://docsify-this.net?basePath=https://demo.hedgedoc.org&homepage=oisWMy9ZS36PE6TvYhJC4A/download&edit-link=https://demo.hedgedoc.org/oisWMy9ZS36PE6TvYhJC4A?both&toc=true&edit-link-text=Edit%20this%20Page%20in%20HedgeDoc
+To add an Edit this Page link that opens the note in HedgeDoc's split-screen view, include the `edit-link` URL parameter, for example: `https://docsify-this.net?basePath=https://your-hedgedoc-instance.org&homepage=NOTE-ID/download&edit-link=https://your-hedgedoc-instance.org/NOTE-ID?both&toc=true&edit-link-text=Edit%20this%20Page%20in%20HedgeDoc`
 
-You can support HedgeDoc URLs (e.g. https://demo.hedgedoc.org/ip4SRxZYTEKa6JHr62XTiA) in the Web Page Builder of your own instance of Docsify-This by locating the line `var hedgedocInstances = '';` within the `index.html` file and include your HedgeDoc instances separated by commas, for example `var hedgedocInstances = 'demo.hedgedoc.org';`. Try out a demo instance of Docsify-This with support for demo.hedgedoc.org files at https://hibbitts-design.github.io/hedgedoc-docsify-this.
+This works with a HedgeDoc instance that shares its notes publicly, such as one you run yourself. The demo.hedgedoc.org instance asks visitors to accept its terms first, so its notes can't be shown by Docsify-This.
+
+You can support HedgeDoc URLs in the Web Page Builder of your own instance of Docsify-This by locating the line `var hedgedocInstances = '';` within the `index.html` file and include your HedgeDoc instances separated by commas, for example `var hedgedocInstances = 'hedgedoc.example.org';`.
 
 ##### Use of Camel Case (e.g. camelCase) Format for URL Parameters
 
