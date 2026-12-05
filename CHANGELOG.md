@@ -6,6 +6,9 @@
 * Preview cards (`embedly-card`) have a title for screen readers
 * Links inside callouts are a little darker in light mode, so they meet WCAG AA contrast
 * The Site Creator is now the Docsify Site Starter, and its links use the new name
+* The home page shows the HibbittsDesign.org mark, with links to the ReadMe Docs, GitHub and Discord where the documentation starts
+* The Web Page Builder no longer fills in HedgeDoc links for demo.hedgedoc.org (add your own instance to hedgedocInstances)
+* Updated ReadMe, including current Canvas and Moodle examples
 
 ## [2.3.0] - 12/01/2026
 
