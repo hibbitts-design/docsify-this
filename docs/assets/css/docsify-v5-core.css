@@ -514,6 +514,12 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   }
 }
 
+/* A banner is decoration, so a click doesn't zoom it (the Zoom Image plugin can't skip a class); a banner inside a
+   link is left alone, so the link still works */
+.markdown-section :not(a) > .banner-image {
+  pointer-events: none;
+}
+
 .markdown-section .banner-tall-image {
   width: 100%;
   height: 175px;
