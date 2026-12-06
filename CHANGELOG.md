@@ -9,7 +9,7 @@
 * The home page shows the HibbittsDesign.org mark, with links to the ReadMe Docs, GitHub and Discord where the documentation starts
 * The Web Page Builder no longer fills in HedgeDoc links for demo.hedgedoc.org (add your own instance to hedgedocInstances)
 * Banner images don't zoom when clicked (with `zoom-images=true`)
-* The Publish as a Web Page button is a slightly deeper green, the same as the Docsify Site Starter's Download button, and no longer brightens or shows an outline on hover
+* The Publish as a Web Page button is a slightly deeper green, the same as the Docsify Site Starter's Download button, and turns a shade darker on hover
 * Updated ReadMe, including current Canvas and Moodle examples
 
 ## [2.3.0] - 12/01/2026
