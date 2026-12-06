@@ -10,6 +10,9 @@
 * The Web Page Builder no longer fills in HedgeDoc links for demo.hedgedoc.org (add your own instance to hedgedocInstances)
 * Banner images don't zoom when clicked (with `zoom-images=true`)
 * The Publish as a Web Page button is a slightly deeper green, the same as the Docsify Site Starter's Download button, and turns a shade darker on hover
+* Buttons have white text in dark mode too, so they meet WCAG AA contrast
+* The "Published by Docsify-This" line is a shade darker, so it meets WCAG AA contrast
+* The Copy buttons beside each option are 24px tall, the WCAG 2.2 minimum
 * Updated ReadMe, including current Canvas and Moodle examples
 
 ## [2.3.0] - 12/01/2026
