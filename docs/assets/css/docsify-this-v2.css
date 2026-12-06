@@ -4,6 +4,9 @@
 :root #docsifythis {
   /* Core brand color */
   --dt-accent-color: #16a34a;
+  /* Key buttons (Publish as a Web Page): a slightly deeper green, the same as the Docsify Site Starter's Download button,
+     so white text on it meets WCAG AA contrast (4.6:1) */
+  --dt-action-color: #158740;
 
   /* Light theme colors */
   --dt-bg-primary: #ffffff;
@@ -611,9 +614,8 @@ input[type="color"]:focus {
   width: 260px;
   padding: 14px 22px;
   line-height: 1.3rem;
-  background-color: var(--dt-accent-color);
+  background-color: var(--dt-action-color);
   text-decoration: none;
-  /* 19px bold counts as large text, which needs WCAG AA contrast of 3:1: white on the accent green is 3.3:1 */
   font-size: 19px;
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -631,11 +633,13 @@ input[type="color"]:focus {
   transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+/* on hover it lifts, as in the Docsify Site Starter: no brightening, so its white text keeps its contrast, and no
+   outline (Docsify's theme gives buttons one on hover; a keyboard focus ring still shows) */
 #docsifythisurlbuilder .docsifythisurlbuilderprimarybutton:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 20px -5px rgba(22, 163, 74, 0.25),
     0 4px 6px -2px rgba(22, 163, 74, 0.1);
-  filter: brightness(1.05);
+  outline: none;
 }
 
 @media (max-width: 480px) {
