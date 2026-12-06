@@ -90,7 +90,7 @@ html body:has(.app-nav:empty) .markdown-section {
 
 .markdown-section .button[class="button"] {
   cursor: pointer !important;
-  color: var(--color-mono-min);
+  color: #fff;   /* white in light and dark modes, on the theme colour */
   height: auto !important;
   display: inline-block !important;
   padding: 10px !important;
@@ -108,7 +108,7 @@ html body:has(.app-nav:empty) .markdown-section {
 
 .markdown-section a.button[class="button"] {
   cursor: pointer;
-  color: var(--color-mono-min);
+  color: #fff;
   text-decoration: none !important;
   outline: transparent !important;
 }
@@ -135,7 +135,7 @@ html body:has(.app-nav:empty) .markdown-section {
 
 .markdown-section .button-rounded {
   cursor: pointer;
-  color: var(--color-mono-min);
+  color: #fff;
   height: auto;
   display: inline-block;
   padding: 10px min(20px, 5%) 10px min(20px, 5%);
@@ -148,7 +148,7 @@ html body:has(.app-nav:empty) .markdown-section {
 
 .markdown-section a.button-rounded {
   cursor: pointer;
-  color: var(--color-mono-min);
+  color: #fff;
   text-decoration: none !important;
 }
 

@@ -279,7 +279,7 @@ input[type="checkbox"] {
   background: transparent;
   border: none;
   font-family: inherit;
-  min-height: 22px;
+  min-height: 24px;   /* WCAG 2.2 target size */
 }
 
 #docsifythis .copy-link:hover {
