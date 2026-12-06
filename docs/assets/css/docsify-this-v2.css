@@ -629,14 +629,13 @@ input[type="color"]:focus {
   overflow: visible;
   word-wrap: break-word;
   text-align: center;
-  transform: translateY(0);
   transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* on hover it lifts, as in the Docsify Site Starter: no brightening, so its white text keeps its contrast, and no
-   outline (Docsify's theme gives buttons one on hover; a keyboard focus ring still shows) */
+/* on hover a shade darker, with a larger shadow, as in the Docsify Site Starter: nothing moves, white on it is 5.0:1,
+   and no outline (Docsify's theme gives buttons one on hover; a keyboard focus ring still shows) */
 #docsifythisurlbuilder .docsifythisurlbuilderprimarybutton:hover {
-  transform: translateY(-2px);
+  background-color: #15803d;
   box-shadow: 0 10px 20px -5px rgba(22, 163, 74, 0.25),
     0 4px 6px -2px rgba(22, 163, 74, 0.1);
   outline: none;
