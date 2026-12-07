@@ -89,7 +89,7 @@ body {
 <div class="docsifythisheader">
 <div class="hd-mark-row"><a class="hd-mark" href="https://hibbittsdesign.org/">by <img src="images/hd-logo.png" width="83" height="178" alt="" data-no-zoom><span>HibbittsDesign<span class="hd-org">.org</span></span></a></div>
   <div class="logoandtext">
-    <img src='https://raw.githubusercontent.com/paulhibbitts/test-docsify-this/main/docs/images/icon.svg' alt='Docsify Logo' />
+    <img src='images/icon.svg' alt='' />
     <div class="title-with-version"><h1><span class="highlight">Docsify&#8288;&#8211;&#8288;This</span></h1><span class="version-tag">v2.3</span></div>
   </div>
 </div>
