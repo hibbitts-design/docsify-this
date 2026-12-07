@@ -13,6 +13,7 @@
 * Buttons have white text in dark mode too, so they meet WCAG AA contrast
 * The "Published by Docsify-This" line is a shade darker, so it meets WCAG AA contrast
 * The Copy buttons beside each option are 24px tall, the WCAG 2.2 minimum
+* The home page's card titles use its lighter link colour in dark mode, so they meet WCAG AA contrast
 * Updated ReadMe, including current Canvas and Moodle examples
 
 ## [2.3.0] - 12/01/2026
