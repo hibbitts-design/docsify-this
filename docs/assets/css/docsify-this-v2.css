@@ -67,6 +67,7 @@
   #docsifythis li a:not(.button, .button-rounded),
   #docsifythis h3:not(#quickstart-⚡) a,
   #docsifythis h4 a,
+  #docsifythis :is(.card, .card-rounded) h2 a,   /* card titles */
   #docsifythis summary,
   #docsifythis .copy-link {
     color: var(--dt-content-link-color);
