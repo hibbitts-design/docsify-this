@@ -170,6 +170,9 @@
 
       if (url) {
 
+        // a link to a heading or line in the file, such as .../home.md#setup, opens the whole file
+        url = url.split('#')[0];
+
         if (isValidUrl(url)) {
 
           var docsifyURL = window.location.href
@@ -194,6 +197,7 @@
           } else if (url.includes("raw.githubusercontent.com")) {
             var gitlinkPageURL = url;
             gitlinkPageURL = gitlinkPageURL.replace('raw.githubusercontent.com', 'github.com');
+            gitlinkPageURL = gitlinkPageURL.replace('/refs/heads/', '/');   // GitHub's Raw button gives .../refs/heads/main/home.md
             gitlinkPageURL = gitlinkPageURL.replace(/\/main/, '/blob/main');
             gitlinkPageURL = gitlinkPageURL.replace(/\/master/, '/blob/master');
           } else if (url.includes("gist.githubusercontent.com")) {
@@ -1782,6 +1786,7 @@
 
                         if (currentBasePath.includes("githubusercontent.com")) {
                           editThisPageLink = editThisPageLink.replace('raw.githubusercontent.com', existingEditThisPageLink.includes('github.dev') ? 'github.dev' : 'github.com')
+                            .replace('/refs/heads/', '/')   // GitHub's Raw button gives .../refs/heads/main/home.md
                             .replace(/\/main/, '/blob/main')
                             .replace(/\/master/, '/blob/master');
                         } else if (currentBasePath.includes("codeberg.page")) {
