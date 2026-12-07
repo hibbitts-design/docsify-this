@@ -19,6 +19,7 @@
 * The Web Page Builder opens a file from a link to one of its headings or lines, such as .../home.md#setup
 * The Web Page Builder's edit link works with GitHub's Raw button addresses (.../refs/heads/main/...)
 * Messages and the ReadMe say "web server" throughout, and a "Websever" typo is fixed
+* The home page logo loads from the site itself, and screen readers skip it, as the name beside it says the same
 * Updated ReadMe, including current Canvas and Moodle examples
 
 ## [2.3.0] - 12/01/2026
