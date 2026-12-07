@@ -646,7 +646,7 @@ What do you think about Docsify-This so far? Help shape its direction by sharing
 
 #### What Problem Does Docsify-This Solve?
 
-Docsify-This provides a quick way to transform and style [Markdown content](https://www.markdownguide.org/basic-syntax/) into visually appealing web pages without requiring a webserver, website setup, build process, or in-depth technical knowledge. Designed to support OER and open publishing workflows, it enables almost instant publishing and seamless content distribution across multiple platforms.
+Docsify-This provides a quick way to transform and style [Markdown content](https://www.markdownguide.org/basic-syntax/) into visually appealing web pages without requiring a web server, website setup, build process, or in-depth technical knowledge. Designed to support OER and open publishing workflows, it enables almost instant publishing and seamless content distribution across multiple platforms.
 
 With Docsify-This you can:
 
@@ -680,7 +680,7 @@ With Docsify-This you can:
 - Want to present existing Markdown content for workshops, presentations, or online sessions
 - Want a cleaner, more readable view of existing README or Markdown files on GitHub or Codeberg, without changing the source files
 - Are a student whose instructor shares course notes on GitHub, and want a better way to read them, including on mobile
-- Prefer simple, low-maintenance publishing (set it and forget it, no webserver needed)
+- Prefer simple, low-maintenance publishing (set it and forget it, no web server needed)
 - Value keeping content in portable Markdown files with platform independence
 - Value open education resource (OER) principles and open publishing workflows
 - Are interested in using GitHub/Codeberg for version control and team collaboration
@@ -1719,8 +1719,8 @@ _Docsify-This.net open and collaborative workflow using GitHub Markdown files._
 </div>
 <div class="column">
 
-![Docsify-This.net workflow using Webserver Markdown files](images/docsify-this-webserver.jpg ":class=image-border-rounded")
-_Docsify-This.net workflow using Webserver Markdown files._
+![Docsify-This.net workflow using web server Markdown files](images/docsify-this-webserver.jpg ":class=image-border-rounded")
+_Docsify-This.net workflow using web server Markdown files._
 
 </div>
 </div>
@@ -2600,11 +2600,11 @@ You can also have an instance of Docsify-This run on [Codeberg](https://codeberg
 
 Alternatively, you can upload the files in the Docsify-This `/docs` folder into a newly created Codeberg repository and then manually enable [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/). An example Docsify-This instance running on Codeberg is available at https://codeberg.org/paulhibbitts/docsify-this-app, which uses a Branch renamed to `pages`.
 
-##### Webserver Instance
+##### Web Server Instance
 
-If you want to run Docsify-This on your own Websever, create a destination folder on your server and then copy the files within the Docsify-This folder `/docs` to your newly created server folder. You could also use this `docs` folder as a custom domain root.
+If you want to run Docsify-This on your own web server, create a destination folder on it and then copy the files within the Docsify-This folder `/docs` to that folder. You could also use this `docs` folder as a custom domain root.
 
-A more future-friendly setup would be to fork the Docsify-This repository (to support getting upstream updates) and use a GitHub Action such as [FTP-Deploy](https://github.com/SamKirkland/FTP-Deploy-Action) to deploy all changed repository files to a webserver.
+A more future-friendly setup would be to fork the Docsify-This repository (to support getting upstream updates) and use a GitHub Action such as [FTP-Deploy](https://github.com/SamKirkland/FTP-Deploy-Action) to deploy all changed repository files to a web server.
 
 ##### Limiting File Domains
 
@@ -2982,8 +2982,8 @@ There are multiple ways to get a raw Markdown file available online, here are th
 
 **Personal or Organizational Website:**
 
-1. Obtain login information for your server
-2. Upload the Markdown file to your server
+1. Obtain login information for your web server
+2. Upload the Markdown file to your web server
 3. Navigate to the location of that file, view the contents in your Browser, and copy/paste that URL into the Docsify-This **Markdown File URL** field
 
 ---

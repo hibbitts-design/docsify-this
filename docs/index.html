@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <title>Docsify-This | Instantly Publish Markdown Files as Web Pages</title>
   <meta name="description"
-    content="Docsify-This turns online Markdown files, including README files on GitHub or Codeberg, into clean, readable web pages you can share, embed, or present. No setup or server needed, and your source files stay unchanged. Open-source and great for documentation, course materials, and lightweight publishing.">
+    content="Docsify-This turns online Markdown files, including README files on GitHub or Codeberg, into clean, readable web pages you can share, embed, or present. No setup or web server needed, and your source files stay unchanged. Open-source and great for documentation, course materials, and lightweight publishing.">
   <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- <link rel="icon" href="assets/favicon/favicon.png"> -->
@@ -1928,10 +1928,10 @@
                       relativePathsNote = "\n\nIf this link is in a page inside a subfolder, try adding `&relative-paths=true` after the existing URL parameters (or choose the **Links Within a Site** option in the Web Page Builder under **Advanced Web Page Builder Options**).";
                     }
                     // PATCH END
-                    errorMessage = `Looks like the file **${file}** couldn't be found on the server. Please check if the **basePath** and **homepage** URL parameters are correct or if the file has been moved or deleted.${publicRepoNote}${relativePathsNote}\n\nError code ${status}`;
+                    errorMessage = `Looks like the file **${file}** couldn't be found on the web server. Please check if the **basePath** and **homepage** URL parameters are correct or if the file has been moved or deleted.${publicRepoNote}${relativePathsNote}\n\nError code ${status}`;
                     break;
                   case 500:
-                    errorMessage = `The server encountered an internal error while trying to fetch **${file}**.\nError code ${status}`;
+                    errorMessage = `The web server encountered an internal error while trying to fetch **${file}**.\nError code ${status}`;
                     break;
                   case 403:
                     errorMessage = `Access to **${file}** is forbidden. You may not have the necessary permissions to view this file.\nError code ${status}`;
@@ -1941,8 +1941,8 @@
                     break;
                   case 0:
                     errorMessage = `An error occurred while trying to fetch **${file}**. This could be due to one of the following reasons:
-                    \n- Cross-Origin Request Blocked: The server at the requested origin may not allow cross-origin requests. Please check the server's [CORS settings](https://www.w3.org/wiki/CORS_Enabled).
-                    \n- Network Issue: There may be a problem with your internet connection or the server could be unreachable.
+                    \n- Cross-Origin Request Blocked: The web server at the requested origin may not allow cross-origin requests. Please check the web server's [CORS settings](https://www.w3.org/wiki/CORS_Enabled).
+                    \n- Network Issue: There may be a problem with your internet connection or the web server could be unreachable.
                     \n- Request Aborted: The request might have been canceled before it could complete.
                     \n- File Not Found (404): The file might not exist or the URL could be incorrect, but the error response was blocked due to cross-origin restrictions.\n\nError code ${status}`;
                     break;
