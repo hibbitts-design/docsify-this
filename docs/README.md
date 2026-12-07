@@ -1885,10 +1885,10 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
 <span class="badge"> Tue Jun 12th 11:59pm PDT</span>
 ```
 
-<span class='badge' style='--badge-bg-color: #0164db;'> Example Badge with Custom Background Color</span>
+<span class='badge' style='--badge-bg-color: #0164db; --badge-text-color: #fff;'> Example Badge with Custom Background Color and White Text</span>
 
 ```html
-<span class="badge" style="--badge-bg-color: #0164db;">
+<span class="badge" style="--badge-bg-color: #0164db; --badge-text-color: #fff;">
   Tue Jun 12th 11:59pm PDT</span>
 ```
 
