@@ -63,7 +63,7 @@
     --dt-danger-color: #f87171;
   }
 
-  #docsifythis p a:not(.button, .button-rounded),   /* buttons keep their own colours */
+  #docsifythis p a:not(.button, .button-rounded, .mybutton),   /* buttons, and the custom class example, keep their own colours */
   #docsifythis li a:not(.button, .button-rounded),
   #docsifythis h3:not(#quickstart-⚡) a,
   #docsifythis h4 a,
