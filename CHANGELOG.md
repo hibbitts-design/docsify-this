@@ -16,6 +16,8 @@
 * The home page's card titles use its lighter link colour in dark mode, so they meet WCAG AA contrast
 * The ReadMe's custom background badge example has white text, so it meets WCAG AA contrast in light and dark modes
 * The ReadMe's custom CSS class button example keeps its red text in dark mode, so it meets WCAG AA contrast
+* The Web Page Builder opens a file from a link to one of its headings or lines, such as .../home.md#setup
+* The Web Page Builder's edit link works with GitHub's Raw button addresses (.../refs/heads/main/...)
 * Updated ReadMe, including current Canvas and Moodle examples
 
 ## [2.3.0] - 12/01/2026
