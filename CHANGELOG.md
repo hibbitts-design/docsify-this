@@ -2,6 +2,9 @@
 
 ## [2.3.1] - XX/XX/2026
 
+**New:**
+* Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
+
 **Improved:**
 * Preview cards (`embedly-card`) have a title for screen readers
 * Links inside callouts are a little darker in light mode, so they meet WCAG AA contrast
