@@ -1150,6 +1150,48 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   margin-top: .25rem;
 }
 
+/* Side card images – card-images-side, added to a card list (best with card-list-rows): each card's top image sits in a
+   column on the left, trimmed to fill the card's height, with its label, title and text on the right – as in Grav Open
+   Publishing Space's side card layout. On phones the image goes back on top. Add card-images-portrait too to show
+   each image whole (such as a book cover) instead of trimmed */
+@media screen and (min-width: 601px) {
+  .markdown-section .card-images-side > :is(.card, .card-rounded):has(> p:first-child > img) {   /* (a :has inside :has isn't allowed) */
+    position: relative;
+    min-height: 9rem;
+    padding-left: calc(12rem + 1.25rem);
+  }
+
+  .markdown-section .card-images-side > :is(.card, .card-rounded) > p:has(img):first-child {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 12rem;
+    margin: 0;
+  }
+
+  .markdown-section .card-images-side > :is(.card, .card-rounded) > p:has(img):first-child img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .markdown-section .card-images-side > :is(.card, .card-rounded) > p:has(img):first-child + * {
+    margin-top: 0;
+  }
+
+  /* with card-images-portrait: the whole image, centred on its band */
+  .markdown-section .card-images-side.card-images-portrait > :is(.card, .card-rounded) > p:has(img):first-child img {
+    width: 100%;
+    object-fit: contain;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .markdown-section .card-images-side > :is(.card, .card-rounded) > p:has(img):first-child img {
+    height: 10rem;
+  }
+}
+
 /* Guide cover – a small cover image with the guide's details beside it, at the top of a guide home, as in
    <div class="guide-cover"> with the image, then a <div> holding the # title, subtitle, author(s),
    <small>edition</small>, licence (":class=navpill") and Start Reading button. Stacks on phones. */

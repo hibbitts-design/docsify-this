@@ -1765,6 +1765,7 @@ For example, to edit GitHub Markdown files on your desktop you would do the foll
 - [card-list](/?id=card-list)
 - [card-list-guides/card-list-courses/card-list-sections](/?id=card-list-guidescard-list-coursescard-list-sections)
 - [card-list-rows](/?id=card-list-rows)
+- [card-images-side](/?id=card-images-side)
 - [card-lines-2/card-lines-3](/?id=card-lines-2card-lines-3)
 - [card-rounded](/?id=card-rounded)
 - [embedly-card](/?id=embedly-card)
@@ -2228,6 +2229,50 @@ A card list in rows: one card per row, across the page, for cards without images
  <div class="card">
 
  ## [Third Section](#)
+
+ </div>
+</div>
+```
+
+##### card-images-side
+
+Add to `card-list-rows` to put each card's image in a column on the left, with its title and text on the right – as in Grav Open Publishing Space's side card layout. On phones the image goes back on top. Add `card-images-portrait` too to show each image whole (such as a book cover) instead of trimmed.
+
+<div class="card-list-rows card-images-side">
+ <div class="card">
+
+ ![](images/mountain.jpg)
+
+ ## [First Section](#)
+
+ A short description of this section.
+
+ </div>
+ <div class="card">
+
+ ![](images/mountain.jpg)
+
+ ## [Second Section With a Longer Title](#)
+
+ </div>
+</div>
+
+```html
+<div class="card-list-rows card-images-side">
+ <div class="card">
+
+ ![](images/mountain.jpg)
+
+ ## [First Section](#)
+
+ A short description of this section.
+
+ </div>
+ <div class="card">
+
+ ![](images/mountain.jpg)
+
+ ## [Second Section With a Longer Title](#)
 
  </div>
 </div>
