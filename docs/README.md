@@ -548,6 +548,8 @@ Page layout:
 1. Choose a **Page layout** (try **Docsify Sidebar** for enhanced navigation)
 1. Tap on the link  **Show More Page Appearance Options »** and select from available choices
 1. Tap on the button **Publish as a Web Page**
+1. Copy the address from the new tab to share the rendered page. **Copy a link to this page setup** reopens the builder with the file and options filled in.
+1. Open the rendered link in a private window or [a separate browser profile](https://cloudbrowser.tv/browser-in-browser). Check that the expected Markdown heading appears while you are signed out.
 
 No online Markdown file handy? **Copy and paste this example URL** – an overview of the Markdown syntax:
 
