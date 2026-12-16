@@ -27,6 +27,7 @@
 * Messages and the ReadMe say "web server" throughout, and a "Websever" typo is fixed
 * The home page logo loads from the site itself, and screen readers skip it, as the name beside it says the same
 * Updated ReadMe, including current Canvas and Moodle examples
+* Banners grow with large text, such as the 36px of a presented page, so they no longer become a thin strip
 
 **Fixed:**
 * With a sidebar or navbar, the Web Page Builder's 'Edit this Page' link goes to each page's own file, not the repository's folder
