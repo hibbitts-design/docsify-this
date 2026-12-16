@@ -763,6 +763,11 @@ input[type="color"]:focus {
   #docsifythisurlbuilder label:has(input[name="pagestyle"])::after {
     background-color: color-mix(in srgb, #4f46e5 18%, transparent);
   }
+
+  /* The pictures are drawn for light mode, so in dark mode the ones not chosen are dimmed a little, to take the glare off */
+  #docsifythisurlbuilder [type="radio"]:not(:checked)+img {
+    filter: brightness(0.85);
+  }
 }
 
 #docsifythisurlbuilder input[type="number"] {
