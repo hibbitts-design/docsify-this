@@ -702,7 +702,6 @@ input[type="color"]:focus {
 
 #docsifythisurlbuilder [type="radio"]+img {
   cursor: pointer;
-  margin-right: 0.5rem;
   border-radius: 6px;
   opacity: .9;
   transition: all 0.2s ease;
@@ -723,8 +722,23 @@ input[type="color"]:focus {
   outline-offset: 3px;
 }
 
+/* Hover: a lighter outline shows the other layouts can be chosen (only with a mouse, so it doesn't stick after a tap) */
+@media (hover: hover) {
+  #docsifythisurlbuilder label:hover [type="radio"]:not(:checked)+img {
+    outline: 3px solid color-mix(in srgb, var(--dt-link-color) 40%, transparent);
+  }
+}
+
+/* The chosen layout's caption matches its outline */
+#docsifythisurlbuilder [type="radio"]:checked~figcaption {
+  color: var(--dt-link-color);
+  font-weight: 600;
+}
+
 /* Radio label modern styling */
+/* The space between layouts is on each choice, not its picture, so it stays when the pictures shrink on phones */
 #docsifythisurlbuilder label:has(input[type="radio"]) {
+  margin-right: 0.75rem;
   opacity: 0.9;
   transition: all 0.2s ease;
 }
@@ -760,10 +774,18 @@ input[type="color"]:focus {
   line-height: 1.2rem;
 }
 
+/* On phones the layout pictures are narrow, so smaller captions keep their words whole */
+@media (max-width: 480px) {
+  #docsifythisurlbuilder figcaption {
+    font-size: 15px;
+  }
+}
+
 /* Radio button layout options - add space above labels */
 /* FALLBACK: For browsers that don't support :has() */
 #docsifythisurlbuilder label[data-pagestyle-radio="true"] {
   margin-top: .10rem;
+  margin-right: 0.75rem;
 }
 
 /* MODERN: For browsers that support :has() */
