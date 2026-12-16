@@ -100,7 +100,7 @@ Drafting with help from a generative AI tool? Markdown is the plain text these t
 >
 > **Sharing or reading course notes on GitHub or Codeberg?** See [Creating GitHub Course Notes for Docsify-This](https://hibbittsdesign.org/creating-github-course-notes.html) if you're an instructor, or [Viewing an Instructor's GitHub Course Notes with Docsify-This](https://hibbittsdesign.org/viewing-github-course-notes.html) if you're a student.
 >
-> **Starting a guide or course from scratch?** Answer a few questions in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), see a live preview, and publish it to a new GitHub or Codeberg repository right from your browser, with its Docsify-This link ready to share.
+> **Starting a guide, textbook or course from scratch?** Answer a few questions in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), see a live preview, and publish it to a new GitHub or Codeberg repository right from your browser, with its Docsify-This link ready to share.
 >
 > **Questions along the way?** Feel free to [get in touch](https://docsify-this.net/#/contact.md).
 
