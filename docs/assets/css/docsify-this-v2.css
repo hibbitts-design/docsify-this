@@ -717,15 +717,19 @@ input[type="color"]:focus {
   position: relative;
 }
 
+/* Keyboard focus: the outline moves out a little, so tabbing to the layouts shows where you are */
+#docsifythisurlbuilder [type="radio"]:focus-visible+img {
+  outline: 3px solid var(--dt-link-color);
+  outline-offset: 3px;
+}
+
 /* Radio label modern styling */
 #docsifythisurlbuilder label:has(input[type="radio"]) {
-  filter: grayscale(100%);
   opacity: 0.9;
   transition: all 0.2s ease;
 }
 
 #docsifythisurlbuilder label:has(input[type="radio"]:checked) {
-  filter: grayscale(0%);
   opacity: 1;
   transform: scale(1.02);
   z-index: 1;
