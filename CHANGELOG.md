@@ -4,8 +4,10 @@
 
 **New:**
 * Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
+* The Web Page Builder's 'Edit this Page' link can go to the whole repository (one link on every page), in its own 'Edit this Page' Options section, also with `edit-link-type=repo`
 
 **Improved:**
+* The Web Page Builder's option sections are grouped by look, layout, what's on each page and site files, with the 'Edit this Page' options under Show More Page Appearance Options
 * Preview cards (`embedly-card`) have a title for screen readers
 * Links inside callouts are a little darker in light mode, so they meet WCAG AA contrast
 * The Site Creator is now the Docsify Site Starter, and its links use the new name
@@ -24,6 +26,9 @@
 * Messages and the ReadMe say "web server" throughout, and a "Websever" typo is fixed
 * The home page logo loads from the site itself, and screen readers skip it, as the name beside it says the same
 * Updated ReadMe, including current Canvas and Moodle examples
+
+**Fixed:**
+* With a sidebar or navbar, the Web Page Builder's 'Edit this Page' link goes to each page's own file, not the repository's folder
 
 ## [2.3.0] - 12/01/2026
 
