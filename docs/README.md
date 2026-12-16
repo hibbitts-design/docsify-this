@@ -115,7 +115,7 @@ body {
 
 <h1 style="margin-top:6px;"><span class="subhead">Instantly Turn Markdown Files into Styled Web Pages and&nbsp;Sites</span></h1>
 
-This open-source web app, built on [Docsify](https://docsify.js.org), makes [Markdown](https://en.wikipedia.org/wiki/Markdown) publishing as simple as providing a file link. Publish and style pages or whole sites from GitHub or Codeberg – for reading, embedding or presenting – with no web server setup.  
+This open-source web app, built on [Docsify](https://docsify.js.org), makes [Markdown](https://en.wikipedia.org/wiki/Markdown) publishing as simple as providing a file link. Publish and style pages or whole sites from GitHub or Codeberg for reading, embedding or presenting – with no web server setup.  
 
 <div id="docsifythisurlbuilder">
 
