@@ -360,16 +360,23 @@ Page layout:
 
 ### 'Edit this Page' Options
 
-<div class="docsifythisurlbuilderoptionsline"><div class="stackedlabeldropdown">
+<div class="clearfix" style="overflow: hidden; margin-top: 5px;">
+
+<div class="stackedlabeldropdown">
   <label for="editlinktype">Link to:</label>
   <select class="docsifythisurlbuilderoptionsline" id="editlinktype" name="editlinktype" onchange="editLinkTypeChanged()">
     <option value="page" selected>Each page's own file</option>
     <option disabled="disabled">──</option>
-    <option value="repo">The whole repository (the same link on every page)</option>
+    <option value="repo">The whole repository</option>
   </select>
-</div></div>
+</div>
 
-<div class="docsifythisurlbuilderoptionsline">Text of 'Edit this Page' link:<br><input aria-label="Text of 'Edit this Page' link" type="text" maxlength="60" value="Edit this Page" id="editLinkText" name="editLinkText"/></div>
+<div class="stackedlabeldropdown">
+  <label for="editLinkText">Link text:</label>
+  <input class="docsifythisurlbuilderoptionsline" type="text" maxlength="60" value="Edit this Page" id="editLinkText" name="editLinkText" style="height: 38px; width: 200px;"/>
+</div>
+
+</div>
 
 <div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="editLinkTopCheck"/><label for="editLinkTopCheck">Show 'Edit this Page' link at top of page</label></div>
 
