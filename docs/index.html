@@ -251,7 +251,7 @@
               }
               // The repository's main page on GitHub or Codeberg ('' elsewhere)
               const repoPageURL = getRepoPageURL(gitlinkPageURL);
-              const linkToRepo = document.querySelector('#editLinkTypeRepo').checked;
+              const linkToRepo = document.getElementById('editlinktype').value === 'repo';
               if (linkToRepo && repoPageURL) {
                 // one link to the whole repository on every page, with a folder emoji
                 gitlinkPageURL = repoPageURL;
@@ -979,7 +979,7 @@
       document.getElementById("linkcolorpreview").style.backgroundColor = '#0374B5';
       document.getElementById("imageCaptions").checked = false;
       document.getElementById("editLinkText").value = 'Edit this Page';
-      document.getElementById("editLinkTypePage").checked = true;
+      document.getElementById("editlinktype").value = "page";
       document.getElementById("editLinkTopCheck").checked = false;
       document.getElementById("sidebarposition").value = 'left';
       document.getElementById("toch1").checked = true;
@@ -1172,7 +1172,7 @@
     function editLinkTypeChanged() {
       // Swaps the link's default text to match the choice, leaving any text of your own as it is
       const textField = document.getElementById('editLinkText');
-      const linkToRepo = document.getElementById('editLinkTypeRepo').checked;
+      const linkToRepo = document.getElementById('editlinktype').value === 'repo';
       if (linkToRepo && textField.value === 'Edit this Page') {
         textField.value = 'Source Markdown Files';
       }
@@ -2675,7 +2675,7 @@
             // A link to the whole repository: asked for with edit-link-type=repo, or an edit-link that is a repository's main page
             const editLinkParam = getURLParameterByName(['edit-link', 'editLink'], null, null, window.location.href, true);
             if ((getURLParameterByName(['edit-link-type', 'editLinkType'], null, null, window.location.href, true) === 'repo') || (editLinkParam && getRepoPageURL(editLinkParam) === editLinkParam.replace(/\/$/, ''))) {
-              document.getElementById("editLinkTypeRepo").checked = true;
+              document.getElementById("editlinktype").value = "repo";
               editLinkTypeChanged();
             }
 

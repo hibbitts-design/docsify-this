@@ -360,9 +360,14 @@ Page layout:
 
 ### 'Edit this Page' Options
 
-<div class="docsifythisurlbuilderoptionsline">Link to:</div>
-<div class="docsifythisurlbuilderoptionsindentedline"><input type="radio" name="editlinktype" id="editLinkTypePage" value="page" onchange="editLinkTypeChanged()" checked/> <label for="editLinkTypePage">Each page's own file</label></div>
-<div class="docsifythisurlbuilderoptionsindentedline"><input type="radio" name="editlinktype" id="editLinkTypeRepo" value="repo" onchange="editLinkTypeChanged()"/> <label for="editLinkTypeRepo">The whole repository (the same link on every page)</label></div>
+<div class="docsifythisurlbuilderoptionsline"><div class="stackedlabeldropdown">
+  <label for="editlinktype">Link to:</label>
+  <select class="docsifythisurlbuilderoptionsline" id="editlinktype" name="editlinktype" onchange="editLinkTypeChanged()">
+    <option value="page" selected>Each page's own file</option>
+    <option disabled="disabled">──</option>
+    <option value="repo">The whole repository (the same link on every page)</option>
+  </select>
+</div></div>
 
 <div class="docsifythisurlbuilderoptionsline">Text of 'Edit this Page' link:<br><input aria-label="Text of 'Edit this Page' link" type="text" maxlength="60" value="Edit this Page" id="editLinkText" name="editLinkText"/></div>
 
