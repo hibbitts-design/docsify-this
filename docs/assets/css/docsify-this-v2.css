@@ -365,7 +365,8 @@ input[type="checkbox"] {
 
 #docsifythis h1 .subhead {
   color: var(--dt-text-secondary);
-  font-size: clamp(1.35rem, 4vw, 1.75rem);
+  /* 1.55rem at most, so "…Styled Web Pages and Sites" fits on one line at the page's full 840px width */
+  font-size: clamp(1.35rem, 4vw, 1.55rem);
   font-weight: 600;
   letter-spacing: var(--dt-letter-spacing-normal);
   opacity: 0.8;
