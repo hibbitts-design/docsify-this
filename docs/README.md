@@ -121,7 +121,7 @@ This open-source web app, built on [Docsify](https://docsify.js.org), makes [Mar
 
 <h2 style="margin-top:0px;">Web Page Builder</h2>
 
-<p>Transform your online Markdown files into styled, responsive web pages using the form below. Share the resulting page as a standalone link or embed it into almost any platform.</p>
+<p>Turn your online Markdown files into styled, responsive web pages or sites using the form below. Share them at a single link or embed individual pages into other platforms.</p>
 
 <p>Starting a guide, textbook or course? <a href="https://docsify-site-starter.hibbittsdesign.org/" style="display: inline-block; margin-left: 4px; padding: 3px 12px; border: 1px solid rgba(79, 70, 229, 0.15); border-radius: 8px; background-color: rgba(79, 70, 229, 0.03); color: var(--dt-link-color); font-weight: 500; text-decoration: none; white-space: nowrap;">Docsify Site Starter &rarr;</a></p>
 
