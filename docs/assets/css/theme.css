@@ -217,6 +217,31 @@ html body:has(.app-nav:empty) .markdown-section {
   color: color-mix(in srgb, var(--link-color) 80%, var(--color-text));
 }
 
+/* Callout icons grow with the text: Docsify sizes them in pixels, so with a large font-size (such as a presentation)
+   the icon stayed small and sat above the callout's first line. These em values give Docsify's own pixel sizes at
+   Docsify-This's default 18px text, so callouts only change when a page sets its own font-size */
+.markdown-section .callout {
+  --callout-charm-font-size: 1em; /* the icon's em is now the callout's text size */
+  --callout-charm-size: 1.4444em; /* 26px at 18px */
+  --callout-charm-inset: 0.8889em auto auto 0.8333em; /* 16px down and 15px in at 18px */
+  --callout-padding: 1em 1em 1em calc(1.3889em + var(--callout-charm-size)); /* text clears the icon, as before */
+}
+
+/* The symbol inside each icon grows too – Docsify draws it 13 to 16px wide */
+.markdown-section .callout.note::before,
+.markdown-section .callout.tip::before {
+  background-size: 0.7778em; /* 14px at 18px */
+}
+
+.markdown-section .callout.caution::before,
+.markdown-section .callout.warning::before {
+  background-size: 0.7222em; /* 13px at 18px */
+}
+
+.markdown-section .callout.important::before {
+  background-size: 0.8889em; /* 16px at 18px */
+}
+
 /* Included to support earlier Markdown Schedule templates */
 .markdown-section h2 .fa-fw {
   text-align: left;

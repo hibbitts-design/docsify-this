@@ -951,6 +951,7 @@ To edit a file in GitHub, tap the **Pencil** icon (Edit file) in the upper-right
 - [Multiple Guides Site Template](#multiple-guides-site-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
 - [Multiple Page Course Site Template](#multiple-page-course-site-template)
 - [Courses Site Template](#courses-site-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
+- [Workshop Site Template](#workshop-site-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
 - [LMS Content Pages Template](#lms-content-pages-template)
 
 ##### One Page Article Template
@@ -1082,6 +1083,18 @@ To edit a file in GitHub, tap the **Pencil** icon (Edit file) in the upper-right
 - [Website with a Docsify Sidebar and Navbar for each course, Pagination buttons, Search, website name and a 'Source Markdown Files' link](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-courses-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&dark-mode=auto&name=Open%20Course%20Space%20Courses&hide-credits=true&pagination=true&searchbox=true&edit-link=https://github.com/hibbitts-design/docsify-this-courses-site&edit-link-text=Source%20Markdown%20Files&edit-link-emoji=:file_folder: "Docsify-This Courses Site - Website with Pagination buttons, Search, website name and 'Source Markdown Files' link")
 
 The same courses are also available as the [Docsify Open Courses Starter Kit](https://github.com/hibbitts-design/docsify-open-courses-starter-kit), for a site of your own on GitHub Pages.
+
+##### Workshop Site Template
+
+![Docsify-This Workshop Site](docs/images/docsify-this-workshop-site-readme.jpg)
+
+[Workshop Site Template](https://github.com/hibbitts-design/docsify-this-workshop) with [home.md](https://github.com/hibbitts-design/docsify-this-workshop/blob/main/home.md) file, including the use of an `announcement` box for the workshop's home page, Learning Objectives in `[!TIP]` callouts on each session page, and a Docsify custom [Sidebar](https://github.com/hibbitts-design/docsify-this-workshop/blob/main/_sidebar.md) and [Navbar](https://github.com/hibbitts-design/docsify-this-workshop/blob/main/_navbar.md), displayed by Docsify-This as:
+
+- [Website with a Docsify Sidebar and Navbar, website name and Search](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&dark-mode=auto&name=Open%20Publishing%20in%20an%20Afternoon&hide-credits=true&searchbox=true "Docsify-This Workshop Site - Website with a Docsify Sidebar and Navbar, website name and Search")
+- [Website with a Docsify Sidebar and Navbar, Pagination buttons, Search and website name](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&dark-mode=auto&name=Open%20Publishing%20in%20an%20Afternoon&hide-credits=true&pagination=true&searchbox=true "Docsify-This Workshop Site - Website with a Docsify Sidebar and Navbar, Pagination buttons, Search and website name")
+- [Website with a Docsify Sidebar and Navbar, Pagination buttons, Search, website name and a 'Source Markdown Files' link](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&dark-mode=auto&name=Open%20Publishing%20in%20an%20Afternoon&hide-credits=true&pagination=true&searchbox=true&edit-link=https://github.com/hibbitts-design/docsify-this-workshop&edit-link-text=Source%20Markdown%20Files "Docsify-This Workshop Site - Website with a Docsify Sidebar and Navbar, Pagination buttons, Search, website name and a 'Source Markdown Files' link")
+
+The same workshop is also available as a [Docsify Open Course Starter Kit variation](https://github.com/hibbitts-design/demo-docsify-open-course-starter-kit-workshop), for a site of your own on GitHub Pages.
 
 ##### LMS Content Pages Template
 
