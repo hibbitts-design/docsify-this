@@ -27,7 +27,7 @@
 
   /* Card specific - for high contrast */
   --dt-card-bg: #fafbfc;
-  --dt-card-bg-dark: #18181b;
+  --dt-card-bg-dark: #111827;
   --dt-card-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 
                     0 4px 16px rgba(0, 0, 0, 0.03);
   --dt-card-shadow-dark: 0 4px 24px rgba(0, 0, 0, 0.4);
