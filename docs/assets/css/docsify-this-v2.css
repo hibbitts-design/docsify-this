@@ -700,18 +700,20 @@ input[type="color"]:focus {
   opacity: 0;
 }
 
+/* Each picture has its own thin grey frame. The outline sits over it, with corners rounded to match, so no grey shows at the corners.
+   At rest the outline is there but transparent, so hovering only fades its colour in and out, with no dark flash. */
 #docsifythisurlbuilder [type="radio"]+img {
   cursor: pointer;
-  border-radius: 6px;
+  border-radius: 5px;
+  outline: 3px solid transparent;
+  outline-offset: -2px;
   opacity: .9;
   transition: all 0.2s ease;
 }
 
 #docsifythisurlbuilder [type="radio"]:checked+img {
   opacity: 1;
-  outline: 3px solid var(--dt-link-color);
-  border-radius: 6px;
-  outline-offset: 0px;
+  outline-color: var(--dt-link-color);
   box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.08);
   position: relative;
 }
@@ -725,14 +727,8 @@ input[type="color"]:focus {
 /* Hover: a lighter outline shows the other layouts can be chosen (only with a mouse, so it doesn't stick after a tap) */
 @media (hover: hover) {
   #docsifythisurlbuilder label:hover [type="radio"]:not(:checked)+img {
-    outline: 3px solid color-mix(in srgb, var(--dt-link-color) 40%, transparent);
+    outline-color: color-mix(in srgb, var(--dt-link-color) 40%, transparent);
   }
-}
-
-/* The chosen layout's caption matches its outline */
-#docsifythisurlbuilder [type="radio"]:checked~figcaption {
-  color: var(--dt-link-color);
-  font-weight: 600;
 }
 
 /* Radio label modern styling */
