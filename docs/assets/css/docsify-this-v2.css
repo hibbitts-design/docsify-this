@@ -712,7 +712,6 @@ input[type="color"]:focus {
 
 #docsifythisurlbuilder [type="radio"]:checked+img {
   outline-color: var(--dt-link-color);
-  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.08);
   position: relative;
 }
 
@@ -733,6 +732,37 @@ input[type="color"]:focus {
 /* The space between layouts is on each choice, not its picture, so it stays when the pictures shrink on phones */
 #docsifythisurlbuilder label:has(input[type="radio"]) {
   margin-right: 0.75rem;
+}
+
+/* The chosen layout's picture gets a faint purple tint, like the tinted card of the chosen kind of site in Docsify Site Starter.
+   The pictures are solid white inside, so the tint is a see-through layer laid over the picture, the size of the picture inside its 1px padding. */
+#docsifythisurlbuilder label:has(input[name="pagestyle"]) {
+  position: relative;
+}
+
+#docsifythisurlbuilder label:has(input[name="pagestyle"])::after {
+  content: "";
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  right: 1px;
+  aspect-ratio: 144 / 100;
+  border-radius: 4px;
+  background-color: color-mix(in srgb, var(--dt-link-color) 10%, transparent);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+}
+
+#docsifythisurlbuilder label:has(input[name="pagestyle"]:checked)::after {
+  opacity: 1;
+}
+
+/* In dark mode the link purple is lighter and barely shows on the white pictures, so the tint uses the deeper light-mode purple, a little stronger */
+@media (prefers-color-scheme: dark) {
+  #docsifythisurlbuilder label:has(input[name="pagestyle"])::after {
+    background-color: color-mix(in srgb, #4f46e5 18%, transparent);
+  }
 }
 
 #docsifythisurlbuilder input[type="number"] {
