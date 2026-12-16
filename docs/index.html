@@ -249,7 +249,17 @@
                 // No filename is present and not a HedgeDoc instance, so assume default README.md file
                 gitlinkPageURL = gitlinkPageURL + "README.md";
               }
-              if ((document.querySelector('#loadcustomsidebar').checked || document.querySelector('#loadcustomnavbar').checked) && !(hedgedocInstances.includes(hostname))) {
+              // The repository's main page on GitHub or Codeberg ('' elsewhere)
+              const repoPageURL = getRepoPageURL(gitlinkPageURL);
+              const linkToRepo = document.querySelector('#editLinkTypeRepo').checked;
+              if (linkToRepo && repoPageURL) {
+                // one link to the whole repository on every page, with a folder emoji
+                gitlinkPageURL = repoPageURL;
+                if (!url.includes('edit-link-emoji=')) {
+                  URLparms = URLparms + `&edit-link-emoji=file_folder`;
+                }
+              } else if ((document.querySelector('#loadcustomsidebar').checked || document.querySelector('#loadcustomnavbar').checked) && !(hedgedocInstances.includes(hostname)) && !repoPageURL) {
+                // A site somewhere else gets a link to its folder (on GitHub and Codeberg, the file gives each page its own link)
                 gitlinkPageURL = gitlinkPageURL.substring(0, gitlinkPageURL.lastIndexOf("/"));
               }
               if (!url.includes('edit-link=')) {
@@ -969,6 +979,7 @@
       document.getElementById("linkcolorpreview").style.backgroundColor = '#0374B5';
       document.getElementById("imageCaptions").checked = false;
       document.getElementById("editLinkText").value = 'Edit this Page';
+      document.getElementById("editLinkTypePage").checked = true;
       document.getElementById("editLinkTopCheck").checked = false;
       document.getElementById("sidebarposition").value = 'left';
       document.getElementById("toch1").checked = true;
@@ -1147,6 +1158,29 @@
     }
 
     // Code generated/assisted by Anthropic Claude AI
+    function getRepoPageURL(fileURL) {
+      // The repository's main page for a file on GitHub or Codeberg, such as https://github.com/owner/repo
+      // Returns '' for anywhere else (e.g. a Gist or a HedgeDoc page)
+      const match = (fileURL || '').match(/^https:\/\/(github\.com|github\.dev|codeberg\.org)\/([^/?#]+)\/([^/?#]+)/);
+      if (!match) {
+        return '';
+      }
+      const host = match[1] === 'github.dev' ? 'github.com' : match[1];
+      return 'https://' + host + '/' + match[2] + '/' + match[3];
+    }
+
+    function editLinkTypeChanged() {
+      // Swaps the link's default text to match the choice, leaving any text of your own as it is
+      const textField = document.getElementById('editLinkText');
+      const linkToRepo = document.getElementById('editLinkTypeRepo').checked;
+      if (linkToRepo && textField.value === 'Edit this Page') {
+        textField.value = 'Source Markdown Files';
+      }
+      if (!linkToRepo && textField.value === 'Source Markdown Files') {
+        textField.value = 'Edit this Page';
+      }
+    }
+
     function getPageEditLink(editLink, basePath, pageFile) {
       // Points an edit-link to a .md file at the page being shown, for a site on GitHub or Codeberg
       // Returns '' when that isn't possible, so the edit-link is used as given (e.g. a link to a repository)
@@ -2636,6 +2670,13 @@
 
             if (getURLParameterByName(['edit-link-top', 'editLinkTop'], null, null, window.location.href, true) === 'true') {
               document.getElementById("editLinkTopCheck").checked = true;
+            }
+
+            // A link to the whole repository: asked for with edit-link-type=repo, or an edit-link that is a repository's main page
+            const editLinkParam = getURLParameterByName(['edit-link', 'editLink'], null, null, window.location.href, true);
+            if ((getURLParameterByName(['edit-link-type', 'editLinkType'], null, null, window.location.href, true) === 'repo') || (editLinkParam && getRepoPageURL(editLinkParam) === editLinkParam.replace(/\/$/, ''))) {
+              document.getElementById("editLinkTypeRepo").checked = true;
+              editLinkTypeChanged();
             }
 
             if (getURLParameterByName(['page-copy-button', 'pageCopyButton'], null, null, window.location.href, true) === 'true') {

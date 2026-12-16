@@ -699,6 +699,16 @@ input[type="color"]:focus {
   opacity: 0;
 }
 
+/* The 'Edit this Page' link choice: plain radio buttons, as its labels are text, not pictures */
+#docsifythisurlbuilder [type="radio"][name="editlinktype"] {
+  position: static;
+  opacity: 1;
+  appearance: auto;
+  margin: 0 4px 0 0;
+  accent-color: var(--dt-link-color);
+  cursor: pointer;
+}
+
 #docsifythisurlbuilder [type="radio"]+img {
   cursor: pointer;
   margin-right: 0.5rem;

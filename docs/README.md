@@ -284,15 +284,23 @@ Page layout:
 
 <section class="builder-section">
 
-### Page Features
+### Dark Theme
 
-<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="pageCopyButton"/><label for="pageCopyButton">Include Copy Page button for accessing Markdown content</label></div>
+<div class="clearfix">
 
-<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="zoomimages"><label for="zoomimages">Enable zoomable page images (tapping on images to enlarge them)</label></div>
+<div class="docsifythisurlbuilderoptionsline" style="margin-top:-10px;"><div class="stackedlabeldropdown">
+  <label for="enableDarkmode">Dark mode:</label>
+  <select class="docsifythisurlbuilderoptionsline" id="enableDarkmode" name="enableDarkmode">
+    <option value="false">Off</option>
+    <option disabled="disabled">──</option>
+    <option value="auto">Match system setting</option>
+    <option value="on">On</option>
+  </select>
+</div></div>
 
-<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="imageCaptions"><label for="imageCaptions">Show image alternative text as captions</label></div>
+</div>
 
-<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="spotlight"/><label for="spotlight">Enable spotlight to focus on current heading (dims surrounding content)</label></div>
+<div class="docsifythisurlbuilderoptionsline">Link color (dark theme):<br><input aria-label="Page link color for dark theme" type="text" maxlength="7" size="8" value="#1BA1EE" id="linkcolordarkmode" style="text-transform:uppercase" oninput="validateColorAndUpdatePreview('linkcolordarkmode', 'linkcolordarkmodepreview');" data-coloris/><span id="linkcolordarkmodepreview"></span></div>
 
 </section>
 
@@ -336,23 +344,29 @@ Page layout:
 
 <section class="builder-section">
 
-### Dark Theme
+### Page Features
 
-<div class="clearfix">
+<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="pageCopyButton"/><label for="pageCopyButton">Include Copy Page button for accessing Markdown content</label></div>
 
-<div class="docsifythisurlbuilderoptionsline" style="margin-top:-10px;"><div class="stackedlabeldropdown">
-  <label for="enableDarkmode">Dark mode:</label>
-  <select class="docsifythisurlbuilderoptionsline" id="enableDarkmode" name="enableDarkmode">
-    <option value="false">Off</option>
-    <option disabled="disabled">──</option>
-    <option value="auto">Match system setting</option>
-    <option value="on">On</option>
-  </select>
-</div></div>
+<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="zoomimages"><label for="zoomimages">Enable zoomable page images (tapping on images to enlarge them)</label></div>
 
-</div>
+<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="imageCaptions"><label for="imageCaptions">Show image alternative text as captions</label></div>
 
-<div class="docsifythisurlbuilderoptionsline">Link color (dark theme):<br><input aria-label="Page link color for dark theme" type="text" maxlength="7" size="8" value="#1BA1EE" id="linkcolordarkmode" style="text-transform:uppercase" oninput="validateColorAndUpdatePreview('linkcolordarkmode', 'linkcolordarkmodepreview');" data-coloris/><span id="linkcolordarkmodepreview"></span></div>
+<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="spotlight"/><label for="spotlight">Enable spotlight to focus on current heading (dims surrounding content)</label></div>
+
+</section>
+
+<section class="builder-section">
+
+### 'Edit this Page' Options
+
+<div class="docsifythisurlbuilderoptionsline">Link to:</div>
+<div class="docsifythisurlbuilderoptionsindentedline"><input type="radio" name="editlinktype" id="editLinkTypePage" value="page" onchange="editLinkTypeChanged()" checked/> <label for="editLinkTypePage">Each page's own file</label></div>
+<div class="docsifythisurlbuilderoptionsindentedline"><input type="radio" name="editlinktype" id="editLinkTypeRepo" value="repo" onchange="editLinkTypeChanged()"/> <label for="editLinkTypeRepo">The whole repository (the same link on every page)</label></div>
+
+<div class="docsifythisurlbuilderoptionsline">Text of 'Edit this Page' link:<br><input aria-label="Text of 'Edit this Page' link" type="text" maxlength="60" value="Edit this Page" id="editLinkText" name="editLinkText"/></div>
+
+<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="editLinkTopCheck"/><label for="editLinkTopCheck">Show 'Edit this Page' link at top of page</label></div>
 
 </section>
 
@@ -411,15 +425,6 @@ Page layout:
 
 </section>
 
-<!-- PATCH START: relative-paths workaround for a Docsify link issue (https://github.com/docsifyjs/docsify/issues/2430). Remove this whole section, plus the matching PATCH blocks in index.html, once fixed upstream. -->
-<section class="builder-section">
-
-### Links Within a Site
-
-<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="relativepaths"/><label for="relativepaths">Enable relative links to other site files (all links need to be relative to each file's folder)</label></div>
-</section>
-<!-- PATCH END -->
-
 <section class="builder-section">
 
 ### Custom Page Options
@@ -427,10 +432,6 @@ Page layout:
 <div class="docsifythisurlbuilderoptionsline">Add '←Back' link URL (displayed at top of page):<br><input placeholder="https://example.com" aria-label="Add back link URL (displayed at top of page)" type="url" maxlength="200" value="" id="backLink" name="backLink"></div>
 
 <div class="docsifythisurlbuilderoptionsline">Add page title (as H1 heading at top of page):<br><input aria-label="Add page title (as H1 heading at top of page)" type="text" maxlength="200" value="" id="pageTitle" name="pageTitle"></div>
-
-<div class="docsifythisurlbuilderoptionsline">Text of 'Edit this Page' link:<br><input aria-label="Text of 'Edit this Page' link" type="text" maxlength="60" value="Edit this Page" id="editLinkText" name="editLinkText"/></div>
-
-<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="editLinkTopCheck"/><label for="editLinkTopCheck">Show 'Edit this Page' link at top of page</label></div>
 
 <div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="hypothesisenable"/><label for="hypothesisenable">Enable page annotation with Hypothes.is, an open source web annotation tool</label></div>
 
@@ -449,6 +450,15 @@ Page layout:
 <div class="docsifythisurlbuilderoptionsindentedline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="loadcustomcss"><label for="loadcustomcss">Custom CSS (<code>custom.css</code>)</label></div>
 
 </section>
+
+<!-- PATCH START: relative-paths workaround for a Docsify link issue (https://github.com/docsifyjs/docsify/issues/2430). Remove this whole section, plus the matching PATCH blocks in index.html, once fixed upstream. -->
+<section class="builder-section">
+
+### Links Within a Site
+
+<div class="docsifythisurlbuilderoptionsline"><input class="docsifythisurlbuildercheckbox" type="checkbox" id="relativepaths"/><label for="relativepaths">Enable relative links to other site files (all links need to be relative to each file's folder)</label></div>
+</section>
+<!-- PATCH END -->
 
 <section class="builder-section">
 
@@ -1294,6 +1304,12 @@ https://docsify-this.net?url-field=empty
 ##### edit-link-checkbox
 ```html
 https://docsify-this.net?url-field=https://codeberg.org/paulhibbitts/docsify-this-one-page-course/src/branch/main/home.md&edit-link-checkbox=true
+```
+
+##### edit-link-type
+Choose a link to the whole repository (`repo`) instead of each page's own file (`page`, the default):
+```html
+https://docsify-this.net?url-field=https://codeberg.org/paulhibbitts/docsify-this-one-page-course/src/branch/main/home.md&edit-link-checkbox=true&edit-link-type=repo
 ```
 
 ##### show-page-options
