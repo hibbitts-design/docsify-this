@@ -7,6 +7,7 @@
 * The Web Page Builder's 'Edit this Page' link can go to the whole repository (one link on every page), in its own 'Edit this Page' Options section, also with `edit-link-type=repo`
 
 **Improved:**
+* The home page heading and tab title say Docsify-This makes styled web pages and sites, with the heading a little smaller so it stays on one line
 * The Web Page Builder's option sections are grouped by look, layout, what's on each page and site files, with the 'Edit this Page' options under Show More Page Appearance Options
 * Preview cards (`embedly-card`) have a title for screen readers
 * Links inside callouts are a little darker in light mode, so they meet WCAG AA contrast
