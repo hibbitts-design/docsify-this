@@ -501,16 +501,17 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   text-decoration: underline;
 }
 
+/* Banners grow with large text (above 25px, such as 36px for presenting), so a wide page doesn't make them a thin strip */
 .markdown-section .banner-image {
   width: 100%;
-  height: 125px;
+  height: max(125px, 5em);
   object-fit: cover;
   object-position: 50% 50%;
 }
 
 @media (min-width: 576px) {
   .markdown-section .banner-image {
-    height: 250px;
+    height: max(250px, 10em);
   }
 }
 
@@ -522,14 +523,14 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
 
 .markdown-section .banner-tall-image {
   width: 100%;
-  height: 175px;
+  height: max(175px, 7em);
   object-fit: cover;
   object-position: 50% 50%;
 }
 
 @media (min-width: 576px) {
   .markdown-section .banner-tall-image {
-    height: 350px;
+    height: max(350px, 14em);
   }
 }
 
