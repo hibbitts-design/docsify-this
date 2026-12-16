@@ -707,12 +707,10 @@ input[type="color"]:focus {
   border-radius: 5px;
   outline: 3px solid transparent;
   outline-offset: -2px;
-  opacity: .9;
   transition: all 0.2s ease;
 }
 
 #docsifythisurlbuilder [type="radio"]:checked+img {
-  opacity: 1;
   outline-color: var(--dt-link-color);
   box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.08);
   position: relative;
@@ -735,14 +733,6 @@ input[type="color"]:focus {
 /* The space between layouts is on each choice, not its picture, so it stays when the pictures shrink on phones */
 #docsifythisurlbuilder label:has(input[type="radio"]) {
   margin-right: 0.75rem;
-  opacity: 0.9;
-  transition: all 0.2s ease;
-}
-
-#docsifythisurlbuilder label:has(input[type="radio"]:checked) {
-  opacity: 1;
-  transform: scale(1.02);
-  z-index: 1;
 }
 
 #docsifythisurlbuilder input[type="number"] {
