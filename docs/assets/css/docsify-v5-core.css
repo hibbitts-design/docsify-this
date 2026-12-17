@@ -880,6 +880,18 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   margin-top: 2rem;
 }
 
+/* A card title with an icon (a Font Awesome icon or an image): the icon sits on its own line above the title, so a
+   long title never wraps under it */
+.markdown-section :is(.card, .card-rounded) > h2 > a.anchor:has(:is(i, svg, img)) {
+  display: block;
+  margin-bottom: 0.4em;
+}
+
+/* Card titles wrap between words, not mid-word (Docsify lets links break anywhere, for long web addresses) */
+.markdown-section :is(.card, .card-rounded) > h2 > a:not(.anchor) {
+  word-break: normal;
+}
+
 .markdown-section .card:not(:is(.card-list, .card-list-guides, .card-list-courses, .card-list-sections, .card-list-rows) .card),
 .markdown-section .card-rounded:not(:is(.card-list, .card-list-guides, .card-list-courses, .card-list-sections, .card-list-rows) .card-rounded) {
   margin-top: 2rem;
