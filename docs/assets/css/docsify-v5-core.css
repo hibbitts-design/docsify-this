@@ -886,18 +886,47 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   display: none;
 }
 
-/* A card title with an icon at the start of its link, such as [:fas fa-rocket: Getting Started](...), or before it:
-   the icon sits on its own line above the title, so a long title never wraps under it. A Font Awesome icon is a little
-   larger than the title, in the theme colour */
-/* display: table, not block, so an underlined title link doesn't underline the icon too */
+/* A card title with an icon at the start of its link, such as [:fas fa-rocket: Getting Started](...): the icon sits
+   beside the title in the theme colour. The heading gets a hanging indent, so a long title wraps under its first word,
+   not under the icon. The icon floats, so an underlined title link doesn't underline it */
+.markdown-section :is(.card, .card-rounded) > h2:has(> a:not(.anchor) > :is(i, svg, img):first-child) {
+  padding-left: 1.6em;
+}
+
 .markdown-section :is(.card, .card-rounded) > h2 > a:not(.anchor) > :is(i, svg, img):first-child {
-  display: table;
-  margin-bottom: 0.45em;
-  font-size: 1.2em;
-  line-height: 1;
+  float: left;
+  width: 1.6em;
+  margin-left: -1.6em;
+  line-height: inherit; /* the title's line height, not Font Awesome's 1, so the icon centres on the first line */
   color: var(--theme-color);
 }
 
+/* In a list of one card per row, a short line above an icon title (such as "Section 1") shows just below it */
+.markdown-section .card-list-rows:not(.card-icons-above) > :is(.card, .card-rounded) > p:first-child:not(:has(img)) + h2:has(> a:not(.anchor) > :is(i, svg, img):first-child) {
+  order: -1;
+  padding-bottom: 0.2rem;
+}
+
+.markdown-section .card-list-rows:not(.card-icons-above) > :is(.card, .card-rounded) > p:first-child:not(:has(img)):has(+ h2 > a:not(.anchor) > :is(i, svg, img):first-child) {
+  margin: 0 0 0.5rem;
+}
+
+/* card-icons-above: add to a card list to put each icon on its own line above the title instead, a little larger */
+.markdown-section .card-icons-above :is(.card, .card-rounded) > h2:has(> a:not(.anchor) > :is(i, svg, img):first-child) {
+  padding-left: 0;
+}
+
+.markdown-section .card-icons-above :is(.card, .card-rounded) > h2 > a:not(.anchor) > :is(i, svg, img):first-child {
+  float: none;
+  display: inline-block; /* an inline block a full line wide, so an underlined title doesn't underline the icon */
+  width: 100%;
+  margin: 0 0 0.45em;
+  font-size: 1.2em;
+  line-height: 1;
+}
+
+/* Older sites with the icon before the title link, as in ## :fas fa-rocket: [Getting Started](...): the icon sits on
+   its own line above the title */
 .markdown-section :is(.card, .card-rounded) > h2 > a.anchor:has(:is(i, svg, img)) {
   display: block;
   margin-bottom: 0.45em;
@@ -1551,5 +1580,166 @@ body:has(.markdown-section > style) .app-nav li:has(> a.site-title) {
 @media print {
   .markdown-section a[title]:is([href$="/glossary"], [href*="/glossary?id="], [href*="?id=glossary-"]) {
     text-decoration: none;
+  }
+}
+
+/* The styles below were in theme.css. They're here so they still work with the Docsify core theme (core-theme-styles=true),
+   which leaves theme.css out */
+
+/* Secondary and rounded buttons, such as ':class=button-secondary' and ':class=button-rounded'. Their colour is the
+   theme colour, or the link colour while theme.css is loaded (the core theme leaves --link-color empty, so its links
+   take the text colour) */
+:root {
+  --extra-button-color: var(--theme-color);
+}
+
+:root:has(link[href*="theme.css"]) {
+  --extra-button-color: var(--link-color);
+}
+
+.markdown-section .button-secondary {
+  cursor: pointer;
+  color: var(--extra-button-color);
+  height: auto;
+  display: inline-block;
+  padding: 10px;
+  font-family: system-ui, sans-serif;
+  line-height: 1.2rem;
+  background-color: transparent;
+  text-decoration: none;
+  border: 1px solid var(--extra-button-color) !important;
+  border-radius: 0.25rem;
+}
+
+.markdown-section a.button-secondary {
+  cursor: pointer;
+  color: var(--extra-button-color);
+  text-decoration: none !important;
+}
+
+.markdown-section .button-rounded {
+  cursor: pointer;
+  color: #fff;
+  height: auto;
+  display: inline-block;
+  padding: 10px min(20px, 5%) 10px min(20px, 5%);
+  font-family: system-ui, sans-serif;
+  line-height: 1.2rem;
+  background-color: var(--extra-button-color);
+  text-decoration: none;
+  border-radius: 1.2rem;
+}
+
+.markdown-section a.button-rounded {
+  cursor: pointer;
+  color: #fff;
+  text-decoration: none !important;
+}
+
+.markdown-section .button-secondary-rounded {
+  cursor: pointer;
+  color: var(--extra-button-color);
+  height: auto;
+  display: inline-block;
+  padding: 10px min(20px, 5%) 10px min(20px, 5%);
+  font-family: system-ui, sans-serif;
+  line-height: 1.2rem;
+  background-color: transparent;
+  text-decoration: none;
+  border: 1px solid var(--extra-button-color) !important;
+  border-radius: 1.4rem;
+}
+
+.markdown-section a.button-secondary-rounded {
+  cursor: pointer;
+  color: var(--extra-button-color);
+  text-decoration: none !important;
+}
+
+/* Links inside callouts (note, tip and the others): their tinted background is close to the link color, so the link
+   takes on a little of the text color – darker in light mode, lighter in dark mode – to stay readable (WCAG AA) */
+.markdown-section .callout a {
+  color: color-mix(in srgb, var(--link-color) 80%, var(--color-text));
+}
+
+/* The Edit this Page link: its emoji lined up with the text */
+.markdown-section .edit-link {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: bottom;
+}
+
+.markdown-section .edit-link .emoji {
+  margin-right: 2px;
+}
+
+/* CSS generated/assisted by Anthropic Claude AI */
+/* Sticky Previous/Next bar (on unless sticky-pagination=false): fixed to the bottom on phones, as in Grav guides.
+   Not on guide home pages (section cards), phones turned sideways, or while the sidebar is open or typing */
+@media screen and (max-width: 768px) and (min-height: 500px) {
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 20;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 !important;
+    background: var(--color-bg, #fff);
+    border-top: 1px solid color-mix(in srgb, var(--color-mono-max) 15%, transparent) !important;
+    padding-bottom: env(safe-area-inset-bottom); /* iPhone home bar */
+  }
+
+  /* Previous always left, Next always right */
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item {
+    float: none !important;
+    width: auto !important;
+    min-width: 0;
+    margin: 0 !important;
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item--previous {
+    grid-column: 1;
+    border-right: 1px solid color-mix(in srgb, var(--color-mono-max) 15%, transparent);
+    text-align: left;
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item--next {
+    grid-column: 2;
+    text-align: right;
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item a {
+    display: block;
+    box-sizing: border-box;
+    min-height: 3.5rem;
+    padding: 0.5rem 1rem;
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item-label {
+    font-size: 0.75rem;
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item-title {
+    font-size: 1rem !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* room for the bar below the page (body padding doesn't reach the page area) */
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .markdown-section:has(.pagination-item) {
+    padding-bottom: calc(2.25rem + 4.25rem + env(safe-area-inset-bottom));
+  }
+
+  /* keep focused links and jump targets above the bar */
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)):has(.pagination-item) {
+    scroll-padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
+  }
+
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) body:has(aside.sidebar.show) .docsify-pagination-container,
+  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) body:has(input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="reset"]):focus, textarea:focus) .docsify-pagination-container {
+    display: none !important;
   }
 }

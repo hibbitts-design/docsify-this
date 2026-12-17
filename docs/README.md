@@ -1859,6 +1859,8 @@ For example, to edit GitHub Markdown files on your desktop you would do the foll
 - [card-list-rows](/?id=card-list-rows)
 - [card-images-side](/?id=card-images-side)
 - [card-lines-2/card-lines-3](/?id=card-lines-2card-lines-3)
+- [card-titles-plain](/?id=card-titles-plain)
+- [card-icons-above](/?id=card-icons-above)
 - [card-rounded](/?id=card-rounded)
 - [embedly-card](/?id=embedly-card)
 - [header-image-fade](/?id=header-image-fade)
@@ -2413,6 +2415,86 @@ Add to any card list to trim each card's text to two or three lines, so the card
  ## [Second Guide](#)
 
  A longer description that goes on for a while, to show how the text is trimmed to two lines so the cards stay a similar size.
+
+ </div>
+</div>
+```
+
+##### card-titles-plain
+
+Add to any card list to show each title in the text colour, underlined only on hover. The whole card stays one link.
+
+<div class="card-list card-titles-plain">
+ <div class="card">
+
+ ## [Getting Started](#)
+
+ Set up your first site in a few minutes.
+
+ </div>
+ <div class="card">
+
+ ## [Guides](#)
+
+ Publish your site and update it later.
+
+ </div>
+</div>
+
+```html
+<div class="card-list card-titles-plain">
+ <div class="card">
+
+ ## [Getting Started](#)
+
+ Set up your first site in a few minutes.
+
+ </div>
+ <div class="card">
+
+ ## [Guides](#)
+
+ Publish your site and update it later.
+
+ </div>
+</div>
+```
+
+##### card-icons-above
+
+Add to any card list to put each title's icon on its own line above the title, a little larger. Without it, the icon sits beside the title. Put a Font Awesome icon at the start of the title's link.
+
+<div class="card-list card-icons-above">
+ <div class="card">
+
+ ## [:fas fa-rocket: Getting Started](#)
+
+ Set up your first site in a few minutes.
+
+ </div>
+ <div class="card">
+
+ ## [:fas fa-book: Guides](#)
+
+ Publish your site and update it later.
+
+ </div>
+</div>
+
+```html
+<div class="card-list card-icons-above">
+ <div class="card">
+
+ ## [<i class="fas fa-rocket"></i> Getting Started](#)
+
+ Set up your first site in a few minutes.
+
+ </div>
+ <div class="card">
+
+ ## [<i class="fas fa-book"></i> Guides](#)
+
+ Publish your site and update it later.
 
  </div>
 </div>

@@ -113,65 +113,6 @@ html body:has(.app-nav:empty) .markdown-section {
   outline: transparent !important;
 }
 
-.markdown-section .button-secondary {
-  cursor: pointer;
-  color: var(--link-color);
-  height: auto;
-  display: inline-block;
-  padding: 10px;
-  font-family: system-ui, sans-serif;
-  line-height: 1.2rem;
-  background-color: transparent;
-  text-decoration: none;
-  border: 1px solid var(--link-color) !important;
-  border-radius: 0.25rem;
-}
-
-.markdown-section a.button-secondary {
-  cursor: pointer;
-  color: var(--link-color);
-  text-decoration: none !important;
-}
-
-.markdown-section .button-rounded {
-  cursor: pointer;
-  color: #fff;
-  height: auto;
-  display: inline-block;
-  padding: 10px min(20px, 5%) 10px min(20px, 5%);
-  font-family: system-ui, sans-serif;
-  line-height: 1.2rem;
-  background-color: var(--link-color);
-  text-decoration: none;
-  border-radius: 1.2rem;
-}
-
-.markdown-section a.button-rounded {
-  cursor: pointer;
-  color: #fff;
-  text-decoration: none !important;
-}
-
-.markdown-section .button-secondary-rounded {
-  cursor: pointer;
-  color: var(--link-color);
-  height: auto;
-  display: inline-block;
-  padding: 10px min(20px, 5%) 10px min(20px, 5%);
-  font-family: system-ui, sans-serif;
-  line-height: 1.2rem;
-  background-color: transparent;
-  text-decoration: none;
-  border: 1px solid var(--link-color) !important;
-  border-radius: 1.4rem;
-}
-
-.markdown-section a.button-secondary-rounded {
-  cursor: pointer;
-  color: var(--link-color);
-  text-decoration: none !important;
-}
-
 .markdown-section .accordion {
   margin-top: 1.05rem;
   position: relative;
@@ -209,12 +150,6 @@ html body:has(.app-nav:empty) .markdown-section {
 
 .markdown-section a {
   overflow-wrap: anywhere;
-}
-
-/* Links inside callouts (note, tip and the others): their tinted background is close to the link color, so the link
-   takes on a little of the text color – darker in light mode, lighter in dark mode – to stay readable (WCAG AA) */
-.markdown-section .callout a {
-  color: color-mix(in srgb, var(--link-color) 80%, var(--color-text));
 }
 
 /* Callout icons grow with the text: Docsify sizes them in pixels, so with a large font-size (such as a presentation)
@@ -383,16 +318,6 @@ html body:has(.app-nav:empty) .markdown-section {
   padding-bottom: 0;
 }
 
-.markdown-section .edit-link {
-  display: inline-flex;
-  align-items: center;
-  vertical-align: bottom;
-}
-
-.markdown-section .edit-link .emoji {
-  margin-right: 2px;
-}
-
 body .app-nav a {
   text-decoration: none;
 }
@@ -488,74 +413,3 @@ body .docsify-pagination-container {
   }
 }
 */
-
-/* CSS generated/assisted by Anthropic Claude AI */
-/* Sticky Previous/Next bar (on unless sticky-pagination=false): fixed to the bottom on phones, as in Grav guides.
-   Not on guide home pages (section cards), phones turned sideways, or while the sidebar is open or typing */
-@media screen and (max-width: 768px) and (min-height: 500px) {
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 20;
-    display: grid !important;
-    grid-template-columns: 1fr 1fr;
-    margin: 0 !important;
-    background: var(--color-bg, #fff);
-    border-top: 1px solid color-mix(in srgb, var(--color-mono-max) 15%, transparent) !important;
-    padding-bottom: env(safe-area-inset-bottom); /* iPhone home bar */
-  }
-
-  /* Previous always left, Next always right */
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item {
-    float: none !important;
-    width: auto !important;
-    min-width: 0;
-    margin: 0 !important;
-  }
-
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item--previous {
-    grid-column: 1;
-    border-right: 1px solid color-mix(in srgb, var(--color-mono-max) 15%, transparent);
-    text-align: left;
-  }
-
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item--next {
-    grid-column: 2;
-    text-align: right;
-  }
-
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item a {
-    display: block;
-    box-sizing: border-box;
-    min-height: 3.5rem;
-    padding: 0.5rem 1rem;
-  }
-
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item-label {
-    font-size: 0.75rem;
-  }
-
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .docsify-pagination-container:has(.pagination-item) .pagination-item-title {
-    font-size: 1rem !important;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
-  /* room for the bar below the page (body padding doesn't reach the page area) */
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) .markdown-section:has(.pagination-item) {
-    padding-bottom: calc(2.25rem + 4.25rem + env(safe-area-inset-bottom));
-  }
-
-  /* keep focused links and jump targets above the bar */
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)):has(.pagination-item) {
-    scroll-padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
-  }
-
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) body:has(aside.sidebar.show) .docsify-pagination-container,
-  html.sticky-pagination:not(:has(.card-list-sections, .card-list-rows)) body:has(input:not([type="checkbox"], [type="radio"], [type="button"], [type="submit"], [type="reset"]):focus, textarea:focus) .docsify-pagination-container {
-    display: none !important;
-  }
-}
