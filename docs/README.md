@@ -117,7 +117,7 @@ body {
 
 Built on Docsify, this open-source app makes Markdown publishing as simple as a file link. Publish pages or whole sites from GitHub or Codeberg for reading, embedding or presenting – no web server needed.  
 
-<p>Starting a guide, textbook or course? <a href="https://docsify-site-starter.hibbittsdesign.org/" style="display: inline-block; margin-left: 4px; padding: 3px 12px; border: 1px solid rgba(79, 70, 229, 0.15); border-radius: 8px; background-color: rgba(79, 70, 229, 0.03); color: var(--dt-link-color); font-weight: 500; text-decoration: none; white-space: nowrap;">Docsify Site Starter &rarr;</a></p>
+<p>Starting a guide, textbook, course or workshop? <a href="https://docsify-site-starter.hibbittsdesign.org/" style="display: inline-block; margin-left: 4px; padding: 3px 12px; border: 1px solid rgba(79, 70, 229, 0.15); border-radius: 8px; background-color: rgba(79, 70, 229, 0.03); color: var(--dt-link-color); font-weight: 500; text-decoration: none; white-space: nowrap;">Docsify Site Starter &rarr;</a></p>
 
 <div id="docsifythisurlbuilder">
 
@@ -587,7 +587,7 @@ Drafting with help from a generative AI tool? Markdown is the plain text these t
 >
 > **Learning Docsify-This?** Start with the hands-on [Leap into Open Publishing with Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/paulhibbitts/published-markdown-files/main&homepage=leap-into-open-publishing-standalone-guide.md&edit-link=https://github.com/paulhibbitts/published-markdown-files/blob/main/leap-into-open-publishing-standalone-guide.md&edit-link-text=View%20Source%20Markdown%20File&edit-link-emoji=:page_facing_up:&browser-tab-title=Leap%20into%20Open%20Publishing&sidebar=true&searchbox=true&maxLevel=2&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto#/) guide, then [Markdown Publishing with Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/publishing-with-docsify-this/main&sidebar=true&searchbox=true&edit-link=https://github.com/hibbitts-design/publishing-with-docsify-this/blob/main/README.md&maxLevel=3&browser-tab-title=Markdown%20Publishing%20with%20Docsify-This&header-weight=600&dark-mode=auto&code-copy=true#/) for step-by-step workflows – or browse the full documentation below.
 >
-> **Starting a new guide, textbook or course site?** Answer a few questions in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), see a live preview, and publish it to a new GitHub or Codeberg repository right from your browser, with its Docsify-This link ready to share.
+> **Starting a new guide, textbook, course or workshop site?** Answer a few questions in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), see a live preview, and publish it to a new GitHub or Codeberg repository right from your browser, with its Docsify-This link ready to share.
 >
 > **Already sharing or reading course notes on GitHub or Codeberg?** See the guides for [instructors](https://hibbittsdesign.org/creating-github-course-notes.html) and [students](https://hibbittsdesign.org/viewing-github-course-notes.html).
 
@@ -1427,7 +1427,7 @@ https://docsify-this.net?basePath=https://raw.githubusercontent.com/paulhibbitts
 
 While all you need to get going with Docsify-This is a basic Markdown file, below are some templates you can use that show what is possible with Markdown, images, URL parameters, and even a few HTML snippets!
 
-> **Rather have a guide, textbook or course site set up for you?** Instead of using a ready-made template below, the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) sets one up from a few answers, with a live preview, and publishes it to GitHub or Codeberg with its Docsify-This link.
+> **Rather have a guide, textbook, course or workshop site set up for you?** Instead of using a ready-made template below, the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) sets one up from a few answers, with a live preview, and publishes it to GitHub or Codeberg with its Docsify-This link.
 
 To use these templates you would generally do the following (template specific instructions are included with each template):
 
