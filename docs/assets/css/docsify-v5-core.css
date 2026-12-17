@@ -1041,13 +1041,23 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
 }
 
 /* Plain card titles – card-titles-plain, added to a card list: each card's linked title shows in the heading colour,
-   without an underline, and is underlined while the card is hovered (the whole card is still one link) */
+   without an underline (the whole card is still one link). While a card is hovered or has keyboard focus, its title
+   is underlined and its border takes the theme colour, with a soft shadow */
+.markdown-section .card-titles-plain :is(.card, .card-rounded) {
+  transition: border-color .15s, box-shadow .15s;
+}
+
 .markdown-section .card-titles-plain :is(.card, .card-rounded) > h2 > a:not(.anchor) {
   color: inherit;
   text-decoration: none;
 }
 
-.markdown-section .card-titles-plain :is(.card, .card-rounded):hover > h2 > a:not(.anchor) {
+.markdown-section .card-titles-plain :is(.card, .card-rounded):is(:hover, :focus-within) {
+  border-color: var(--theme-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
+}
+
+.markdown-section .card-titles-plain :is(.card, .card-rounded):is(:hover, :focus-within) > h2 > a:not(.anchor) {
   text-decoration: underline;
 }
 
