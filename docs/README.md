@@ -1453,12 +1453,13 @@ To edit a file in GitHub, tap the **Pencil** icon (Edit file) in the upper-right
 - [One Page Course Template](#docsify-this-one-page-course-template)
 - [LMS Content Pages Template](#docsify-this-lms-content-pages-template)
 
-**Guides and textbooks**
+**Guides, textbooks and documentation**
 
 - [Guide Site Template](#docsify-this-guide-site-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
 - [Guide Site with Image Cards Template](#docsify-this-guide-site-image-cards-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
 - [Multiple Page Open Publishing Site Template](#docsify-this-multiple-page-open-publishing-site-template)
 - [Multiple Guides Site Template](#docsify-this-multiple-guides-site-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
+- [Project Documentation Site Template](#docsify-this-project-documentation-site-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
 
 **Courses and workshops**
 
@@ -1641,6 +1642,30 @@ Multiple Guides Site [home.md](https://github.com/hibbitts-design/docsify-this-m
 - [Website with a Docsify Sidebar and Navbar for each guide, Pagination buttons, Search and initially collapsed Sidebar groups](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-multiple-guides-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&collapsibleSidebarGroups=true&dark-mode=auto&pagination=true&searchbox=true&collapseSidebarGroups=true "Docsify-This Multiple Guides Site - Website with a Docsify Sidebar and Navbar for each guide, Pagination buttons, Search and initially collapsed Sidebar groups")
 - [Website with a Docsify Sidebar and Navbar for each guide, Pagination buttons, Search, website name and a 'Source Markdown Files' link](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-multiple-guides-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&collapsibleSidebarGroups=true&dark-mode=auto&pagination=true&searchbox=true&name=Open%20Publishing%20Space%20Guides&edit-link=https://github.com/hibbitts-design/docsify-this-multiple-guides-site&edit-link-text=Source%20Markdown%20Files&edit-link-emoji=:file_folder: "Docsify-This Multiple Guides Site - Website with Pagination buttons, Search, website name and 'Source Markdown Files' link")
 - [Website with a Docsify Sidebar and Navbar for each guide, Pagination buttons, Search, website name and a 'View on GitHub' link for each page](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-multiple-guides-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&collapsibleSidebarGroups=true&dark-mode=auto&pagination=true&searchbox=true&name=Open%20Publishing%20Space%20Guides&edit-link=https://github.com/hibbitts-design/docsify-this-multiple-guides-site/blob/main/home.md&edit-link-text=View%20on%20GitHub&edit-link-emoji=:page_facing_up: "Docsify-This Multiple Guides Site - Website with Pagination buttons, Search, website name and a 'View on GitHub' link for each page")
+
+</div>
+
+</div>
+
+<div class="row" id="docsify-this-project-documentation-site-template">
+
+<div class="docsifythiscolumn35" >
+
+[![Project Documentation Site](images/docsify-this-project-docs-site.jpg ":class=docsify-this-screenshot")](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-project-docs/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&searchbox=true&dark-mode=auto&name=Docsify%20Site%20Starter%20Docs&hide-credits=true)
+
+</div>
+
+<div class="docsifythiscolumn65" >
+
+<h4><a href="https://github.com/hibbitts-design/docsify-this-project-docs">Project Documentation Site Template</a></h4>
+
+Project Documentation Site [home.md](https://github.com/hibbitts-design/docsify-this-project-docs/blob/main/home.md) file, in the style of [docsify.js.org](https://docsify.js.org), including a Docsify [Cover Page](https://github.com/hibbitts-design/docsify-this-project-docs/blob/main/_coverpage.md) with a logo, key features and buttons, groups of pages in folders and a Docsify custom [Sidebar](https://github.com/hibbitts-design/docsify-this-project-docs/blob/main/_sidebar.md), displayed by Docsify-This as:
+
+- [Website with a Docsify Sidebar, website name and Search](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-project-docs/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&searchbox=true&dark-mode=auto&name=Docsify%20Site%20Starter%20Docs&hide-credits=true "Docsify-This Project Documentation Site - Website with a Docsify Sidebar, website name and Search")
+- [Website with a Docsify Cover Page and Sidebar, website name and Search](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-project-docs/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&coverpage=_coverpage.md&searchbox=true&dark-mode=auto&name=Docsify%20Site%20Starter%20Docs&hide-credits=true "Docsify-This Project Documentation Site - Website with a Docsify Cover Page and Sidebar, website name and Search")
+- [Website with a Docsify Cover Page and Sidebar, website name, Search and an 'Edit this Page' link](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-project-docs/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&coverpage=_coverpage.md&searchbox=true&dark-mode=auto&name=Docsify%20Site%20Starter%20Docs&hide-credits=true&edit-link=https://github.com/hibbitts-design/docsify-this-project-docs/blob/main/home.md "Docsify-This Project Documentation Site - Website with a Docsify Cover Page and Sidebar, website name, Search and an 'Edit this Page' link")
+
+The same documentation is also available as a [Docsify Open Publishing Starter Kit variation](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-docs), for a site of your own on GitHub Pages.
 
 </div>
 
