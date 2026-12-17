@@ -10,6 +10,7 @@
 * A card list has the same space below it as between its cards, giving a heading after it room
 * A card's icon sits on its own line above the title, so a long title never wraps under it, and card titles wrap between words, not mid-word
 * Card icons are a little larger than the title, in the theme colour, and line up with its left edge; a title on two lines has tighter line spacing
+* A card's icon can go at the start of its title link, and a heading that is only a link no longer leaves an empty link for keyboard and screen reader users
 * The home page heading and tab title say Docsify-This makes styled web pages and sites, with the heading a little smaller so it stays on one line
 * The Web Page Builder's option sections are grouped by look, layout, what's on each page and site files, with the 'Edit this Page' options under Show More Page Appearance Options
 * Preview cards (`embedly-card`) have a title for screen readers

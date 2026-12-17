@@ -880,8 +880,24 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   margin-top: 2rem;
 }
 
-/* A card title with an icon (a Font Awesome icon or an image): the icon sits on its own line above the title, so a
-   long title never wraps under it. A Font Awesome icon is a little larger than the title, in the theme colour */
+/* A heading that is only a link, such as a card title, leaves Docsify's own heading link empty: hide it, so keyboard
+   and screen reader users don't meet a link with no name */
+.markdown-section :is(h1, h2, h3, h4, h5, h6) > a.anchor:has(> span:empty) {
+  display: none;
+}
+
+/* A card title with an icon at the start of its link, such as [:fas fa-rocket: Getting Started](...), or before it:
+   the icon sits on its own line above the title, so a long title never wraps under it. A Font Awesome icon is a little
+   larger than the title, in the theme colour */
+.markdown-section :is(.card, .card-rounded) > h2 > a:not(.anchor) > :is(i, svg, img):first-child {
+  display: block;
+  width: fit-content;
+  margin-bottom: 0.45em;
+  font-size: 1.2em;
+  line-height: 1;
+  color: var(--theme-color);
+}
+
 .markdown-section :is(.card, .card-rounded) > h2 > a.anchor:has(:is(i, svg, img)) {
   display: block;
   margin-bottom: 0.45em;
