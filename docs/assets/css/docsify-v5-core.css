@@ -875,6 +875,11 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   margin-top: 1rem;
 }
 
+/* Space between a card list and what follows it, such as a heading, the same as between cards */
+.markdown-section :is(.card-list, .card-list-guides, .card-list-courses, .card-list-sections, .card-list-rows) + * {
+  margin-top: 2rem;
+}
+
 .markdown-section .card:not(:is(.card-list, .card-list-guides, .card-list-courses, .card-list-sections, .card-list-rows) .card),
 .markdown-section .card-rounded:not(:is(.card-list, .card-list-guides, .card-list-courses, .card-list-sections, .card-list-rows) .card-rounded) {
   margin-top: 2rem;
