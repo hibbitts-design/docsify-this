@@ -1040,6 +1040,17 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   object-fit: contain;
 }
 
+/* Plain card titles – card-titles-plain, added to a card list: each card's linked title shows in the heading colour,
+   without an underline, and is underlined while the card is hovered (the whole card is still one link) */
+.markdown-section .card-titles-plain :is(.card, .card-rounded) > h2 > a:not(.anchor) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.markdown-section .card-titles-plain :is(.card, .card-rounded):hover > h2 > a:not(.anchor) {
+  text-decoration: underline;
+}
+
 /* Cards in a list line up across each row: the image, title, text and button of every card start level, however long
    a card's title or text is. Each card shares its row's heights (subgrid), taking one row for each of its parts – the
    rules below give the count, for cards of two to eight parts. Browsers without subgrid, and cards of more than eight
