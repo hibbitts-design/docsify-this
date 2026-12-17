@@ -4,12 +4,14 @@
 
 **New:**
 * Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
+* `card-icons-above` keeps a card's icon on its own line above the title, a little larger, and the ReadMe documents it and `card-titles-plain`
 * The Web Page Builder's 'Edit this Page' link can go to the whole repository (one link on every page), in its own 'Edit this Page' Options section, also with `edit-link-type=repo`
 
 **Improved:**
 * A card list has the same space below it as between its cards, giving a heading after it room
-* A card's icon sits on its own line above the title, so a long title never wraps under it, and card titles wrap between words, not mid-word
-* Card icons are a little larger than the title, in the theme colour, and line up with its left edge; a title on two lines has tighter line spacing
+* A card's icon sits beside the title, centred on its first line, and a long title wraps under its first word, not under the icon; card titles wrap between words, not mid-word
+* Card icons are in the theme colour, a title on two lines has tighter line spacing, and in a list of one card per row a label such as Section 1 shows just below an icon title
+* Secondary and rounded buttons, the sticky Previous/Next bar on phones and the Edit this Page link now also work with core-theme-styles=true
 * A card's icon can go at the start of its title link, and a heading that is only a link no longer leaves an empty link for keyboard and screen reader users
 * The home page heading and tab title say Docsify-This makes styled web pages and sites, with the heading a little smaller so it stays on one line
 * The Web Page Builder's option sections are grouped by look, layout, what's on each page and site files, with the 'Edit this Page' options under Show More Page Appearance Options
