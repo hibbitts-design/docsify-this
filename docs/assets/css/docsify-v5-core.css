@@ -1673,6 +1673,25 @@ body:has(.markdown-section > style) .app-nav li:has(> a.site-title) {
   margin-right: 2px;
 }
 
+/* The Use this Template on GitHub button: its look is here, not in the button line itself, so a change to its look
+   doesn't touch the Markdown pages (where a demo's own lines, just below the button, would make Sync fork conflict) */
+input.template-button {
+  cursor: pointer;
+  display: inline-block;
+  width: 250px;
+  margin-top: 12px;
+  padding: 6px;
+  border: 1px solid var(--link-color);
+  border-radius: .25rem;
+  background-color: var(--color-bg);
+  color: var(--link-color);
+  font-family: inherit;
+  font-size: 16px;
+  text-align: center;
+  text-decoration: none;
+  -webkit-text-size-adjust: none;
+}
+
 /* CSS generated/assisted by Anthropic Claude AI */
 /* Sticky Previous/Next bar (on unless sticky-pagination=false): fixed to the bottom on phones, as in Grav guides.
    Not on guide home pages (section cards), phones turned sideways, or while the sidebar is open or typing */
