@@ -177,6 +177,31 @@ html body:has(.app-nav:empty) .markdown-section {
   background-size: 0.8889em; /* 16px at 18px */
 }
 
+/* PATCH: docsify 5.1.0's Warning callout icon is blank (a bare # in its data: image). This is 5.0.0's icon, with
+   the # written as %23. Remove once fixed upstream (docsify#2879). */
+.markdown-section .callout.warning {
+  --callout-charm-bg: #fcd34d center no-repeat url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="%23a16207" viewBox="0 0 16 16"><path d="M10 14c0 1.1-.9 2-2 2s-2-.9-2-2 .9-2 2-2 2 .9 2 2M10 1.6c0-.4-.2-.7-.4-.9C9.2.3 8.6 0 8 0S6.8.2 6.5.6c-.3.3-.5.6-.5 1v.3l.8 7.7c.1.3.2.5.4.6.2.2.5.3.8.3s.6-.1.8-.2c.2-.2.3-.4.4-.7l.8-7.7z"/></svg>');
+}
+
+/* PATCH: with a cover page, docsify leaves the navbar on the cover, out of view on the home page's content.
+   Once the cover is scrolled past (body.sticky), it moves to the top of the content. Remove once fixed upstream. */
+@property --cover-content-gap {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 0px;
+}
+body.sticky:has(section.cover.show) .app-nav {
+  top: 100vh; /* the cover's height */
+}
+/* the space above the content, in pixels */
+body:has(section.cover.show) .markdown-section {
+  --cover-content-gap: calc(var(--navbar-height) + (var(--content-margin-inline) / 2) + .25rem);
+}
+/* links to the first heading, such as Get started, stop above the navbar */
+body:has(section.cover.show) .markdown-section > :first-child {
+  scroll-margin-top: calc(var(--cover-content-gap) - var(--scroll-padding-top, 0px));
+}
+
 /* Included to support earlier Markdown Schedule templates */
 .markdown-section h2 .fa-fw {
   text-align: left;
