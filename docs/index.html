@@ -2074,7 +2074,8 @@
                   if (getURLParameterByName(['edit-link-top', 'editLinkTop'], null, null, window.location.href, true) === 'true') {
                     return placeEditLinkAtTop(html, editHtml) + '<br />' + '\n\n' + '<hr>' + creditHtml
                   } else {
-                    return html + '\n\n' + editHtml + '\n\n' + '<hr>' + creditHtml
+                    // a line break first, as without credits, so the link sits apart from the page's last lines
+                    return html + '<br />' + '\n\n' + editHtml + '\n\n' + '<hr>' + creditHtml
                   }
                 } else {
                   if (getURLParameterByName(['edit-link-top', 'editLinkTop'], null, null, window.location.href, true) === 'true') {
