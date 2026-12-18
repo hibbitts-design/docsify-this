@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.3.1] - XX/XX/2026
+## [2.4.0] - XX/XX/2027
 
 **New:**
 * Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
