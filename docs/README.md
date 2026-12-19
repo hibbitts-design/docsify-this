@@ -117,7 +117,7 @@ body {
 
 Built on <a href="https://docsify.js.org/" style="color: inherit; text-decoration-color: currentColor;">Docsify</a>, this open-source app makes Markdown publishing as simple as a file link. Publish pages or whole sites from GitHub or Codeberg for reading, embedding or presenting – no web server needed.  
 
-<p>Starting a guide, textbook, course or workshop? <a href="https://docsify-site-starter.hibbittsdesign.org/" style="display: inline-block; margin-left: 4px; padding: 3px 12px; border: 1px solid rgba(79, 70, 229, 0.15); border-radius: 8px; background-color: rgba(79, 70, 229, 0.03); color: var(--dt-link-color); font-weight: 500; text-decoration: none; white-space: nowrap;">Docsify Site Starter &rarr;</a></p>
+<p>Starting a guide, textbook, course, workshop or documentation site? <a href="https://docsify-site-starter.hibbittsdesign.org/" style="display: inline-block; margin-left: 4px; padding: 3px 12px; border: 1px solid rgba(79, 70, 229, 0.15); border-radius: 8px; background-color: rgba(79, 70, 229, 0.03); color: var(--dt-link-color); font-weight: 500; text-decoration: none; white-space: nowrap;">Docsify Site Starter &rarr;</a></p>
 
 <div id="docsifythisurlbuilder">
 
