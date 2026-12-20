@@ -1727,7 +1727,7 @@ The same courses are also available as the [Docsify Open Courses Starter Kit](ht
 
 <div class="docsifythiscolumn35" >
 
-[![Workshop Site](images/docsify-this-workshop-site.jpg ":class=docsify-this-screenshot")](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&dark-mode=auto&name=Open%20Publishing%20in%20an%20Afternoon&hide-credits=true&pagination=true&searchbox=true)
+[![Workshop Site](images/docsify-this-workshop-site.jpg ":class=docsify-this-screenshot")](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&dark-mode=auto&name=Open%20Publishing%20in%20an%20Afternoon&hide-credits=true&searchbox=true)
 
 </div>
 
