@@ -1651,7 +1651,7 @@ Multiple Guides Site [home.md](https://github.com/hibbitts-design/docsify-this-m
 
 <div class="docsifythiscolumn35" >
 
-[![Project Documentation Site](images/docsify-this-project-docs-site.jpg ":class=docsify-this-screenshot")](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-project-docs-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&searchbox=true&dark-mode=auto&name=Docsify%20Site%20Starter%20Docs&hide-credits=true)
+[![Project Documentation Site](images/docsify-this-project-docs-site.jpg ":class=docsify-this-screenshot")](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-project-docs-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&searchbox=true&dark-mode=auto&name=Docsify%20Site%20Starter%20Docs&hide-credits=true&edit-link=https://github.com/hibbitts-design/docsify-this-project-docs-site/blob/main/home.md)
 
 </div>
 
