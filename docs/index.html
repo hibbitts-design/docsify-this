@@ -1667,7 +1667,7 @@
             diagrams.forEach(function (diagram) {
               diagram.setAttribute('data-processed', 'true');
             });
-            const iconFont = document.fonts ? document.fonts.load('900 1em "Font Awesome 6 Free"') : Promise.resolve();
+            const iconFont = document.fonts ? document.fonts.load('900 1em "Font Awesome 7 Free"') : Promise.resolve();
             const timeout = new Promise(function (resolve) { setTimeout(resolve, 3000); });
             const iconFontOrTimeout = Promise.race([iconFont, timeout]).catch(function () {});
             Promise.all([loadMermaid(), iconFontOrTimeout]).then(function () {

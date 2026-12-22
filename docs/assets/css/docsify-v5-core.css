@@ -886,6 +886,13 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   display: none;
 }
 
+/* Font Awesome 7 makes every icon 1.25em wide: an icon without fa-fw keeps its own width, as in Font Awesome 6, so
+   existing pages look the same (such as the gap after each week's icon on a Schedule) – as a font icon or, with
+   Docsify-This's svg-icons=true, as an SVG */
+.markdown-section :is(.fas, .far, .fab, .fa, .fa-solid, .fa-regular, .fa-brands, .svg-inline--fa):not(.fa-fw) {
+  --fa-width: auto;
+}
+
 /* A card title with an icon at the start of its link, such as [:fas fa-rocket: Getting Started](...): the icon sits
    beside the title in the theme colour. The heading gets a hanging indent, so a long title wraps under its first word,
    not under the icon. The icon floats, so an underlined title link doesn't underline it */
@@ -898,6 +905,7 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   width: 1.6em;
   margin-left: -1.6em;
   line-height: inherit; /* the title's line height, not Font Awesome's 1, so the icon centres on the first line */
+  text-align: start; /* Font Awesome 7 centres each icon in its box: keep it at the start, beside or above the title */
   color: var(--theme-color);
 }
 
