@@ -194,12 +194,12 @@ body.sticky:has(section.cover.show) .app-nav {
   top: 100vh; /* the cover's height */
 }
 /* the space above the content, in pixels */
-body:has(section.cover.show) .markdown-section {
+body:has(section.cover.show):has(.app-nav:not(:empty)) .markdown-section {
   --cover-content-gap: calc(var(--navbar-height) + (var(--content-margin-inline) / 2) + .25rem);
 }
-/* links to the first heading, such as Get started, stop above the navbar */
+/* links to the first heading, such as Get started, stop above the navbar (with no navbar, at the heading) */
 body:has(section.cover.show) .markdown-section > :first-child {
-  scroll-margin-top: calc(var(--cover-content-gap) - var(--scroll-padding-top, 0px));
+  scroll-margin-top: max(0px, var(--cover-content-gap) - var(--scroll-padding-top, 0px));
 }
 
 /* Included to support earlier Markdown Schedule templates */
