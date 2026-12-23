@@ -3,6 +3,7 @@
 ## [2.4.0] - XX/XX/2027
 
 **New:**
+* The Continue reading link can show on another page, such as a course's Modules page, and remember only some pages (`keepMyPlace.page` and `keepMyPlace.remember`)
 * Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
 * `card-icons-above` keeps a card's icon on its own line above the title, a little larger, and the ReadMe documents it and `card-titles-plain`
 * The Web Page Builder's 'Edit this Page' link can go to the whole repository (one link on every page), in its own 'Edit this Page' Options section, also with `edit-link-type=repo`
