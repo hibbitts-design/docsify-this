@@ -615,6 +615,13 @@
           if (cbKeepMyPlace.checked) {
             if (!url.includes('keep-my-place=')) {
               var URLparms = URLparms + `&keep-my-place=true`;
+              // keep the link's other settings from this page's address, such as a course's Last viewed link
+              ['label', 'page', 'remember'].forEach(function (setting) {
+                var settingValue = getURLParameterByName('keepMyPlace.' + setting, null, null, window.location.href, true);
+                if (settingValue) {
+                  URLparms = URLparms + '&keepMyPlace.' + setting + '=' + encodeURIComponent(settingValue);
+                }
+              });
             }
           }
 

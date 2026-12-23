@@ -1,5 +1,7 @@
 // Keep My Place: a "Continue reading" bar on each course's or guide's home page, as in Grav Open Course Space – hibbittsdesign.org
 // Its label can be changed with keepMyPlace: { label: '...' } in window.$docsify (courses use "Continue where you left off").
+// It can show on another page instead, such as a course's Modules page, and remember only some pages, such as its modules:
+// keepMyPlace: { label: 'Last viewed', page: 'modules', remember: 'module-' }
 // Only sidebar pages are remembered (not navbar pages such as Schedule), in the reader's own browser.
 // Code generated/assisted by Anthropic Claude AI
 (function () {
@@ -81,6 +83,22 @@
     return getFolderPath(path) === placeFolder;
   }
 
+  // the page the link shows on: the one named in the page setting, or the home page
+  function isLinkPage(path, placeFolder, settings) {
+    if (settings.page) {
+      return getPage(path) === settings.page;
+    }
+    return isHomePage(path, placeFolder);
+  }
+
+  // is this a page to remember? With the remember setting, only pages whose names start with it are
+  function isRemembered(path, settings) {
+    if (settings.remember && getPage(path).indexOf(settings.remember) !== 0) {
+      return false;
+    }
+    return isInSidebar(path);
+  }
+
   // localStorage can be turned off (for example in some private windows), so each use is wrapped in try
   function savePlace(key, place) {
     try {
@@ -104,7 +122,7 @@
     }
   }
 
-  function showContinueBar(key, place, label) {
+  function showContinueBar(key, place, settings) {
     var content = document.querySelector('.markdown-section');
     if (!content) {
       return;
@@ -118,6 +136,7 @@
     bar.className = 'keep-my-place';
     bar.innerHTML = '<a><span class="keep-my-place-label"></span> <span class="keep-my-place-title"></span></a>'
       + '<button type="button" class="keep-my-place-close"><span aria-hidden="true">&times;</span></button>';
+    var label = settings.label || 'Continue reading';
     bar.querySelector('.keep-my-place-label').textContent = label + ':';
     bar.querySelector('button').setAttribute('aria-label', 'Dismiss ' + label);
     bar.querySelector('a').href = '#' + place.path;
@@ -139,6 +158,10 @@
     // Open Publishing Space, or a course's This Week box (announcement); otherwise below the guide's cover
     // (guide-cover) or the page's heading, or at the top
     var sectionCards = content.querySelector('.card-list-sections, .card-list-rows');
+    // on another page, such as a course's Modules page, any cards will do
+    if (settings.page && !sectionCards) {
+      sectionCards = content.querySelector('.card-list');
+    }
     var thisWeek = content.querySelector('.announcement');
     var cover = content.querySelector('.guide-cover');
     if (sectionCards) {
@@ -168,19 +191,17 @@
       var siteName = (vm.config.name || '').replace(/\s+/g, ' ').trim();
       var key = getStorageKey(siteName, placeFolder);
 
-      if (isHomePage(path, placeFolder)) {
+      var settings = vm.config.keepMyPlace || {};
+
+      if (isLinkPage(path, placeFolder, settings)) {
         var savedPlace = loadPlace(key);
         if (savedPlace) {
-          var label = 'Continue reading';
-          if (vm.config.keepMyPlace && vm.config.keepMyPlace.label) {
-            label = vm.config.keepMyPlace.label;
-          }
-          showContinueBar(key, savedPlace, label);
+          showContinueBar(key, savedPlace, settings);
         }
         return;
       }
 
-      if (isInSidebar(path)) {
+      if (isRemembered(path, settings)) {
         var heading = document.querySelector('.markdown-section h1');
         var title = page;
         if (heading) {
