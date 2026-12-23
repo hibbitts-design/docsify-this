@@ -945,6 +945,7 @@ To edit a file in GitHub, tap the **Pencil** icon (Edit file) in the upper-right
 
 - [One Page Article Template](#one-page-article-template)
 - [One Page Course Template](#one-page-course-template)
+- [Workshop Page Template](#workshop-page-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
 - [LMS Content Pages Template](#lms-content-pages-template)
 
 **Guides, textbooks and documentation**
@@ -959,7 +960,6 @@ To edit a file in GitHub, tap the **Pencil** icon (Edit file) in the upper-right
 
 - [Multiple Page Course Site Template](#multiple-page-course-site-template)
 - [Courses Site Template](#courses-site-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
-- [Workshop Page Template](#workshop-page-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
 - [Workshop Site Template](#workshop-site-template) <span class="badge" style="--badge-bg-color: #15803d;">NEW</span>
 
 **General sites**
@@ -987,6 +987,17 @@ To edit a file in GitHub, tap the **Pencil** icon (Edit file) in the upper-right
 - [Web Page](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-one-page-course/main&homepage=home.md "Docsify-This One Page Course Template - Web Page")
 - [Web Page with Table of Contents and an 'Edit this Page' link](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-one-page-course/main&homepage=home.md&toc=true&edit-link=https://github.com/hibbitts-design/docsify-this-one-page-course/blob/main/home.md "Docsify-This One Page Course Template - Web Page with Table of Contents")
 - [Web Page with Docsify Sidebar and an 'Edit this Page' link](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-one-page-course/main&homepage=home.md&sidebar=true&edit-link=https://github.com/hibbitts-design/docsify-this-one-page-course/blob/main/home.md "Docsify-This One Page Course Template - Web Page with Docsify Sidebar")
+
+##### Workshop Page Template
+
+![Docsify-This Workshop Page](docs/images/docsify-this-workshop-page-readme.jpg)
+
+[Workshop Page Template](https://github.com/hibbitts-design/docsify-this-workshop-page) with [home.md](https://github.com/hibbitts-design/docsify-this-workshop-page/blob/main/home.md) file, a workshop, talk or webinar on a single page which can also be shown side by side with the tool you're discussing, including a session outline and two activities with 'Show answer' folds, displayed by Docsify-This as a:
+
+- [Web Page with Docsify Sidebar and Search](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&sidebar=true&maxLevel=2&searchbox=true&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto&code-copy=true "Docsify-This Workshop Page - Web Page with Docsify Sidebar and Search")
+- [Web Page with Table of Contents](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&toc=true&toc-headings=h2&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto&code-copy=true "Docsify-This Workshop Page - Web Page with Table of Contents")
+- [Web Page with Docsify Sidebar, Search and an 'Edit this Page' link](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&sidebar=true&maxLevel=2&searchbox=true&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto&code-copy=true&edit-link=https://github.com/hibbitts-design/docsify-this-workshop-page/blob/main/home.md "Docsify-This Workshop Page - Web Page with Docsify Sidebar, Search and an 'Edit this Page' link")
+- [Web Page in larger text without a sidebar, for a shared screen or side by side view](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&font-family=Open%20Sans,sans-serif&font-size=20px&header-weight=600&dark-mode=auto&code-copy=true "Docsify-This Workshop Page - Web Page in larger text without a sidebar, for a shared screen or side by side view")
 
 ##### LMS Content Pages Template
 
@@ -1097,17 +1108,6 @@ The same documentation is also available as a [Docsify Open Publishing Starter K
 - [Website with a Docsify Sidebar and Navbar for each course, Pagination buttons, Search, website name and a 'Source Markdown Files' link](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-courses-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&dark-mode=auto&name=Open%20Course%20Space%20Courses&hide-credits=true&pagination=true&searchbox=true&edit-link=https://github.com/hibbitts-design/docsify-this-courses-site&edit-link-text=Source%20Markdown%20Files&edit-link-emoji=:file_folder: "Docsify-This Courses Site - Website with Pagination buttons, Search, website name and 'Source Markdown Files' link")
 
 The same courses are also available as the [Docsify Open Courses Starter Kit](https://github.com/hibbitts-design/docsify-open-courses-starter-kit), for a site of your own on GitHub Pages.
-
-##### Workshop Page Template
-
-![Docsify-This Workshop Page](docs/images/docsify-this-workshop-page-readme.jpg)
-
-[Workshop Page Template](https://github.com/hibbitts-design/docsify-this-workshop-page) with [home.md](https://github.com/hibbitts-design/docsify-this-workshop-page/blob/main/home.md) file, a workshop, talk or webinar on a single page which can also be shown side by side with the tool you're discussing, including a session outline and two activities with 'Show answer' folds, displayed by Docsify-This as a:
-
-- [Web Page with Docsify Sidebar and Search](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&sidebar=true&maxLevel=2&searchbox=true&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto&code-copy=true "Docsify-This Workshop Page - Web Page with Docsify Sidebar and Search")
-- [Web Page with Table of Contents](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&toc=true&toc-headings=h2&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto&code-copy=true "Docsify-This Workshop Page - Web Page with Table of Contents")
-- [Web Page with Docsify Sidebar, Search and an 'Edit this Page' link](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&sidebar=true&maxLevel=2&searchbox=true&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto&code-copy=true&edit-link=https://github.com/hibbitts-design/docsify-this-workshop-page/blob/main/home.md "Docsify-This Workshop Page - Web Page with Docsify Sidebar, Search and an 'Edit this Page' link")
-- [Web Page in larger text without a sidebar, for a shared screen or side by side view](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&font-family=Open%20Sans,sans-serif&font-size=20px&header-weight=600&dark-mode=auto&code-copy=true "Docsify-This Workshop Page - Web Page in larger text without a sidebar, for a shared screen or side by side view")
 
 ##### Workshop Site Template
 
