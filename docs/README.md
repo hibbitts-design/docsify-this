@@ -1738,7 +1738,7 @@ The same courses are also available as the [Docsify Open Courses Starter Kit](ht
 
 <h4><a href="https://github.com/hibbitts-design/docsify-this-workshop-page">Workshop Page Template</a></h4>
 
-Workshop Page [home.md](https://github.com/hibbitts-design/docsify-this-workshop-page/blob/main/home.md) file, a workshop, talk or webinar on a single page to show side by side with the tool you're teaching, including a session outline and two activities with 'Show answer' folds, displayed by Docsify-This as a:
+Workshop Page [home.md](https://github.com/hibbitts-design/docsify-this-workshop-page/blob/main/home.md) file, a workshop, talk or webinar on a single page which can also be shown side by side with the tool you're discussing, including a session outline and two activities with 'Show answer' folds, displayed by Docsify-This as a:
 
 - [Web Page with Docsify Sidebar and Search](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&sidebar=true&maxLevel=2&searchbox=true&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto&code-copy=true "Docsify-This Workshop Page - Web Page with Docsify Sidebar and Search")
 - [Web Page with Table of Contents](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&toc=true&toc-headings=h2&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto&code-copy=true "Docsify-This Workshop Page - Web Page with Table of Contents")
