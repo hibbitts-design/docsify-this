@@ -1467,6 +1467,7 @@ To edit a file in GitHub, tap the **Pencil** icon (Edit file) in the upper-right
 
 - [Multiple Page Course Site Template](#docsify-this-multiple-page-course-site-template)
 - [Courses Site Template](#docsify-this-courses-site-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
+- [Workshop Page Template](#docsify-this-workshop-page-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
 - [Workshop Site Template](#docsify-this-workshop-site-template) <span class="badge" style="--badge-bg-color: #15803d; --badge-text-color: #fff;">NEW</span>
 
 **General sites**
@@ -1725,6 +1726,29 @@ The same courses are also available as the [Docsify Open Courses Starter Kit](ht
 
 </div>
 
+<div class="row" id="docsify-this-workshop-page-template">
+
+<div class="docsifythiscolumn35" >
+
+[![Workshop Page](images/docsify-this-workshop-page.jpg ":class=docsify-this-screenshot")](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&sidebar=true&maxLevel=2&searchbox=true&dark-mode=auto)
+
+</div>
+
+<div class="docsifythiscolumn65" >
+
+<h4><a href="https://github.com/hibbitts-design/docsify-this-workshop-page">Workshop Page Template</a></h4>
+
+Workshop Page [home.md](https://github.com/hibbitts-design/docsify-this-workshop-page/blob/main/home.md) file, a workshop, talk or webinar on a single page to follow along with, including a session outline, two activities with 'Show answer' folds and a 'Present this page' link, displayed by Docsify-This as a:
+
+- [Web Page with Docsify Sidebar and Search](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&sidebar=true&maxLevel=2&searchbox=true&dark-mode=auto "Docsify-This Workshop Page - Web Page with Docsify Sidebar and Search")
+- [Web Page with Table of Contents](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&toc=true&toc-headings=h2&dark-mode=auto "Docsify-This Workshop Page - Web Page with Table of Contents")
+- [Web Page with Docsify Sidebar, Search and an 'Edit this Page' link](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&sidebar=true&maxLevel=2&searchbox=true&dark-mode=auto&edit-link=https://github.com/hibbitts-design/docsify-this-workshop-page/blob/main/home.md "Docsify-This Workshop Page - Web Page with Docsify Sidebar, Search and an 'Edit this Page' link")
+- [Page presented on a projector or shared screen, in large type and dark mode](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-page/main&homepage=home.md&sidebar=true&maxLevel=2&close-sidebar=true&font-family=Open%20Sans,sans-serif&font-size=36px&header-weight=600&max-width=80&dark-mode=on&hide-credits=true "Docsify-This Workshop Page - Page presented on a projector or shared screen, in large type and dark mode")
+
+</div>
+
+</div>
+
 <div class="row" id="docsify-this-workshop-site-template">
 
 <div class="docsifythiscolumn35" >
@@ -1737,7 +1761,7 @@ The same courses are also available as the [Docsify Open Courses Starter Kit](ht
 
 <h4><a href="https://github.com/hibbitts-design/docsify-this-workshop-site">Workshop Site Template</a></h4>
 
-Workshop Site [home.md](https://github.com/hibbitts-design/docsify-this-workshop-site/blob/main/home.md) file, including the use of an `announcement` box for the workshop's home page, Learning Objectives in `[!TIP]` callouts and a 'Present this session' link on each session page, and a Docsify custom [Sidebar](https://github.com/hibbitts-design/docsify-this-workshop-site/blob/main/_sidebar.md) and [Navbar](https://github.com/hibbitts-design/docsify-this-workshop-site/blob/main/_navbar.md), displayed by Docsify-This as:
+Workshop Site [home.md](https://github.com/hibbitts-design/docsify-this-workshop-site/blob/main/home.md) file, including a 'You'll Leave With' checklist on the workshop's home page, Learning Objectives in `[!TIP]` callouts and a 'Present this session' link on each session page, and a Docsify custom [Sidebar](https://github.com/hibbitts-design/docsify-this-workshop-site/blob/main/_sidebar.md) and [Navbar](https://github.com/hibbitts-design/docsify-this-workshop-site/blob/main/_navbar.md), displayed by Docsify-This as:
 
 - [Website with a Docsify Sidebar and Navbar, website name and Search](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&dark-mode=auto&name=Open%20Publishing%20in%20an%20Afternoon&hide-credits=true&searchbox=true "Docsify-This Workshop Site - Website with a Docsify Sidebar and Navbar, website name and Search")
 - [Website with a Docsify Sidebar and Navbar, Pagination buttons, Search and website name](https://docsify-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-workshop-site/main&homepage=home.md&sidebar=true&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&dark-mode=auto&name=Open%20Publishing%20in%20an%20Afternoon&hide-credits=true&pagination=true&searchbox=true "Docsify-This Workshop Site - Website with a Docsify Sidebar and Navbar, Pagination buttons, Search and website name")
