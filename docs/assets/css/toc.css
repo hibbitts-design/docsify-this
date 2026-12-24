@@ -26,7 +26,17 @@
 .content code .token.content {
   display: inline;
 }
-.markdown-section {
+/* A page without a ToC keeps its usual layout */
+.nav:empty {
+  display: none;
+}
+.content:has(> .nav:empty) {
+  display: block;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+:where(.nav:not(:empty)) ~ .markdown-section {
   flex: 1 1 0%;
   min-width: 0;
   margin-left: 20px; /* DOCSIFY v5 */
@@ -197,7 +207,7 @@ body:has(.app-nav) .page_toc {
   .page_toc-panel > ul > li:first-child {
     padding-top: 5px;
   }
-  .markdown-section {
+  :where(.nav:not(:empty)) ~ .markdown-section {
     flex: 1 1 100%;
     width: 100%;
     max-width: 100%;
@@ -206,7 +216,7 @@ body:has(.app-nav) .page_toc {
     padding-left: calc(var(--content-margin-inline, 20px) - 12px);
     padding-right: calc(var(--content-margin-inline, 20px) - 12px);
   }
-  body:has(.app-nav) .markdown-section {
+  body:has(.app-nav) :where(.nav:not(:empty)) ~ .markdown-section {
     margin-top: 0;
   }
 }

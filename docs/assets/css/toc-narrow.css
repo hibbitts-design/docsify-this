@@ -22,7 +22,17 @@
 .content code .token.content {
   display: inline;
 }
-.markdown-section {
+/* A page without a ToC keeps its usual layout */
+.nav:empty {
+  display: none;
+}
+.content:has(> .nav:empty) {
+  display: block;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+:where(.nav:not(:empty)) ~ .markdown-section {
   flex: 1 1 0%;
   min-width: 0;
   max-width: var(--content-max-width, 840px);
@@ -186,7 +196,7 @@ aside.nav.nothing {
     padding-left: 0;
     padding-right: 0;
   }
-  .markdown-section {
+  :where(.nav:not(:empty)) ~ .markdown-section {
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
