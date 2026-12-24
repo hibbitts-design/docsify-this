@@ -39,6 +39,7 @@
 
 **Fixed:**
 * With a sidebar or navbar, the Web Page Builder's 'Edit this Page' link goes to each page's own file, not the repository's folder
+* The Page Table of Contents fits very narrow windows, with or without a sidebar
 
 ## [2.3.0] - 12/01/2026
 
