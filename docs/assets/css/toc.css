@@ -149,6 +149,7 @@ body:has(.app-nav) .page_toc {
     flex: 1 1 100%;
     margin: 0 auto;
     width: 100%;
+    min-width: 0;
   }
   .page_toc p.title {
     display: none;
