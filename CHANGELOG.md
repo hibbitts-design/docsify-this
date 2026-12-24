@@ -3,6 +3,8 @@
 ## [2.4.0] - XX/XX/2027
 
 **New:**
+* The Page Table of Contents highlights the section being read as the page scrolls, while it is beside the page
+* The Web Page Builder's Table of Contents layout can be used along with a custom Sidebar
 * The Continue reading link can show on another page, such as a course's Modules page, and remember only some pages (`keepMyPlace.page` and `keepMyPlace.remember`)
 * Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
 * `card-icons-above` keeps a card's icon on its own line above the title, a little larger, and the ReadMe documents it and `card-titles-plain`
@@ -10,6 +12,7 @@
 * Font Awesome 7.3.1 (was 6.6.0), with its newer icons such as Internet Archive (`:fab fa-internet-archive:`)
 
 **Improved:**
+* The Page Table of Contents leaves out card titles, and pages with fewer than two headings to list don't show one
 * A card list has the same space below it as between its cards, giving a heading after it room
 * A card's icon sits beside the title, centred on its first line, and a long title wraps under its first word, not under the icon; card titles wrap between words, not mid-word
 * Card icons are in the theme colour, a title on two lines has tighter line spacing, and in a list of one card per row a label such as Section 1 shows just below an icon title
@@ -40,6 +43,7 @@
 **Fixed:**
 * With a sidebar or navbar, the Web Page Builder's 'Edit this Page' link goes to each page's own file, not the repository's folder
 * The Page Table of Contents fits very narrow windows, with or without a sidebar
+* The Sidebar highlights the current page when a link goes straight to one of its sections
 
 ## [2.3.0] - 12/01/2026
 
