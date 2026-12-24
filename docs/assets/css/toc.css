@@ -211,10 +211,32 @@ body:has(.app-nav) .page_toc {
   }
 }
 
-/*
-.page_toc .active {
-  // border-left: 5px solid;
-  color: var(--link-color, #0374B5);
-  // padding-left: 10px;
+/* The heading being read, only while the ToC is beside the page.
+   Mixing in the text color keeps it readable in dark mode. */
+@container page-content (width > 980px) {
+  .page_toc ul a {
+    display: block;
+  }
+  .page_toc ul a.active {
+    position: relative;
+    color: color-mix(in srgb, var(--link-color, #0374B5) 65%, var(--color-mono-max, black));
+  }
+  .page_toc ul a.active::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -15px;
+    border-left: 2px solid;
+  }
+  /* Indented headings: 10px more per level, to stay beside the ToC's own line */
+  .page_toc ul ul a.active::before {
+    left: -25px;
+  }
+  .page_toc ul ul ul a.active::before {
+    left: -35px;
+  }
+  .page_toc ul ul ul ul a.active::before {
+    left: -45px;
+  }
 }
-*/

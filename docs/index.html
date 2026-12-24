@@ -476,9 +476,10 @@
           if (cb11.checked) {
             if (!(URLparms.includes("&sidebar=true"))) {
               var URLparms = URLparms + `&sidebar=true`;
-              document.getElementById("stylecontentonly").checked = false;
-              document.getElementById("styletoc").checked = false;
-              document.getElementById("stylesidebar").checked = true;
+              // The Table of Contents layout can be used along with a custom sidebar
+              if (!document.getElementById("styletoc").checked) {
+                document.getElementById("stylesidebar").checked = true;
+              }
             }
             if (!url.includes('loadSidebar=')) {
               var URLparms = URLparms + `&loadSidebar=_sidebar.md`;
@@ -1662,6 +1663,26 @@
           });
         },
 
+        // A link to a heading that isn't listed in the sidebar (such as with subMaxLevel=0) leaves the sidebar with no
+        // page highlighted, or the previous one. This highlights the page being read instead.
+        function (hook) {
+          function highlightCurrentPage() {
+            const currentPage = document.querySelector('.sidebar-nav li[aria-current="page"]');
+            const highlighted = document.querySelector('.sidebar-nav li.active');
+            if (!currentPage || currentPage.contains(highlighted)) {
+              return;
+            }
+            if (highlighted) {
+              highlighted.classList.remove('active');
+            }
+            currentPage.classList.add('active');
+          }
+          hook.doneEach(function () {
+            // Docsify sets its own highlight first
+            setTimeout(highlightCurrentPage, 0);
+          });
+        },
+
         function (hook, vm) {
 
           // Draw Mermaid diagrams once the Mermaid script and the Font Awesome icon font have loaded, so labels with
@@ -2588,9 +2609,7 @@
               document.getElementById("stylecontentonly").checked = false;
               document.getElementById("styletoc").checked = true;
               document.getElementById("stylesidebar").checked = false;
-            }
-
-            if (getURLParameterByName('sidebar') === true) {
+            } else if (getURLParameterByName('sidebar') === true) {
               document.getElementById("stylecontentonly").checked = false;
               document.getElementById("styletoc").checked = false;
               document.getElementById("stylesidebar").checked = true;
