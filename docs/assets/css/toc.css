@@ -26,7 +26,7 @@
 .content code .token.content {
   display: inline;
 }
-/* A page without a ToC keeps its usual layout */
+/* A page without a ToC keeps its usual layout, apart from where its text starts (see below) */
 .nav:empty {
   display: none;
 }
@@ -35,11 +35,17 @@
   padding-left: 0;
   padding-right: 0;
 }
+/* Docsify-This sets --page-max-width when the page address has a width */
+.nav:empty ~ .markdown-section {
+  width: var(--page-max-width, var(--content-max-width));
+}
 
 :where(.nav:not(:empty)) ~ .markdown-section {
   flex: 1 1 0%;
   min-width: 0;
-  margin-left: 20px; /* DOCSIFY v5 */
+  max-width: var(--content-max-width, 840px);
+  /* Spare space goes to the left of the text, up to the ToC's width, to center the text */
+  margin-left: clamp(20px, 100% - var(--content-max-width, 840px) - var(--toc-width, 440px) - 20px, var(--toc-width, 440px) + 20px);
   margin-right: 20px; /* DOCSIFY v5 */
 }
 
@@ -195,6 +201,7 @@ body:has(.app-nav) .page_toc {
   }
   .page_toc-panel {
     max-height: 0;
+    visibility: hidden; /* keeps the links out of the keyboard order while closed */
     padding: 0 calc(var(--content-margin-inline, 20px) - 12px) 0 calc(var(--content-margin-inline, 20px) - 22px);
     box-sizing: border-box;
     overflow: hidden;
@@ -202,6 +209,7 @@ body:has(.app-nav) .page_toc {
   }
   .page_toc.open .page_toc-panel {
     max-height: 60vh;
+    visibility: visible;
     overflow-y: auto;
   }
   .page_toc-panel > ul > li:first-child {
@@ -221,9 +229,19 @@ body:has(.app-nav) .page_toc {
   }
 }
 
-/* The heading being read, only while the ToC is beside the page.
-   Mixing in the text color keeps it readable in dark mode. */
+/* Only when there is room for the ToC beside the page */
 @container page-content (width > 980px) {
+  /* With a sidebar, a page without a ToC starts at the same place as a page with one.
+     A page that hides the sidebar (with its own <style>) stays centered. */
+  body:has(.sidebar) .nav:empty ~ .markdown-section:not(:has(> style)) {
+    max-width: calc(100% - 64px);
+    margin-left: clamp(32px, 100% - var(--content-max-width, 840px) - var(--toc-width, 440px) - 32px, max(var(--toc-width, 440px) + 32px, 50% - var(--content-max-width, 840px) / 2));
+  }
+  /* Slightly smaller on sites with a sidebar, open or closed */
+  body:has(.sidebar) .page_toc {
+    font-size: 0.9em;
+  }
+  /* The heading being read. Mixing in the text color keeps it readable in dark mode. */
   .page_toc ul a {
     display: block;
   }

@@ -355,18 +355,22 @@ function plugin(hook, vm) {
 // Docsify plugin options
 window.$docsify['toc'] = Object.assign(defaultOptions, window.$docsify['toc']);
 
-// toc-headings URL param always wins, even over a site's own explicit
-// toc.headings config, so it works as a genuine override (matching how
-// toc/toc-narrow/standalone etc. already behave elsewhere in docsify-this).
-tocheadings = getURLParameterByName(['toc-headings','tocHeadings'], null, null, window.location.href, true);
-if (typeof tocheadings === 'string' && tocheadings) {
-  window.$docsify['toc'].headings = tocheadings;
-}
+// Docsify-This can set these options in the page address. Standard Docsify
+// sites don't have this function.
+if (typeof getURLParameterByName === 'function') {
+  // toc-headings URL param always wins, even over a site's own explicit
+  // toc.headings config, so it works as a genuine override (matching how
+  // toc/toc-narrow/standalone etc. already behave elsewhere in docsify-this).
+  var tocheadings = getURLParameterByName(['toc-headings','tocHeadings'], null, null, window.location.href, true);
+  if (typeof tocheadings === 'string' && tocheadings) {
+    window.$docsify['toc'].headings = tocheadings;
+  }
 
-// toc-title URL param always wins, same override behavior as toc-headings above.
-tocTitle = getURLParameterByName(['toc-title','tocTitle'], null, null, window.location.href, true);
-if (typeof tocTitle === 'string' && tocTitle) {
-  window.$docsify['toc'].title = tocTitle;
+  // toc-title URL param always wins, same override behavior as toc-headings above.
+  var tocTitle = getURLParameterByName(['toc-title','tocTitle'], null, null, window.location.href, true);
+  if (typeof tocTitle === 'string' && tocTitle) {
+    window.$docsify['toc'].title = tocTitle;
+  }
 }
 
 window.$docsify.plugins = [].concat(plugin, window.$docsify.plugins);

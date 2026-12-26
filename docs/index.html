@@ -3362,6 +3362,9 @@
           maxwidth += '%'; // Append '%' if no unit is provided
         }
 
+        // The full width, for pages that have no ToC to show
+        document.documentElement.style.setProperty('--page-max-width', maxwidth);
+
         // Check if aside (ToC) is present and adjust for percentage values
         const hasAside = getURLParameterByName(['toc', 'toc-narrow', 'tocNarrow'], null, null, window.location.href, true) === 'true';
 
