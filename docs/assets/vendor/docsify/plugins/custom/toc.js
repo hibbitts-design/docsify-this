@@ -306,12 +306,12 @@ function plugin(hook, vm) {
 
   	const toc = buildTOC(userOptions);
 
-    // A page needs at least two headings, not counting its title, for a table of contents
+    // A page needs at least three headings, not counting its title, for a table of contents
     var headingCount = tocItems.length;
     if (headingCount > 0 && tocItems[0].heading.tagName === 'H1') {
       headingCount = headingCount - 1;
     }
-    if (headingCount < 2) {
+    if (headingCount < 3) {
       nav.innerHTML = null
       return;
     }

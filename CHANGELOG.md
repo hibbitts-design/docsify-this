@@ -12,7 +12,7 @@
 * Font Awesome 7.3.1 (was 6.6.0), with its newer icons such as Internet Archive (`:fab fa-internet-archive:`)
 
 **Improved:**
-* The Page Table of Contents leaves out card titles, and pages with fewer than two headings to list don't show one
+* The Page Table of Contents leaves out card titles, and pages with fewer than three headings to list don't show one
 * The Page Table of Contents text is slightly smaller on sites with a Sidebar
 * With a Sidebar, text starts at the same place on pages with and without a Page Table of Contents
 * Links in the Page Table of Contents menu on phones are easier to tap, and screen readers announce the Table of Contents by name
