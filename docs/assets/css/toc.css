@@ -212,6 +212,14 @@ body:has(.app-nav) .page_toc {
     visibility: visible;
     overflow-y: auto;
   }
+  /* Taller links are easier to tap */
+  .page_toc ul li {
+    padding-top: 0;
+  }
+  .page_toc ul a {
+    display: block;
+    padding: 6px 0;
+  }
   .page_toc-panel > ul > li:first-child {
     padding-top: 5px;
   }
@@ -244,6 +252,10 @@ body:has(.app-nav) .page_toc {
   /* The heading being read. Mixing in the text color keeps it readable in dark mode. */
   .page_toc ul a {
     display: block;
+  }
+  /* Docsify's own themes leave --link-color empty. The highlighted link then takes this color. */
+  .page_toc ul li:has(> a.active) {
+    color: color-mix(in srgb, var(--theme-color, #0374B5) 65%, var(--color-mono-max, black));
   }
   .page_toc ul a.active {
     position: relative;

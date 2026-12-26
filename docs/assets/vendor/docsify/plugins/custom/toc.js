@@ -41,14 +41,17 @@ var aTag = function(src) {
 // Each heading on the page and its link in the table of contents
 var tocItems = [];
 
-// The heading whose link was last clicked, and where it came to rest
+// The heading whose link was last clicked, and the closest it has been to the
+// top of the window
 var clickedHeading = null;
-var clickedHeadingTop = 0;
-var movingToHeading = false;
-var movingTimer = null;
+var closestDistance = 0;
 
 var getTop = function(heading) {
   return heading.getBoundingClientRect().top;
+};
+
+var getDistanceFromTop = function(heading) {
+  return Math.abs(getTop(heading));
 };
 
 var highlightLink = function(currentLink) {
@@ -79,31 +82,29 @@ var keepLinkInView = function(link) {
   }
 };
 
-// Waits until the page has been still for a moment
-var waitForMoveToEnd = function() {
-  movingToHeading = true;
-  clearTimeout(movingTimer);
-  movingTimer = setTimeout(function() {
-    movingToHeading = false;
-    if (clickedHeading) {
-      clickedHeadingTop = getTop(clickedHeading);
+// Highlights the heading that an address links to, if it is on this page
+var highlightHeadingAt = function(address) {
+  tocItems.forEach(function(item) {
+    if (item.link.href === address) {
+      clickedHeading = item.heading;
+      highlightLink(item.link);
+      closestDistance = getDistanceFromTop(item.heading);
+      keepLinkInView(item.link);
     }
-  }, 200);
+  });
 };
 
 // Follows clicks in the table of contents and in the sidebar
 var onClick = function(e) {
   var clickedLink = e.target.closest('a');
-  if (!clickedLink) {
-    return;
+  if (clickedLink) {
+    highlightHeadingAt(clickedLink.href);
   }
-  tocItems.forEach(function(item) {
-    if (item.link.href === clickedLink.href) {
-      clickedHeading = item.heading;
-      highlightLink(item.link);
-      waitForMoveToEnd();
-    }
-  });
+};
+
+// Follows links straight to a heading, and the Back and Forward buttons
+var onAddressChange = function() {
+  highlightHeadingAt(window.location.href);
 };
 
 // Highlights the last heading above the middle of the window, like Docsify's
@@ -139,21 +140,21 @@ var highlightCurrentHeading = function() {
 
 // The page's height changes as images and embeds load, or with the window
 var onPageResize = function() {
-  if (!clickedHeading) {
+  if (clickedHeading) {
+    closestDistance = getDistanceFromTop(clickedHeading);
+  } else {
     highlightCurrentHeading();
   }
 };
 
+// Keeps a clicked link highlighted while the page moves to its heading, and
+// until the reader scrolls away from it
 var onScroll = function() {
-  if (movingToHeading) {
-    waitForMoveToEnd();
-    return;
-  }
-
-  // Keep a clicked link highlighted until the reader scrolls away from it
   if (clickedHeading) {
-    var distance = Math.abs(getTop(clickedHeading) - clickedHeadingTop);
-    if (distance < 40) {
+    var distance = getDistanceFromTop(clickedHeading);
+    closestDistance = Math.min(closestDistance, distance);
+
+    if (distance < closestDistance + 100) {
       return;
     }
     clickedHeading = null;
@@ -224,8 +225,6 @@ var buildTOC = function(options) {
 
   tocItems = [];
   clickedHeading = null;
-  movingToHeading = false;
-  clearTimeout(movingTimer);
 
   headers.reduce(function(prev, curr, index) {
     var currentLevel = getLevel(curr.tagName);
@@ -282,6 +281,7 @@ function plugin(hook, vm) {
     window.addEventListener('resize', scheduleNavbarHeightUpdate);
     window.addEventListener('scroll', onScroll, { passive: true });
     document.addEventListener('click', onClick);
+    window.addEventListener('popstate', onAddressChange);
     window.addEventListener('resize', onPageResize);
     new ResizeObserver(onPageResize).observe(window.Docsify.dom.find('.markdown-section'));
   });
@@ -347,8 +347,12 @@ function plugin(hook, vm) {
       tocChild[0].parentNode.removeChild(tocChild[0]);
     }
 
+    // Screen readers use this as the name of the table of contents
+    nav.setAttribute('aria-label', toggle.textContent);
+
     nav.appendChild(container);
     highlightCurrentHeading();
+    onAddressChange();
   });
 }
 

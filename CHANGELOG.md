@@ -3,7 +3,7 @@
 ## [2.4.0] - XX/XX/2027
 
 **New:**
-* The Page Table of Contents highlights the section being read as the page scrolls, while it is beside the page
+* The Page Table of Contents highlights the section being read as the page scrolls, or the section a link goes straight to, while it is beside the page
 * The Web Page Builder's Table of Contents layout can be used along with a custom Sidebar
 * The Continue reading link can show on another page, such as a course's Modules page, and remember only some pages (`keepMyPlace.page` and `keepMyPlace.remember`)
 * Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
@@ -15,6 +15,7 @@
 * The Page Table of Contents leaves out card titles, and pages with fewer than two headings to list don't show one
 * The Page Table of Contents text is slightly smaller on sites with a Sidebar
 * With a Sidebar, text starts at the same place on pages with and without a Page Table of Contents
+* Links in the Page Table of Contents menu on phones are easier to tap, and screen readers announce the Table of Contents by name
 * A card list has the same space below it as between its cards, giving a heading after it room
 * A card's icon sits beside the title, centred on its first line, and a long title wraps under its first word, not under the icon; card titles wrap between words, not mid-word
 * Card icons are in the theme colour, a title on two lines has tighter line spacing, and in a list of one card per row a label such as Section 1 shows just below an icon title
