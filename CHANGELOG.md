@@ -13,6 +13,8 @@
 
 **Improved:**
 * The Page Table of Contents leaves out card titles, and pages with fewer than two headings to list don't show one
+* The Page Table of Contents text is slightly smaller on sites with a Sidebar
+* With a Sidebar, text starts at the same place on pages with and without a Page Table of Contents
 * A card list has the same space below it as between its cards, giving a heading after it room
 * A card's icon sits beside the title, centred on its first line, and a long title wraps under its first word, not under the icon; card titles wrap between words, not mid-word
 * Card icons are in the theme colour, a title on two lines has tighter line spacing, and in a list of one card per row a label such as Section 1 shows just below an icon title
@@ -41,6 +43,9 @@
 * Banners grow with large text, such as the 36px of a presented page, so they no longer become a thin strip
 
 **Fixed:**
+* Text beside the Page Table of Contents keeps to its maximum width again on wide screens (840px, or the `max-width` setting)
+* With the Page Table of Contents turned on, pages that don't show one keep the full `max-width` set as a percentage, so their text is no longer squeezed on phones
+* The closed 'On this page' menu of the Page Table of Contents is skipped when using the keyboard
 * With a sidebar or navbar, the Web Page Builder's 'Edit this Page' link goes to each page's own file, not the repository's folder
 * The Page Table of Contents fits very narrow windows, with or without a sidebar
 * The Sidebar highlights the current page when a link goes straight to one of its sections
