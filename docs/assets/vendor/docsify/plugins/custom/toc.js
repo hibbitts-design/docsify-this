@@ -41,17 +41,14 @@ var aTag = function(src) {
 // Each heading on the page and its link in the table of contents
 var tocItems = [];
 
-// The heading whose link was last clicked, and the closest it has been to the
-// top of the window
+// The heading whose link was last clicked, and how far the reader has scrolled
+// away from it since
 var clickedHeading = null;
-var closestDistance = 0;
+var scrolledAway = 0;
+var lastScrollY = 0;
 
 var getTop = function(heading) {
   return heading.getBoundingClientRect().top;
-};
-
-var getDistanceFromTop = function(heading) {
-  return Math.abs(getTop(heading));
 };
 
 var highlightLink = function(currentLink) {
@@ -87,8 +84,8 @@ var highlightHeadingAt = function(address) {
   tocItems.forEach(function(item) {
     if (item.link.href === address) {
       clickedHeading = item.heading;
+      scrolledAway = 0;
       highlightLink(item.link);
-      closestDistance = getDistanceFromTop(item.heading);
       keepLinkInView(item.link);
     }
   });
@@ -140,21 +137,24 @@ var highlightCurrentHeading = function() {
 
 // The page's height changes as images and embeds load, or with the window
 var onPageResize = function() {
-  if (clickedHeading) {
-    closestDistance = getDistanceFromTop(clickedHeading);
-  } else {
+  if (!clickedHeading) {
     highlightCurrentHeading();
   }
 };
 
-// Keeps a clicked link highlighted while the page moves to its heading, and
-// until the reader scrolls away from it
+// Keeps a clicked link highlighted until the reader scrolls away from its
+// heading. Only scrolling counts, not images or embeds that move the heading.
 var onScroll = function() {
-  if (clickedHeading) {
-    var distance = getDistanceFromTop(clickedHeading);
-    closestDistance = Math.min(closestDistance, distance);
+  var scrollStep = window.scrollY - lastScrollY;
+  lastScrollY = window.scrollY;
 
-    if (distance < closestDistance + 100) {
+  if (clickedHeading) {
+    var top = getTop(clickedHeading);
+    var topBefore = top + scrollStep;
+    var movedAway = Math.abs(top) - Math.abs(topBefore); // negative when moving closer
+    scrolledAway = Math.max(0, scrolledAway + movedAway);
+
+    if (scrolledAway < 100) {
       return;
     }
     clickedHeading = null;
