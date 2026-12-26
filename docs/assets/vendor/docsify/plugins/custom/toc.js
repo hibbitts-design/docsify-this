@@ -46,6 +46,7 @@ var tocItems = [];
 var clickedHeading = null;
 var scrolledAway = 0;
 var lastScrollY = 0;
+var lastPageHeight = 0;
 
 var getTop = function(heading) {
   return heading.getBoundingClientRect().top;
@@ -142,11 +143,18 @@ var onPageResize = function() {
   }
 };
 
-// Keeps a clicked link highlighted until the reader scrolls away from its
-// heading. Only scrolling counts, not images or embeds that move the heading.
+// Keeps a clicked link highlighted until the reader scrolls away from its heading
 var onScroll = function() {
+  var pageHeight = document.documentElement.scrollHeight;
   var scrollStep = window.scrollY - lastScrollY;
+
+  // Images and embeds change the page's height as they load, and the browser may
+  // then scroll by itself. That isn't the reader scrolling, so it doesn't count.
+  if (pageHeight !== lastPageHeight) {
+    scrollStep = 0;
+  }
   lastScrollY = window.scrollY;
+  lastPageHeight = pageHeight;
 
   if (clickedHeading) {
     var top = getTop(clickedHeading);
