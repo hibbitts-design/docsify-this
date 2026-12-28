@@ -42,6 +42,7 @@
 * The home page logo loads from the site itself, and screen readers skip it, as the name beside it says the same
 * Updated ReadMe, including current Canvas and Moodle examples
 * Banners grow with large text, such as the 36px of a presented page, so they no longer become a thin strip
+* Updated the plugin for Previous/Next links, docsify-pagination, to 2.10.2
 
 **Fixed:**
 * Text beside the Page Table of Contents keeps to its maximum width again on wide screens (840px, or the `max-width` setting)
