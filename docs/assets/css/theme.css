@@ -189,7 +189,7 @@ html body:has(.app-nav:empty) .markdown-section {
   initial-value: 0px;
 }
 body.sticky:has(section.cover.show) .app-nav {
-  top: 100vh; /* the cover's height */
+  top: var(--_main-top, 100vh); /* the cover's height, measured by newer versions of Docsify */
 }
 /* the space above the content, in pixels */
 body:has(section.cover.show):has(.app-nav:not(:empty)) .markdown-section {
