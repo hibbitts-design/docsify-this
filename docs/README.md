@@ -692,7 +692,6 @@ With Docsify-This you can:
 - Platform independence and choice
 - Your content, your control
 - Room to grow, freedom to leave
-- Comfortable reading on any device
 - Support the 5 Rs of OER
 - Authors helping other authors
 
