@@ -687,10 +687,12 @@ With Docsify-This you can:
 
 #### Docsify-This Core Design Principles
 
-- Zero Setup and Maintenance Publishing
-- Separation of Content and Presentation 
+- Zero setup and maintenance publishing
+- Separation of content and presentation
 - Platform independence and choice
 - Your content, your control
+- Freedom to start, move and leave
+- Comfortable reading on any device
 - Support the 5 Rs of OER
 - Authors helping other authors
 
