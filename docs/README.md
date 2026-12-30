@@ -691,7 +691,7 @@ With Docsify-This you can:
 - Separation of content and presentation
 - Platform independence and choice
 - Your content, your control
-- Freedom to start, move and leave
+- Freedom to grow, move or leave
 - Comfortable reading on any device
 - Support the 5 Rs of OER
 - Authors helping other authors
