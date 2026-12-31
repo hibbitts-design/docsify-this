@@ -570,10 +570,10 @@ Page layout:
 1. Visit the location of your file and **copy the URL from your browser's address bar**
 1. Return here and **paste that URL** into the above Markdown File URL field (e.g., `https://github.com/username/repo/blob/main/filename.md`)
 1. Choose a **Page layout** (try **Docsify Sidebar** for enhanced navigation)
-1. Tap on the link  **Show More Page Appearance Options »** and select from available choices
+1. For more choices, tap on the link **Show More Page Appearance Options »**
 1. Tap on the button **Publish as a Web Page**
 
-No online Markdown file handy? **Copy and paste this example URL** – the README of the Jupyter Notebook project:
+**No online Markdown file handy?** Copy and paste this example, the Jupyter Notebook README:
 
 ```text
 https://github.com/jupyter/notebook/blob/main/README.md
@@ -581,9 +581,11 @@ https://github.com/jupyter/notebook/blob/main/README.md
 
 [See the above README file displayed with Docsify Sidebar and searchbox →](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/jupyter/notebook/main&homepage=README.md&sidebar=true&searchbox=true&dark-mode=auto ':target=_blank')
 
-New to Markdown? See this [overview of its syntax](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/markdown/main&homepage=ReadMe.md&sidebar=true&font-family=Merriweather,Georgia,serif&searchbox=true&dark-mode=auto ':target=_blank'). Looking for a starting point? Explore the [ready-to-use templates](/?id=ready-to-use-docsify-this-markdown-templates).
+**New to Markdown?** See this [overview of its syntax](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/markdown/main&homepage=ReadMe.md&sidebar=true&font-family=Merriweather,Georgia,serif&searchbox=true&dark-mode=auto ':target=_blank').
 
-Drafting with help from a generative AI tool? Markdown is the plain text these tools already use, so a draft drops straight in and stays easy to edit by hand. Ask it to reply in Markdown, then assess and modify as required before saving it as a `.md` file on GitHub or Codeberg and pasting the file's address into the Web Page Builder's Markdown File URL field.
+**Looking for a starting point?** Explore the [ready-to-use templates](/?id=ready-to-use-docsify-this-markdown-templates).
+
+**Drafting with help from a generative AI tool?** Markdown is the plain text these tools already use, so a draft drops straight in and stays easy to edit by hand. Ask it to reply in Markdown, then assess and modify as required before saving it as a `.md` file on GitHub or Codeberg and pasting the file's address into the Web Page Builder's Markdown File URL field.
 
 > [!TIP]
 >
