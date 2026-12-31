@@ -10,6 +10,7 @@
 * `card-icons-above` keeps a card's icon on its own line above the title, a little larger, and the ReadMe documents it and `card-titles-plain`
 * The Web Page Builder's 'Edit this Page' link can go to the whole repository (one link on every page), in its own 'Edit this Page' Options section, also with `edit-link-type=repo`
 * The Web Page Builder accepts a GitHub or Codeberg repository's address and shows its README
+* A "View as web page" badge to add to a README, which opens it in Docsify-This (see Adding a Badge to Your README in the ReadMe)
 * Font Awesome 7.3.1 (was 6.6.0), with its newer icons such as Internet Archive (`:fab fa-internet-archive:`)
 
 **Improved:**

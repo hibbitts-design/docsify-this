@@ -620,6 +620,7 @@ https://github.com/jupyter/notebook/blob/main/README.md
 - [Page Appearance URL Parameters (Supplemental)](/?id=page-appearance-url-parameters-supplemental)
 - [Loading Web Page Builder Configurations](/?id=loading-web-page-builder-configurations)
 - [Using the Share-This.net and Publish-This.net Aliases](#using-the-share-thisnet-and-publish-thisnet-aliases)
+- [Adding a Badge to Your README](#adding-a-badge-to-your-readme)
 - [Embedding Docsify-This Pages into Other Platforms](/?id=embedding-docsify-this-pages-into-other-platforms)
 - [Ready-to-Use Docsify-This Markdown Templates](/?id=ready-to-use-docsify-this-markdown-templates)
 - [Example Content Workflows](/?id=example-content-workflows)
@@ -808,6 +809,7 @@ Docsify-This has been recognized as a finalist in the Open Infrastructure catego
 - [Page Appearance URL Parameters (Supplemental)](#page-appearance-url-parameters-supplemental)
 - [Loading Web Page Builder Configurations](/?id=loading-web-page-builder-configurations)
 - [Using the Share-This.net and Publish-This.net Aliases](#using-the-share-thisnet-and-publish-thisnet-aliases)
+- [Adding a Badge to Your README](#adding-a-badge-to-your-readme)
 - [Embedding Docsify-This Pages into Other Platforms](#embedding-docsify-this-pages-into-other-platforms)
 - [Ready-to-Use Docsify-This Markdown Templates](#ready-to-use-docsify-this-markdown-templates)
 - [Example Content Workflows](#example-content-workflows)
@@ -1354,6 +1356,30 @@ The Share-This.net and Publish-This.net aliases provide alternative ways to acce
 **Examples:**
 - Share-This alias: https://share-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-one-page-article/main&homepage=home.md&sidebar=true
 - Publish-This alias: https://publish-this.net?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this-one-page-article/main&homepage=home.md&sidebar=true
+
+---
+
+#### Adding a Badge to Your README
+
+Give people a cleaner, more readable view of your README with a "View as web page" badge:
+
+[![View as web page](images/view-as-web-page.svg)](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/jupyter/notebook/HEAD&homepage=README.md ":target=_blank")
+
+_Choose the badge to see an example, the Jupyter Notebook README._
+
+Copy this line into the README of a public GitHub repository, with your user name for `YOUR-NAME` and the repository's name for `YOUR-REPO`:
+
+```markdown
+[![View as web page](https://docsify-this.net/images/view-as-web-page.svg)](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/YOUR-NAME/YOUR-REPO/HEAD&homepage=README.md)
+```
+
+For a Codeberg repository, use this line instead:
+
+```markdown
+[![View as web page](https://docsify-this.net/images/view-as-web-page.svg)](https://docsify-this.net/?basePath=https://codeberg.org/api/v1/repos/YOUR-NAME/YOUR-REPO/raw&homepage=README.md)
+```
+
+To change how the page looks, add [page appearance URL parameters](#page-appearance-url-parameters-basic) to the end of the link, such as `&sidebar=true&searchbox=true`.
 
 ---
 
