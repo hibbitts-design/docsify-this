@@ -71,6 +71,10 @@
 <body class="sidebar-chevron-right sidebar-toggle-kebab">
   <div id="app"></div>
   <script>
+    // Where Codeberg's files are read from
+    var codebergFilesURL = 'https://codeberg.org/api/v1/repos/';
+    updateOldCodebergLink();
+
     // Enter the URL of your own GitHub or Codeberg Repository in between the two quotes below
     var gitLinkRepoURL = '';
 
@@ -162,6 +166,61 @@
     }
 
     // DOCSIFY THIS SCRIPTS
+    // A repository's address with nothing after it, such as https://github.com/owner/repo ('' for anything else)
+    function getRepoAddress(url) {
+      var address = new URL(url.split(/[?&]/)[0]);   // without any options added after it
+      if (address.hostname !== 'github.com' && address.hostname !== 'codeberg.org') {
+        return '';
+      }
+      var path = address.pathname.replace(/\/$/, '').replace(/\.git$/, '');
+      var names = path.split('/');   // '/owner/repo' gives '', 'owner' and 'repo'
+      if (names.length !== 3) {
+        return '';
+      }
+      return address.origin + path;
+    }
+
+    // The README in a repository, keeping any options added after the repository's address
+    function getReadmeURL(url, repoAddress) {
+      var options = url.slice(url.split(/[?&]/)[0].length);
+      options = options.replace(/[?&]tab=[^&]*/, '');   // GitHub adds ?tab=readme-ov-file
+      // both ways of finding the README work whatever the main branch is called
+      if (repoAddress.includes('codeberg.org')) {
+        return repoAddress + '/README.md' + options;
+      }
+      return repoAddress + '/blob/HEAD/README.md' + options;
+    }
+
+    // Where to read a Codeberg file: .../owner/repo/src/branch/main/home.md becomes .../repos/owner/repo/raw/home.md
+    function getCodebergRawURL(url) {
+      var parts = url.split('/');   // 'https:', '', 'codeberg.org', 'owner', 'repo', then the file's path
+      var filePath = '/' + parts.slice(5).join('/');
+
+      // without a branch, Codeberg uses the repository's main one
+      filePath = filePath.replace(/^\/(src|raw)\//, '/');
+      filePath = filePath.replace(/^\/branch\//, '/');
+      filePath = filePath.replace(/^\/(main|master)\//, '/');
+
+      return codebergFilesURL + parts[3] + '/' + parts[4] + '/raw' + filePath;
+    }
+
+    // Codeberg closed raw.codeberg.page at the end of 2026, so a link to a page that uses it gets the current address
+    function updateOldCodebergLink() {
+      var options = window.location.search.slice(1).split('&');
+      for (var i = 0; i < options.length; i++) {
+        var address = decodeURIComponent(options[i]);
+        if (address.startsWith('basePath=https://raw.codeberg.page/')) {
+          var parts = address.split('/');   // ..., 'owner', 'repo', then a folder, sometimes after a branch such as '@main'
+          var folder = parts.slice(5).join('/').replace(/^@/, '').replace(/\/$/, '');
+          options[i] = 'basePath=' + codebergFilesURL + parts[3] + '/' + parts[4] + '/raw';
+          if (folder) {
+            options[i] += '/' + folder;
+          }
+          history.replaceState(null, '', '?' + options.join('&') + window.location.hash);
+        }
+      }
+    }
+
     // Opens the published page for a Markdown file URL and the builder's options. With linkOnly, it returns a link to
     // the Web Page Builder instead, with the same file and options filled in (see copyBuilderLink below).
     function openURLs(url, linkOnly) {
@@ -174,6 +233,12 @@
         url = url.split('#')[0];
 
         if (isValidUrl(url)) {
+
+          // a repository's own address shows its README
+          var repoAddress = getRepoAddress(url);
+          if (repoAddress) {
+            url = getReadmeURL(url, repoAddress);
+          }
 
           var docsifyURL = window.location.href
 
@@ -206,12 +271,7 @@
             gitlinkPageURL = gitlinkPageURL.split("/raw")[0];
           } else if (url.includes("codeberg.org")) {
             var gitlinkPageURL = url;
-            url = url.replace(/\/raw/, '');
-            url = url.replace(/\/src/, '');
-            url = url.replace(/\/branch/, '');
-            url = url.replace(/\/main/, '');
-            url = url.replace(/\/master/, '');
-            url = url.replace('codeberg.org', 'raw.codeberg.page');
+            url = getCodebergRawURL(url);
           } else if (hedgedocInstances.includes(urlhostname)) {
             var gitlinkPageURL = url;
             if (gitlinkPageURL.includes('/download')) {
@@ -223,6 +283,9 @@
             return;
           } else {
             var gitlinkPageURL = '';
+          }
+          if (repoAddress) {
+            gitlinkPageURL = repoAddress;   // GitHub can't edit a file at a HEAD address, so link to the repository
           }
 
           // Get last segment of URL
@@ -807,7 +870,7 @@
             return;
           } else if ((!(isExtensionAllowed(lastSegment)) || lastSegment === "") && !(hedgedocInstances.includes(hostname))) {
             // Filename without supported extension or missing filename and not a HedgeDoc instance
-            alert("Please include the full path and filename with a supported extension (" + displayAllowedFileExtensions() + ") in the file URL.\n\nFor example 'https://github.com/hibbitts-design/docsify-this-one-page-article/blob/main/home.md'.");
+            alert("Please include the full path and filename with a supported extension (" + displayAllowedFileExtensions() + ") in the file URL.\n\nFor example 'https://github.com/hibbitts-design/docsify-this-one-page-article/blob/main/home.md'.\n\nTo show a README, you can also use the address of its GitHub or Codeberg repository.");
             selectText();
             return;
           } else {
@@ -1234,13 +1297,13 @@
         return 'https://' + host + '/' + owner + '/' + repo + '/blob/' + path;
       }
 
-      // Codeberg: a basePath like https://raw.codeberg.page/owner/repo/folder (or .../owner/repo/@main/folder)
-      // Captures the owner, repo and folder (an optional @branch after the repo is skipped)
-      const codeberg = basePath.match(/^https:\/\/raw\.codeberg\.page\/([^/]+)\/([^/]+)\/?(?:@[^/]+\/?)?(.*?)\/?$/);
+      // Codeberg: a basePath like https://codeberg.org/api/v1/repos/owner/repo/raw/folder
+      // Captures the owner, repo and folder
+      const codeberg = basePath.match(/^https:\/\/codeberg\.org\/api\/v1\/repos\/([^/]+)\/([^/]+)\/raw\/?(.*?)\/?$/);
       if (codeberg) {
         const owner = codeberg[1];
         const repo = codeberg[2];
-        const folder = codeberg[3];
+        let folder = codeberg[3];
         if (!isSameRepo(editLink, owner, repo)) {
           return '';
         }
@@ -1251,6 +1314,10 @@
         }
         const kind = linkParts[1]; // src (a Codeberg page) or raw (the raw file)
         const branch = linkParts[2];
+        // a branch other than the main one comes before the folder, such as raw/drafts/guide
+        if ((folder + '/').startsWith(branch + '/')) {
+          folder = folder.slice(branch.length + 1);
+        }
         const path = [folder, file].filter(Boolean).join('/'); // filter(Boolean) skips empty parts, e.g. no folder
         return 'https://codeberg.org/' + owner + '/' + repo + '/' + kind + '/branch/' + branch + '/' + path;
       }
@@ -1851,9 +1918,9 @@
                             .replace('/refs/heads/', '/')   // GitHub's Raw button gives .../refs/heads/main/home.md
                             .replace(/\/main/, '/blob/main')
                             .replace(/\/master/, '/blob/master');
-                        } else if (currentBasePath.includes("codeberg.page")) {
-                          editThisPageLink = editThisPageLink.replace('raw.codeberg.page', 'codeberg.org');
-                          editThisPageLink = editThisPageLink + '/src/branch/main/'
+                        } else if (currentBasePath.startsWith(codebergFilesURL)) {
+                          editThisPageLink = editThisPageLink.replace(codebergFilesURL, 'https://codeberg.org/');
+                          editThisPageLink = editThisPageLink.replace(/\/raw(?=\/|$)/, '/src/branch/main');
                         }
 
                         editThisPageLink = editThisPageLink + '/' + lastSegment + fileExt;
@@ -1923,7 +1990,7 @@
               }
 
               /* Change relative HTML img tag src to absolute for GitHub or Codeberg Markdown files */
-              if (currentBasePath.includes("raw.githubusercontent.com") || currentBasePath.includes("raw.codeberg.page")) {
+              if (currentBasePath.includes("raw.githubusercontent.com") || currentBasePath.startsWith(codebergFilesURL)) {
                 const images = Array.from(htmlElement.querySelectorAll('img'));
                 for (const image of images) {
                   // console.log(image.getAttribute('src'));
@@ -2179,7 +2246,9 @@
                 const basePathValue = (window.$docsify['basePath'] || '').replace(/\/$/, '');
                 if (basePathValue) {
                   const basePathUrl = new URL(basePathValue);
-                  const repoRoot = basePathUrl.origin + '/' + basePathUrl.pathname.split('/').filter(Boolean).slice(0, 3).join('/');
+                  // GitHub: owner/repo/branch, Codeberg: api/v1/repos/owner/repo/raw
+                  const rootParts = basePathValue.startsWith(codebergFilesURL) ? 6 : 3;
+                  const repoRoot = basePathUrl.origin + '/' + basePathUrl.pathname.split('/').filter(Boolean).slice(0, rootParts).join('/');
                   if (repoRoot !== basePathValue) {
                     // Idempotent: a corrected src fails this check on any retry.
                     const applyFallback = (img) => {
