@@ -581,7 +581,7 @@ https://github.com/jupyter/notebook/blob/main/README.md
 
 [See the above README file displayed with Docsify Sidebar and searchbox →](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/jupyter/notebook/main&homepage=README.md&sidebar=true&searchbox=true&dark-mode=auto ':target=_blank')
 
-New to Markdown? See this [overview of its syntax](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/markdown/main&homepage=ReadMe.md&sidebar=true&font-family=Merriweather,Georgia,serif&searchbox=true&dark-mode=auto ':target=_blank').
+New to Markdown? See this [overview of its syntax](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/markdown/main&homepage=ReadMe.md&sidebar=true&font-family=Merriweather,Georgia,serif&searchbox=true&dark-mode=auto ':target=_blank'), or start with a [ready-to-use template](/?id=ready-to-use-docsify-this-markdown-templates).
 
 Drafting with help from a generative AI tool? Markdown is the plain text these tools already use, so a draft drops straight in and stays easy to edit by hand. Ask it to reply in Markdown, then assess and modify as required before saving it as a `.md` file on GitHub or Codeberg and pasting the file's address into the Web Page Builder's Markdown File URL field.
 
