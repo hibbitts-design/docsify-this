@@ -9,6 +9,7 @@
 * Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
 * `card-icons-above` keeps a card's icon on its own line above the title, a little larger, and the ReadMe documents it and `card-titles-plain`
 * The Web Page Builder's 'Edit this Page' link can go to the whole repository (one link on every page), in its own 'Edit this Page' Options section, also with `edit-link-type=repo`
+* The Web Page Builder accepts a GitHub or Codeberg repository's address and shows its README
 * Font Awesome 7.3.1 (was 6.6.0), with its newer icons such as Internet Archive (`:fab fa-internet-archive:`)
 
 **Improved:**
@@ -51,6 +52,8 @@
 * With a sidebar or navbar, the Web Page Builder's 'Edit this Page' link goes to each page's own file, not the repository's folder
 * The Page Table of Contents fits very narrow windows, with or without a sidebar
 * The Sidebar highlights the current page when a link goes straight to one of its sections
+* Pages and sites on Codeberg show again, now that Codeberg has closed raw.codeberg.page, and links already shared keep working
+* The Web Page Builder opens files from Codeberg repositories with names such as main-site or masterclass
 
 ## [2.3.0] - 12/01/2026
 
