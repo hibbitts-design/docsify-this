@@ -94,17 +94,17 @@ https://github.com/jupyter/notebook/blob/main/README.md
 
 **Looking for a starting point?** Explore the [ready-to-use templates](#ready-to-use-docsify-this-markdown-templates).
 
-**Drafting with help from a generative AI tool?** Markdown is the plain text these tools already use, so a draft drops straight in and stays easy to edit by hand. Ask it to reply in Markdown, then assess and modify as required before saving it as a `.md` file on GitHub or Codeberg and pasting the file's address into the Web Page Builder's Markdown File URL field.
+**Drafting with help from a generative AI tool?** Ask it to reply in Markdown, then review and edit the draft. Save it as a `.md` file on GitHub or Codeberg, and paste its URL into the Web Page Builder.
 
 > [!TIP]
 >
-> **New to Docsify-This?** Try our interactive [Leap into Open Publishing with Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/paulhibbitts/published-markdown-files/main&homepage=leap-into-open-publishing-standalone-guide.md&edit-link=https://github.com/paulhibbitts/published-markdown-files/blob/main/leap-into-open-publishing-standalone-guide.md&edit-link-text=View%20Source%20Markdown%20File&edit-link-emoji=:page_facing_up:&browser-tab-title=Leap%20into%20Open%20Publishing&sidebar=true&maxLevel=2&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto#/) guide with brief hands-on activities that can get you publishing styled web page in minutes!
+> **New to Docsify-This?** Start with the hands-on [Leap into Open Publishing](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/paulhibbitts/published-markdown-files/main&homepage=leap-into-open-publishing-standalone-guide.md&edit-link=https://github.com/paulhibbitts/published-markdown-files/blob/main/leap-into-open-publishing-standalone-guide.md&edit-link-text=View%20Source%20Markdown%20File&edit-link-emoji=:page_facing_up:&browser-tab-title=Leap%20into%20Open%20Publishing&sidebar=true&maxLevel=2&font-family=Open%20Sans,sans-serif&header-weight=600&dark-mode=auto#/) guide.
 >
-> **Wanting more complete coverage?** Browse the full documentation below, or check out the [Markdown Publishing with Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/publishing-with-docsify-this/main&sidebar=true&searchbox=true&edit-link=https://github.com/hibbitts-design/publishing-with-docsify-this/blob/main/README.md&maxLevel=3&browser-tab-title=Markdown%20Publishing%20with%20Docsify-This&header-weight=600&dark-mode=auto&code-copy=true#/) guide for step-by-step instructions and more advanced workflows.
+> **Wanting more complete coverage?** Browse the full documentation below, or see the [Markdown Publishing with Docsify-This](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/publishing-with-docsify-this/main&sidebar=true&searchbox=true&edit-link=https://github.com/hibbitts-design/publishing-with-docsify-this/blob/main/README.md&maxLevel=3&browser-tab-title=Markdown%20Publishing%20with%20Docsify-This&header-weight=600&dark-mode=auto&code-copy=true#/) guide for step-by-step workflows.
 >
-> **Sharing or reading course notes on GitHub or Codeberg?** See [Creating GitHub Course Notes for Docsify-This](https://hibbittsdesign.org/creating-github-course-notes.html) if you're an instructor, or [Viewing an Instructor's GitHub Course Notes with Docsify-This](https://hibbittsdesign.org/viewing-github-course-notes.html) if you're a student.
+> **Sharing or reading course notes?** See the guides for [instructors](https://hibbittsdesign.org/creating-github-course-notes.html) and [students](https://hibbittsdesign.org/viewing-github-course-notes.html).
 >
-> **Starting a guide, course, documentation or workshop site from scratch?** Answer a few questions in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), see a live preview, and publish it to a new GitHub or Codeberg repository right from your browser, with its Docsify-This link ready to share.
+> **Starting a guide, course, documentation or workshop site?** Answer a few questions in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), see a live preview, and publish it to GitHub or Codeberg.
 >
 > **Questions along the way?** Feel free to [get in touch](https://docsify-this.net/#/contact.md).
 
