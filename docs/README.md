@@ -568,7 +568,7 @@ Page layout:
 
 1. **Have a Markdown file online?** GitHub, Codeberg, or any public Markdown file works
 1. Visit the location of your file and **copy the URL from your browser's address bar**
-1. Return here and **paste that URL** into the above Markdown File URL field (e.g., `https://github.com/username/repo/blob/main/filename.md`)
+1. Return here and **paste that URL** into the above Markdown File URL field
 1. Choose a **Page layout** (try **Docsify Sidebar** for enhanced navigation)
 1. For more choices, tap on the link **Show More Page Appearance Options »**
 1. Tap on the button **Publish as a Web Page**
@@ -579,7 +579,7 @@ Page layout:
 https://github.com/jupyter/notebook/blob/main/README.md
 ```
 
-[See the above README file displayed with Docsify Sidebar and searchbox →](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/jupyter/notebook/main&homepage=README.md&sidebar=true&searchbox=true&dark-mode=auto ':target=_blank')
+[View the README with Docsify Sidebar and search →](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/jupyter/notebook/main&homepage=README.md&sidebar=true&searchbox=true&dark-mode=auto ':target=_blank')
 
 **New to Markdown?** See this [overview of its syntax](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/markdown/main&homepage=ReadMe.md&sidebar=true&font-family=Merriweather,Georgia,serif&searchbox=true&dark-mode=auto ':target=_blank').
 
