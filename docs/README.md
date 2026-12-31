@@ -679,7 +679,7 @@ Docsify-This provides a quick way to transform and style [Markdown content](http
 With Docsify-This you can:
 
 - Transform online Markdown files into visually styled web pages or complete websites – no technical setup or web server required
-- Present your materials, courses, documentation, and projects in a clean, professional style great for workshops, presentations, and online sharing
+- Present your materials, courses, documentation, and projects in a clean, readable style great for workshops, presentations, and online sharing
 - Maintain full control over your content by keeping files in their original locations, such as GitHub or Codeberg repositories
 - Style and customize web pages with a point-and-click Web Page Builder – no coding or technical expertise required
 - Enable easy collaboration with automatic "Edit this Page" links, making it simple for teams and communities to contribute content
@@ -713,7 +713,7 @@ With Docsify-This you can:
 - Value keeping content in portable Markdown files with platform independence
 - Value open education resource (OER) principles and open publishing workflows
 - Are interested in using GitHub/Codeberg for version control and team collaboration
-- Need professional-looking websites without coding or design skills
+- Need clean, readable websites without coding or design skills
 - Want to eliminate content duplication across your publishing workflow
 
 ##### Other publishing tools might be better candidates when you:
