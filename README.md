@@ -104,7 +104,7 @@ https://github.com/jupyter/notebook/blob/main/README.md
 >
 > **Sharing or reading course notes?** See the guides for [instructors](https://hibbittsdesign.org/creating-github-course-notes.html) and [students](https://hibbittsdesign.org/viewing-github-course-notes.html).
 >
-> **Starting a guide, course, documentation or workshop site?** Answer a few questions in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), see a live preview, and publish it to GitHub or Codeberg with its own Docsify-This link.
+> **Starting a guide, course, documentation or workshop site?** Answer a few questions in the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/), see a live preview, and publish it with its own Docsify-This link.
 >
 > **Questions along the way?** Feel free to [get in touch](https://docsify-this.net/#/contact.md).
 
