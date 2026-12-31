@@ -40,7 +40,7 @@
 * The Web Page Builder's edit link works with GitHub's Raw button addresses (.../refs/heads/main/...)
 * Messages and the ReadMe say "web server" throughout, and a "Websever" typo is fixed
 * The home page logo loads from the site itself, and screen readers skip it, as the name beside it says the same
-* Updated ReadMe, including current Canvas and Moodle examples
+* Updated ReadMe, including current Canvas and Moodle examples, and a project's README as the Quickstart example
 * Banners grow with large text, such as the 36px of a presented page, so they no longer become a thin strip
 * Updated the plugin for Previous/Next links, docsify-pagination, to 2.10.2
 

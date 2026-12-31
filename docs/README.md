@@ -573,13 +573,15 @@ Page layout:
 1. Tap on the link  **Show More Page Appearance Options »** and select from available choices
 1. Tap on the button **Publish as a Web Page**
 
-No online Markdown file handy? **Copy and paste this example URL** – an overview of the Markdown syntax:
+No online Markdown file handy? **Copy and paste this example URL** – the README of the Jupyter Notebook project:
 
 ```text
-https://github.com/hibbitts-design/markdown/blob/main/ReadMe.md
+https://github.com/jupyter/notebook/blob/main/README.md
 ```
 
-[See the above ReadMe file displayed with Docsify Sidebar and searchbox, using the Merriweather font →](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/markdown/main&homepage=ReadMe.md&sidebar=true&font-family=Merriweather,Georgia,serif&searchbox=true&dark-mode=auto ':target=_blank')
+[See the above README file displayed with Docsify Sidebar and searchbox →](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/jupyter/notebook/main&homepage=README.md&sidebar=true&searchbox=true&dark-mode=auto ':target=_blank')
+
+New to Markdown? See this [overview of its syntax](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/markdown/main&homepage=ReadMe.md&sidebar=true&font-family=Merriweather,Georgia,serif&searchbox=true&dark-mode=auto ':target=_blank').
 
 Drafting with help from a generative AI tool? Markdown is the plain text these tools already use, so a draft drops straight in and stays easy to edit by hand. Ask it to reply in Markdown, then assess and modify as required before saving it as a `.md` file on GitHub or Codeberg and pasting the file's address into the Web Page Builder's Markdown File URL field.
 
@@ -670,7 +672,7 @@ What do you think about Docsify-This so far? Help shape its direction by sharing
 
 #### What Problem Does Docsify-This Solve?
 
-Docsify-This provides a quick way to transform and style [Markdown content](https://www.markdownguide.org/basic-syntax/) into visually appealing web pages without requiring a web server, website setup, build process, or in-depth technical knowledge. Designed to support OER and open publishing workflows, it enables almost instant publishing and seamless content distribution across multiple platforms.
+Docsify-This provides a quick way to transform and style [Markdown content](https://www.markdownguide.org/basic-syntax/) into visually appealing web pages without requiring a web server, website setup, build process, or in-depth technical knowledge. Designed for open publishing, from OER and course materials to READMEs, documentation and research notes, it enables almost instant publishing and seamless content distribution across multiple platforms.
 
 With Docsify-This you can:
 
@@ -781,7 +783,7 @@ Docsify-This uses client-side rendering, which means your content will not be in
 
 #### See What People are Doing with Docsify-This
 
-Here are a few real-world examples of how educators and creators are using Docsify-This and/or its site templates:
+Here are a few real-world examples of how educators, researchers, developers and creators are using Docsify-This and/or its site templates:
 
 - **[OpenLab Project Documentation](https://docsify-this.net?basePath=https://raw.githubusercontent.com/davidmalawey/openLab/main&homepage=home.md&edit-link=https://github.com/davidmalawey/openLab/blob/main&sidebar=true&browser-tab-title=OpenLab_Project&edit-link-top=true&hide-credits=true&loadFavicon=favicon.png&loadSidebar=_sidebar.md&loadNavbar=_navbar.md&name=OpenLab_Project&searchbox=true&page-title=OpenLab&mergeNavbar=true&zoom-images=true&dark-mode=true)** - Documented robotics prototyping lab at Texas A&M University
 - **[Digital Literacy Course](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/harlows/TERTL509/main/modules/introduction&homepage=overview.md&browser-tab-title=TERTL509&hide-credits=true&sidebar=true&loadSidebar=_sidebar.md&subMaxLevel=3&loadFooter=_footer.md)** - Open university course on digital literacy, which adapts Ontario Extend OER content
