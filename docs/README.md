@@ -1361,11 +1361,7 @@ The Share-This.net and Publish-This.net aliases provide alternative ways to acce
 
 #### Adding a Badge to Your README
 
-Give people a cleaner, more readable view of your README with a "View as web page" badge:
-
-[![View as web page](images/view-as-web-page.svg)](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/jupyter/notebook/HEAD&homepage=README.md ":target=_blank")
-
-_Choose the badge to see an example, the Jupyter Notebook README._
+Give people a cleaner, more readable view of your README with a "View as web page" badge. For example, it can open [the Jupyter Notebook README with a sidebar and search](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/jupyter/notebook/HEAD&homepage=README.md&sidebar=true&searchbox=true ":target=_blank").
 
 Copy this line into the README of a public GitHub repository, with your user name for `YOUR-NAME` and the repository's name for `YOUR-REPO`:
 
