@@ -110,6 +110,8 @@ https://github.com/jupyter/notebook/blob/main/README.md
 
 </div>
 
+[![View as web page](docs/images/view-as-web-page.svg)](https://docsify-this.net/?basePath=https://raw.githubusercontent.com/hibbitts-design/docsify-this/main&homepage=README.md&sidebar=true&font-family=system-ui,sans-serif&searchbox=true&browser-tab-title=Docsify-This%20ReadMe&edit-link-text=Suggest%20an%20Edit%20on%20GitHub&maxLevel=4&zoom-images=true&dark-mode=auto&code-copy=true&page-copy-button=true)
+
 ## Everything You Need to Know about Docsify-This
 
 <h3><a href="#1-introduction-and-overview-1">1. Introduction and Overview</a></h3>
