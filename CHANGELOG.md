@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.4.0] - XX/XX/2027
+## [2.4.0] - 01/01/2027
 
 **New:**
 * The Page Table of Contents highlights the section being read as the page scrolls, or the section a link goes straight to, while it is beside the page
@@ -8,6 +8,8 @@
 * The Continue reading link can show on another page, such as a course's Modules page, and remember only some pages (`keepMyPlace.page` and `keepMyPlace.remember`)
 * Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
 * `card-icons-above` keeps a card's icon on its own line above the title, a little larger, and the ReadMe documents it and `card-titles-plain`
+* Card titles in the heading colour, underlined only while the card is hovered or focused (`card-titles-plain`, added to a card list)
+* Every card that is a link shows a theme-coloured border while hovered or focused
 * The Web Page Builder's 'Edit this Page' link can go to the whole repository (one link on every page), in its own 'Edit this Page' Options section, also with `edit-link-type=repo`
 * The Web Page Builder accepts a GitHub or Codeberg repository's address and shows its README
 * A "View as web page" badge to add to a README, which opens it in Docsify-This (see Adding a Badge to Your README in the ReadMe)
