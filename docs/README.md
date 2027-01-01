@@ -1456,7 +1456,7 @@ https://docsify-this.net?basePath=https://raw.githubusercontent.com/paulhibbitts
 
 While all you need to get going with Docsify-This is a basic Markdown file, below are some templates you can use that show what is possible with Markdown, images, URL parameters, and even a few HTML snippets!
 
-> **Rather have a guide, course, documentation or workshop site set up for you?** Instead of using a ready-made template below, the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/?site=docsify-this) sets one up from a few answers, with a live preview, and publishes it to GitHub or Codeberg with its Docsify-This link.
+> **Rather have a guide, course, documentation or workshop site set up for you?** Instead of using a ready-made template below, the [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/?site=docsify-this) sets one up, with a live preview, and publishes it to GitHub or Codeberg with its Docsify-This link.
 
 To use these templates you would generally do the following (template specific instructions are included with each template):
 
