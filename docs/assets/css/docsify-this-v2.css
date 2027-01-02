@@ -51,6 +51,8 @@
     --dt-text-primary: #f8fafc;
     --dt-text-secondary: #e2e8f0;
     --dt-text-muted: #94a3b8;
+    /* the name and version number: a brighter green, as in the Docsify Site Starter */
+    --dt-accent-color: #2ece53;
     --dt-border-color: #3c4043;
     --dt-border-strong: #4b5563;
     --dt-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.2),
